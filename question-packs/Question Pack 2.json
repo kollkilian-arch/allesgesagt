@@ -1,0 +1,2808 @@
+{
+  "id": "question-pack-2",
+  "name": "Question Pack 2",
+  "source": "AllesGesagt_QuestionPack2.xlsx",
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "QP2-001",
+      "optionA": "WhatsApp schreiben – schnell, kein Druck, alles dokumentiert",
+      "optionB": "Anrufen – direkt, menschlich, manchmal zur falschen Zeit",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-002",
+      "optionA": "Morgenmensch – früh wach, früh produktiv, früh fertig",
+      "optionB": "Abendmensch – langsam anlaufen, nachts aufblühen, morgens leiden",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-003",
+      "optionA": "Zähne putzen vor dem Frühstück",
+      "optionB": "Zähne putzen nach dem Frühstück",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-004",
+      "optionA": "Dusche morgens – frisch in den Tag",
+      "optionB": "Dusche abends – sauber ins Bett",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-005",
+      "optionA": "Fenster beim Schlafen auf – frische Luft, Geräusche, Risiko",
+      "optionB": "Fenster beim Schlafen zu – Stille, Wärme, Kontrolle",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-006",
+      "optionA": "Mit Socken ins Bett – warm, gemütlich, polarisierend",
+      "optionB": "Ohne Socken schlafen – frei, frisch, nie diskutiert",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-007",
+      "optionA": "Die Tür für Fremde aufhalten – selbstverständlich, immer",
+      "optionB": "Weitergehen – jeder macht seine Tür selbst auf",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-008",
+      "optionA": "Toilettenpapier von oben – die einzig logische Variante",
+      "optionB": "Toilettenpapier von unten – du weißt, was du tust, und du stehst dazu",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-009",
+      "optionA": "Ketchup direkt auf die Pommes – praktisch, saucig, effizienz",
+      "optionB": "Ketchup daneben dippen – Kontrolle über jeden einzelnen Bissen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-010",
+      "optionA": "Pizza mit Ananas – du liebst den Kontrast und lässt dich nicht einschüchtern",
+      "optionB": "Pizza ohne Ananas – Obst hat auf einer Pizza nichts zu suchen, Punkt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-011",
+      "optionA": "Spülmaschine sofort ausräumen, wenn sie fertig ist",
+      "optionB": "Alles drin lassen und erst ausräumen, wenn sie wieder voll gemacht werden soll",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-012",
+      "optionA": "Essensreste aufheben und am nächsten Tag essen",
+      "optionB": "Reste sofort wegwerfen – aufwärmen ist nie so gut wie frisch",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-013",
+      "optionA": "Kühlschrank systematisch sortieren – alles hat seinen Platz",
+      "optionB": "Einfach reinstellen, was rein geht – und dann suchen, was man braucht",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-014",
+      "optionA": "Kopfhörer rein in der U-Bahn – unantastbar, im eigenen Universum",
+      "optionB": "Ohne Kopfhörer fahren – offen, wach, manchmal mit unerwünschten Gesprächen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-015",
+      "optionA": "Handy auf dem Klo – Multitasking auf höchstem Niveau",
+      "optionB": "Kein Handy auf dem Klo – zwei Minuten Ruhe, das war mal normal",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-016",
+      "optionA": "Bei Regen sofort Schutz suchen – du bist kein Fisch",
+      "optionB": "Bei Regen einfach nass werden – irgendwie befreiend, kurze Dusche umsonst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-017",
+      "optionA": "Frühstück – Morgen ohne Frühstück ist kein Morgen",
+      "optionB": "Kein Frühstück – du bist erst ab Mittagessen einsatzbereit",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-018",
+      "optionA": "Im Supermarkt immer einen Einkaufszettel schreiben",
+      "optionB": "Ohne Liste einkaufen – spontan, kreativ, manchmal teuer",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-019",
+      "optionA": "Rolltreppe nehmen – du bist effizient, nicht faul",
+      "optionB": "Treppe laufen – kostenlose Fitness, schlechtes Gewissen gespart",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-020",
+      "optionA": "Handy nachts auf stumm – du schläfst, die Welt kann warten",
+      "optionB": "Handy nachts anlassen – Notfälle existieren und du willst erreichbar sein",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-021",
+      "optionA": "Netflix zu Hause auf dem Sofa – Pyjama, Pause, Freiheit",
+      "optionB": "Ins Kino gehen – große Leinwand, echtes Erlebnis, teures Popcorn",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-022",
+      "optionA": "E-Book – leicht, praktisch, immer dabei",
+      "optionB": "Gedrucktes Buch – Geruch, Haptik, Regalstolz",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-023",
+      "optionA": "Podcast beim Sport – Wissen nebenbei",
+      "optionB": "Musik beim Sport – Rhythmus, Energie, keine Ablenkung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-024",
+      "optionA": "Deutsche Synchronisation – entspannter genießen",
+      "optionB": "Originalton mit Untertiteln – authentisch, aber gleichzeitig lesen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-025",
+      "optionA": "Serie schauen – in eine Welt eintauchen, Folge für Folge",
+      "optionB": "Film schauen – abgeschlossen, kompakt, zwei Stunden reichen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-026",
+      "optionA": "Vinyl & Plattenspieler – Ritual, Wärme, echtes Zuhören",
+      "optionB": "Spotify & Streaming – alles sofort, überall, 100 Millionen Songs",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-027",
+      "optionA": "Instagram – Bilder, Stories, Ästhetik",
+      "optionB": "TikTok – Videos, Trends, Aufmerksamkeit in Häppchen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-028",
+      "optionA": "Krimi lesen – Spannung, Rätsel, wer war es?",
+      "optionB": "Liebesroman lesen – Gefühle, Drama, Happy End oder nicht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-029",
+      "optionA": "Serie am Stück bingen – keine Spoiler-Angst, volle Kontrolle",
+      "optionB": "Wöchentlich eine Folge warten – Vorfreude, Gemeinschaftsgefühl, Qual",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-030",
+      "optionA": "Live-Konzert – laut, eng, unvergesslich, manchmal kalt",
+      "optionB": "Zuhause perfekte Aufnahme hören – beste Akustik, bequemste Sitzposition",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-031",
+      "optionA": "Bauchgefühl folgen – Intuition als erstes, Verstand als Korrektiv",
+      "optionB": "Kopf entscheiden lassen – Analyse zuerst, Gefühle danach",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-032",
+      "optionA": "Viele Bekannte – breites Netz, viele Möglichkeiten, wenig Tiefe",
+      "optionB": "Wenige enge Freunde – Tiefe, Verlässlichkeit, alles was zählt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-033",
+      "optionA": "Lieber recht haben – die Wahrheit liegt bei dir, und das zählt",
+      "optionB": "Lieber recht bekommen – das Ergebnis ist dir wichtiger als die Wahrheit",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-034",
+      "optionA": "Lieber zuhören – du weißt, dass man mehr lernt, wenn man schweigt",
+      "optionB": "Lieber erzählen – du hast etwas zu sagen, und du sagst es",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-035",
+      "optionA": "Die unbequeme Wahrheit wissen wollen – immer, ohne Ausnahme",
+      "optionB": "Manche Dinge lieber nicht wissen – wohltuende Unwissenheit ist auch ein Schutz",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-036",
+      "optionA": "Erst um Erlaubnis bitten, dann handeln",
+      "optionB": "Erst handeln, dann um Verzeihung bitten – Tempo vor Absicherung",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-037",
+      "optionA": "Optimist – das Gute siegt meistens, wenn man daran glaubt",
+      "optionB": "Realist – das Gute siegt manchmal, aber nur wenn man es realistisch plant",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-038",
+      "optionA": "Lieber geben – das bessere Gefühl, der aktivere Part",
+      "optionB": "Lieber nehmen – ehrlich genug zuzugeben, dass du Hilfe annimmst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-039",
+      "optionA": "Homeoffice – Pyjama, Küche, eigener Rhythmus",
+      "optionB": "Büro – Kollegen, Kaffeeküche, klare Trennung von Arbeit und Leben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-040",
+      "optionA": "Gehaltserhöhung – mehr Geld löst mehr Probleme",
+      "optionB": "Mehr Urlaubstage – mehr Zeit ist mehr Lebensqualität",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-041",
+      "optionA": "Lieber Chef sein – Verantwortung, Entscheidungsfreiheit, mehr Druck",
+      "optionB": "Lieber Angestellter sein – klare Grenzen, weniger Verantwortung, mehr Feierabend",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-042",
+      "optionA": "Einzelbüro – Konzentration, Stille, dein eigenes Reich",
+      "optionB": "Großraumbüro – Teamgefühl, Lärm, spontane Zusammenarbeit",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-043",
+      "optionA": "Früh rein, früh raus – Nachmittag gehört dir",
+      "optionB": "Spät rein, spät raus – Morgen ohne Stress, Abend im Büro",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-044",
+      "optionA": "Karriere zuerst – Aufstieg, Einfluss, Anerkennung",
+      "optionB": "Work-Life-Balance schützen – Freizeit ist keine Schwäche",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-045",
+      "optionA": "Lob vom Chef – Anerkennung motiviert und macht den Unterschied",
+      "optionB": "Mehr Eigenständigkeit – du brauchst kein Lob, nur Vertrauen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-046",
+      "optionA": "Stadt – Kultur, Tempo, Anonymität, alles fußläufig",
+      "optionB": "Land – Ruhe, Raum, Gemeinschaft, eigener Garten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-047",
+      "optionA": "Auto – Freiheit, Flexibilität, Tür zu Tür",
+      "optionB": "ÖPNV – günstiger, entspannter, umweltbewusster",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-048",
+      "optionA": "Lieber zu früh irgendwo ankommen und warten",
+      "optionB": "Lieber auf den letzten Drücker ankommen und direkt einsteigen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-049",
+      "optionA": "Lieber immer etwas zu warm sein als alle anderen im Raum",
+      "optionB": "Lieber immer etwas zu kalt sein als alle anderen im Raum",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-050",
+      "optionA": "Einmal im Jahr für 24 Stunden alles wissen – dann wieder normal",
+      "optionB": "Jeden Tag ein ganz kleines bisschen schlauer werden – das ganze Leben lang",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-051",
+      "optionA": "Duschen – jeden Morgen, auch wenn du nichts getan hast",
+      "optionB": "Baden – aufwendiger, wärmer, echter Genuss",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-052",
+      "optionA": "Bett jeden Morgen machen – Ordnung als Selbstdisziplin",
+      "optionB": "Bett nicht machen – wozu, abends liegt man sowieso wieder drin",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-053",
+      "optionA": "Notizbuch aus Papier – Stift, Blatt, analog",
+      "optionB": "Notizen im Handy – immer dabei, durchsuchbar, nie verloren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-054",
+      "optionA": "Zu Fuß gehen, wenn es unter 20 Minuten dauert",
+      "optionB": "Auch für kurze Strecken das Fahrrad nehmen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-055",
+      "optionA": "Beim Essen immer den Tisch decken – auch wenn du allein bist",
+      "optionB": "Essen direkt aus dem Topf oder vom Herd – spart Abwasch",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-056",
+      "optionA": "Lieber zu viel kochen und Reste haben",
+      "optionB": "Genau die richtige Menge kochen – und immer knapp daneben liegen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-057",
+      "optionA": "Immer mit Bargeld zahlen – Kontrolle, Datenschutz, Ritual",
+      "optionB": "Immer mit Karte oder Handy zahlen – schnell, reibungslos, kein Kleingeld",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-058",
+      "optionA": "Wäsche sofort aufhängen, wenn die Maschine fertig ist",
+      "optionB": "Wäsche im Trockner oder in der Maschine lassen, bis man Zeit hat",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-059",
+      "optionA": "Schuhe sofort beim Eintreten ausziehen – Wohnung ist Heiligtum",
+      "optionB": "Schuhe anlassen, solange man aktiv ist – auch zu Hause",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-060",
+      "optionA": "Immer mit Quittung einkaufen – alles dokumentiert",
+      "optionB": "Quittung nie nehmen – vertrau dem Kontoauszug",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-061",
+      "optionA": "Beim Lesen immer Ohrenstöpsel oder Stille",
+      "optionB": "Beim Lesen Hintergrundmusik oder Café-Geräusche",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-062",
+      "optionA": "Geburtstagskuchen selbst backen – Mühe zeigt Liebe",
+      "optionB": "Geburtstagskuchen kaufen – Qualität ist Qualität, egal woher",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-063",
+      "optionA": "Immer pünktlich – auch wenn du wartest",
+      "optionB": "Immer leicht zu spät – aber dafür nie am warten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-064",
+      "optionA": "Beim Autofahren immer Radio oder Musik",
+      "optionB": "Autofahren in Stille – Nachdenken, Ankommen, Klarheit",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-065",
+      "optionA": "Lieber zu viel Gewürze und Mut zum Fehler",
+      "optionB": "Lieber zu wenig würzen und sicher gehen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-066",
+      "optionA": "Sonntags ausschlafen – kein Wecker, kein Stress, kein Schuldgefühl",
+      "optionB": "Sonntags früh aufstehen – den Tag maximal ausnutzen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-067",
+      "optionA": "Kleidung nach Farbe im Schrank sortieren",
+      "optionB": "Kleidung nach Art sortieren – Hosen, Shirts, Pullover",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-068",
+      "optionA": "Beim Einschlafen fernsehen oder serien schauen",
+      "optionB": "Beim Einschlafen lesen – das Buch fällt irgendwann aus der Hand",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-069",
+      "optionA": "Thriller lesen – Spannung, Tempo, Wendungen",
+      "optionB": "Fantasy lesen – andere Welten, andere Regeln, endlose Bücher",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-070",
+      "optionA": "Zeitung morgens lesen – gedruckt oder digital",
+      "optionB": "Nachrichten über Social Media konsumieren – schnell, fragmentiert, emotional",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-071",
+      "optionA": "Lieblingsfilm immer wieder schauen",
+      "optionB": "Immer neue Filme entdecken – das Bekannte verblasst",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-072",
+      "optionA": "Deutsch Rap & HipHop",
+      "optionB": "Indie & Alternative – englisch, nachdenklich, gitarrenlastig",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-073",
+      "optionA": "Tatort am Sonntagabend – Ritual, Gemeinschaft, Pflicht",
+      "optionB": "Tatort nie – zu langsam, zu viel Dialekt, zu viel Erwartungsdruck",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-074",
+      "optionA": "Museums-App und Audioguide nutzen",
+      "optionB": "Museum auf eigene Faust erkunden – ohne Erklärung, nur Eindruck",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-075",
+      "optionA": "Immer die Originalsprache eines Buches lesen",
+      "optionB": "Immer in der Übersetzung lesen – dafür entspannter und schneller",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-076",
+      "optionA": "YouTube statt Fernsehen – du wählst, was du siehst",
+      "optionB": "Klassisches TV – Programm läuft, du entscheidest nicht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-077",
+      "optionA": "Auf Konzerten vorne stehen – nah dran, laut, dicht",
+      "optionB": "Auf Konzerten hinten stehen – guter Überblick, Luft zum Atmen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-078",
+      "optionA": "Bücher kaufen – Regal füllen, Eigentumsrecht, Kritzeln erlaubt",
+      "optionB": "Bücher ausleihen – sparsam, platzsparend, gibt man zurück",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-079",
+      "optionA": "Lieber berühmt und unverstanden",
+      "optionB": "Lieber unbekannt und vollständig verstanden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-080",
+      "optionA": "Lieber klüger als alle anderen in jedem Gespräch",
+      "optionB": "Lieber derjenige sein, von dem alle gern lernen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-081",
+      "optionA": "Lieber reich und unglücklich",
+      "optionB": "Lieber arm und glücklich – der Klassiker, der keiner löst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-082",
+      "optionA": "Lieber ein langes, ruhiges Leben",
+      "optionB": "Lieber ein kurzes, intensives – viel erlebt, wenig Zeit",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-083",
+      "optionA": "Lieber alles richtig machen und niemanden begeistern",
+      "optionB": "Lieber Fehler machen und dabei etwas Unvergessliches schaffen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-084",
+      "optionA": "Pläne machen – Struktur gibt Freiheit",
+      "optionB": "Spontan bleiben – Pläne töten die besten Momente",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-085",
+      "optionA": "Lieber zu viel fühlen – intensiv, manchmal überwältigend",
+      "optionB": "Lieber ruhig und stabil bleiben – weniger Höhen, weniger Tiefen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-086",
+      "optionA": "Lieber eine große Leidenschaft im Leben",
+      "optionB": "Lieber viele kleine Begeisterungen – breit, neugierig, unruhig",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-087",
+      "optionA": "Im Job Spezialist werden – tief in ein Thema einsteigen",
+      "optionB": "Generalist bleiben – viel wissen, flexibel einsetzen, nie festlegen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-088",
+      "optionA": "Meetings per Video-Call",
+      "optionB": "Meetings persönlich vor Ort – Reisezeit inklusive",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-089",
+      "optionA": "Aufgaben delegieren – Vertrauen und Loslassen",
+      "optionB": "Aufgaben selbst machen – dann weiß man, wie es erledigt wird",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-090",
+      "optionA": "Im Job nach Leidenschaft gehen",
+      "optionB": "Im Job nach Sicherheit gehen – Leidenschaft bleibt fürs Privatleben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-091",
+      "optionA": "Einen Job in der gleichen Stadt wie Familie und Freunde",
+      "optionB": "Für den Traumjob in eine andere Stadt oder ein anderes Land ziehen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-092",
+      "optionA": "Überstunden machen, wenn es nötig ist – keine Diskussion",
+      "optionB": "Pünktlich Feierabend – Überstunden sind ein Systemfehler, kein Tugend",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-093",
+      "optionA": "Lieber ein ehrliches, kritisches Feedback bekommen",
+      "optionB": "Lieber ein freundliches Feedback, das motiviert, aber wenig kritisiert",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-094",
+      "optionA": "Lieber in einer kleinen, überschaubaren Stadt leben",
+      "optionB": "Lieber in einer anonymen Großstadt – niemand kennt dich, niemand urteilt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-095",
+      "optionA": "Lieber Eigenheim – Eigentum, Garten, Stabilität",
+      "optionB": "Lieber mieten – Flexibilität, kein Kredit, Spontanität",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-096",
+      "optionA": "Lieber Sommer – Wärme, Freiheit, lange Abende",
+      "optionB": "Lieber Winter – Gemütlichkeit, Stille, Weihnachten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-097",
+      "optionA": "Lieber an der Küste leben",
+      "optionB": "Lieber in den Bergen leben",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-098",
+      "optionA": "Urlaub am Meer – Strand, Sonne, Wasser",
+      "optionB": "Urlaub in den Bergen – Wandern, Luft, Stille",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-099",
+      "optionA": "Lieber nie wieder Hunger spüren, aber dafür auch keinen Hunger stillen können",
+      "optionB": "Lieber immer ein bisschen hungrig sein, dafür jeden Bissen wirklich genießen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-100",
+      "optionA": "Lieber die Gedanken aller Menschen lesen, die du magst",
+      "optionB": "Lieber die Gedanken aller Menschen lesen, die du nicht magst",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-101",
+      "optionA": "Kaffee – schwarz, stark, kein Kompromiss",
+      "optionB": "Tee – warm, vielfältig, die ruhigere Wahl",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-102",
+      "optionA": "Süß zum Frühstück – Marmelade, Nutella, Honig",
+      "optionB": "Herzhaft zum Frühstück – Käse, Wurst, Ei",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-103",
+      "optionA": "Playlist selbst kuratieren – jedes Lied bewusst gewählt",
+      "optionB": "Shuffle-Modus – Überraschung, kein Aufwand, manchmal perfekt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-104",
+      "optionA": "Beim Kochen nach Rezept vorgehen",
+      "optionB": "Beim Kochen frei improvisieren – mit allen Risiken",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-105",
+      "optionA": "Fensterplatz im Zug – Aussicht, Anlehnen, Kontrolle",
+      "optionB": "Gangplatz im Zug – leichter raus, keine Kletteraktion",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-106",
+      "optionA": "Lieber der erste Gast auf der Party sein",
+      "optionB": "Lieber fashionably late erscheinen, wenn alle schon da sind",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-107",
+      "optionA": "Kleiderständer oder Stuhl als temporäre Garderobe nutzen",
+      "optionB": "Kleidung immer sofort aufhängen oder in den Schrank",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-108",
+      "optionA": "Im Urlaub immer ausschlafen und langsam starten",
+      "optionB": "Im Urlaub früh aufstehen – mehr vom Tag, weniger Massen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-109",
+      "optionA": "Lieber zu Hause kochen – frisch, selbstbestimmt, günstiger",
+      "optionB": "Lieber essen gehen – jemand anderes kocht und spült",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-110",
+      "optionA": "Beim Telefonieren auf und ab gehen",
+      "optionB": "Beim Telefonieren sitzen bleiben und fokussiert sein",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-111",
+      "optionA": "Impulsiv kaufen, was dir gefällt",
+      "optionB": "Erst eine Nacht drüber schlafen, bevor du kaufst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-112",
+      "optionA": "Lieber allein Sport treiben – Tempo selbst bestimmen",
+      "optionB": "Lieber Sport im Team oder mit einem Partner",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-113",
+      "optionA": "Lieber zu heiß duschen – fast schmerzhaft, aber entspannend",
+      "optionB": "Lieber kalt duschen – kurz, wach, irgendwie masochistisch",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-114",
+      "optionA": "Abends früh schlafen gehen – ausgeschlafen, diszipliniert",
+      "optionB": "Nachts lange aufbleiben – ruhig, produktiv, deine Zeit",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-115",
+      "optionA": "Beim Essen immer alles probieren, was auf den Tisch kommt",
+      "optionB": "Lieber bei dem bleiben, was du kennst und liebst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-116",
+      "optionA": "Lieber ein übersichtliches, leeres Smartphone-Homescreen",
+      "optionB": "Lieber alle Apps auf einem Bildschirm – alles sofort im Blick",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-117",
+      "optionA": "Sachbücher lesen – Wissen, Fakten, Perspektiven",
+      "optionB": "Romane lesen – Eintauchen, Empfinden, andere Leben führen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-118",
+      "optionA": "Klassische Musik – Mozart, Bach, Ruhe und Struktur",
+      "optionB": "Jazz – Improvisation, Lebendigkeit, nie zweimal gleich",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-119",
+      "optionA": "Selfie machen und teilen",
+      "optionB": "Foto von der Landschaft – das Erlebnis, nicht das Gesicht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-120",
+      "optionA": "Bücher im Urlaub lesen – Entspannung und Bildung kombiniert",
+      "optionB": "Urlaub ohne Buch – du bist da, um da zu sein",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-121",
+      "optionA": "Lieber in einer Ausstellung schweigend durch die Räume gehen",
+      "optionB": "Lieber jeden Raum mit jemandem kommentieren und diskutieren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-122",
+      "optionA": "Lyrics auswendig lernen – Texte sind Teil der Musik",
+      "optionB": "Musik rein emotional hören – Texte sind irrelevant",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-123",
+      "optionA": "Kinopopcorn – süß, karamellisiert, amerikanisch",
+      "optionB": "Kinopopcorn – salzig, klassisch, kein Schnickschnack",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-124",
+      "optionA": "Lieber eine lange Doku als einen Spielfilm",
+      "optionB": "Lieber einen Spielfilm als eine lange Doku",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-125",
+      "optionA": "Musikfestival – Camp, Regen, Gemeinschaft, Chaos",
+      "optionB": "Stadtkonzert – Halle, Dach, geordnet und warm",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-126",
+      "optionA": "Immer die Buchvorlage vor dem Film lesen",
+      "optionB": "Den Film zuerst schauen, Buch danach – oder gar nicht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-127",
+      "optionA": "Lieber der sein, dem alle vertrauen",
+      "optionB": "Lieber der sein, den alle bewundern",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-128",
+      "optionA": "Lieber das Richtige tun und dafür kritisiert werden",
+      "optionB": "Lieber das Falsche tun und dafür gelobt werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-129",
+      "optionA": "Hilfe annehmen – du weißt, dass niemand alles allein schafft",
+      "optionB": "Hilfe ablehnen – du machst es lieber selbst und richtig",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-130",
+      "optionA": "Lieber pünktlich bereuen als gar nicht",
+      "optionB": "Lieber zu spät handeln als überstürzt und falsch",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-131",
+      "optionA": "Lieber 10 Minuten lang über Kleinigkeiten streiten",
+      "optionB": "Lieber Kleinigkeiten schlucken und den Frieden wahren",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-132",
+      "optionA": "Lieber einmal richtig Urlaub im Jahr",
+      "optionB": "Lieber viele kleine Kurztrips über das Jahr verteilt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-133",
+      "optionA": "Lieber jetzt Spaß haben und später zahlen",
+      "optionB": "Lieber jetzt sparsam sein und später in Ruhe genießen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-134",
+      "optionA": "Lieber offen sagen, was du denkst – auch wenn es wehtut",
+      "optionB": "Lieber taktvoll formulieren – die Wahrheit bleibt, die Formulierung schützt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-135",
+      "optionA": "Lieber ein Projekt zu Ende bringen, bevor das nächste beginnt",
+      "optionB": "Mehrere Projekte gleichzeitig – du arbeitest besser parallel",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-136",
+      "optionA": "Lieber im Team entscheiden – mehr Perspektiven, mehr Verantwortung",
+      "optionB": "Lieber allein entscheiden – schneller, klarer, kein Kompromiss",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-137",
+      "optionA": "Lieber für ein kleines Unternehmen arbeiten – nah am Ergebnis",
+      "optionB": "Lieber für einen großen Konzern – Struktur, Ressourcen, Stabilität",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-138",
+      "optionA": "Lieber eine klare Jobbeschreibung haben",
+      "optionB": "Lieber einen flexiblen Job ohne starre Grenzen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-139",
+      "optionA": "Lieber Feedback direkt nach der Arbeit bekommen",
+      "optionB": "Lieber Feedback nach ein paar Tagen, wenn alle Abstand haben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-140",
+      "optionA": "Lieber mit Freunden zusammenarbeiten – Risiko inklusive",
+      "optionB": "Lieber Arbeit und Freundschaft strikt trennen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-141",
+      "optionA": "Lieber in einer Branche mit hohem Gehalt, aber wenig Sinn",
+      "optionB": "Lieber in einer sinnstiftenden Branche, die weniger zahlt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-142",
+      "optionA": "Lieber in einer WG leben – Gemeinschaft, geteilte Kosten, kein Alleinsein",
+      "optionB": "Lieber allein wohnen – deine Regeln, deine Stille, deine Wohnung",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-143",
+      "optionA": "Urlaub im Ausland – andere Kulturen, Sprachen, Gerüche",
+      "optionB": "Urlaub in Deutschland – vertraut, entspannt, kein Flugstress",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-144",
+      "optionA": "Lieber ein Auto besitzen",
+      "optionB": "Lieber Car-Sharing nutzen – kein Unterhalt, kein Parkplatz-Stress",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-145",
+      "optionA": "Lieber in einer multikulturellen Großstadt aufwachsen",
+      "optionB": "Lieber in einer homogenen Kleinstadt aufwachsen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-146",
+      "optionA": "Für verpflichtende Mülltrennung im öffentlichen Raum",
+      "optionB": "Für freiwillige Mülltrennung – Pflicht macht keinen Sinn ohne Einsicht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-147",
+      "optionA": "Lieber immer wissen, wie das Wetter morgen wird – exakt",
+      "optionB": "Lieber nie wieder eine Wettervorhersage haben – totale Überraschung",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-148",
+      "optionA": "Lieber die Sprache jedes Tieres verstehen",
+      "optionB": "Lieber jede Fremdsprache der Welt auf einmal fließend sprechen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-149",
+      "optionA": "Lieber immer der erste sein, der eine Runde zahlt",
+      "optionB": "Lieber immer der letzte sein, der zahlt – und damit manchmal herauskommt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-150",
+      "optionA": "Lieber für immer dieselbe Mahlzeit essen – perfekt und nie langweilig",
+      "optionB": "Lieber jeden Tag etwas anderes essen – niemals zweimal dasselbe",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-151",
+      "optionA": "Hund – loyal, aktiv, will täglich raus",
+      "optionB": "Katze – eigenständig, ruhig, kommt auf dich zu wenn sie will",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-152",
+      "optionA": "Lieber zu viel reden und dann bereuen",
+      "optionB": "Lieber zu wenig reden und dabei doch alles denken",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-153",
+      "optionA": "Lieber immer eine Jacke dabei haben – du weißt ja nie",
+      "optionB": "Lieber ohne Jacke losgehen und im Notfall frieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-154",
+      "optionA": "Kaugummi kauen in der Öffentlichkeit",
+      "optionB": "Kaugummi nur privat – in der Öffentlichkeit wirkt es ungepflegt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-155",
+      "optionA": "Beim Warten immer etwas Sinnvolles tun – Mails, Podcasts, Lesen",
+      "optionB": "Beim Warten einfach nichts tun – Pause ist Pause",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-156",
+      "optionA": "Immer eine Einkaufstasche dabei haben",
+      "optionB": "Im Supermarkt immer eine neue Plastiktüte kaufen – Ergebnis: Sammlung zu Hause",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-157",
+      "optionA": "Lieber an einem heißen Sommertag in der Stadt bleiben",
+      "optionB": "Lieber raus aus der Stadt ans Wasser oder in den Wald",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-158",
+      "optionA": "Lieber zu früh fertig und nichts zu tun haben",
+      "optionB": "Lieber auf den letzten Drücker fertig werden – mit Adrenalin",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-159",
+      "optionA": "Beim Kochen immer die Küche sauber halten",
+      "optionB": "Erst alles kochen, dann aufräumen – in einer Runde",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-160",
+      "optionA": "Im Hotel das Frühstücksbuffet immer komplett auskosten",
+      "optionB": "Im Hotel auf Frühstück verzichten – zu teuer, zu viel, zu früh",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-161",
+      "optionA": "Abkürzen über den Rasen gehen, auch wenn es verboten ist",
+      "optionB": "Den offiziellen Weg gehen – Regeln sind Regeln",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-162",
+      "optionA": "Lieber kalt trinken – Eiswürfel, Kühlschrank, immer",
+      "optionB": "Lieber warm oder Raumtemperatur – Eiswürfel verwässern das Getränk",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-163",
+      "optionA": "Immer den Müll runterbringen, wenn er voll ist",
+      "optionB": "Den Müll so lange drücken, bis wirklich nichts mehr reingeht",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-164",
+      "optionA": "Lieber allein essen – Ruhe, Tempo selbst bestimmen",
+      "optionB": "Lieber immer in Gesellschaft essen – Essen ist ein soziales Ereignis",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-165",
+      "optionA": "Lieber ein durchgeplantes Wochenende",
+      "optionB": "Lieber ein komplett offenes Wochenende – kein Plan, keine Pflicht",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-166",
+      "optionA": "Reality TV schauen – guilty pleasure, totale Entspannung",
+      "optionB": "Reality TV strikt ablehnen – Zeitverschwendung, Fremdscham",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-167",
+      "optionA": "Lieber ein Buch mit Happy End",
+      "optionB": "Lieber ein offenes oder tragisches Ende – ehrlicher, nachhaltiger",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-168",
+      "optionA": "Lieblingsband immer auf neue Alben warten",
+      "optionB": "Lieblingsband hört auf, bevor sie schlechter wird – perfektes Ende",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-169",
+      "optionA": "Social Media im Urlaub komplett abschalten",
+      "optionB": "Im Urlaub normal posten und teilen – du lebst ja trotzdem dein Leben",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-170",
+      "optionA": "Lieber einen Film im Original schauen, auch wenn du die Sprache nicht sprichst",
+      "optionB": "Lieber einen Film synchronisiert – du kannst dich aufs Bild konzentrieren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-171",
+      "optionA": "Musik in voller Lautstärke – so wie es gemeint war",
+      "optionB": "Musik leise im Hintergrund – Begleitung, kein Fokus",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-172",
+      "optionA": "Lieber ein Museumsbesuch als ein Zoobesuch",
+      "optionB": "Lieber ein Zoobesuch als ein Museumsbesuch",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-173",
+      "optionA": "Lieber das Sequel schauen, auch wenn das Original unschlagbar ist",
+      "optionB": "Das Original in Ruhe lassen – Sequels enttäuschen fast immer",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-174",
+      "optionA": "Beim Lesen Eselsohren machen – praktisch, egal wie es aussieht",
+      "optionB": "Lesezeichen benutzen – Bücher haben Würde",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-175",
+      "optionA": "Lieber ein kleines, intimes Konzert",
+      "optionB": "Lieber ein riesiges Open-Air-Festival",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-176",
+      "optionA": "Lieber jung sterben und in Erinnerung bleiben",
+      "optionB": "Lieber alt werden und alles miterleben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-177",
+      "optionA": "Lieber laut und übersehen werden",
+      "optionB": "Lieber leise und genau beobachtet",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-178",
+      "optionA": "Lieber perfektionistisch und selten fertig",
+      "optionB": "Lieber gut genug und regelmäßig fertig",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-179",
+      "optionA": "Lieber mit dem Herz entscheiden – auch wenn es manchmal schmerzt",
+      "optionB": "Lieber mit dem Verstand entscheiden – auch wenn es manchmal kalt wirkt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-180",
+      "optionA": "Lieber immer die erste Einschätzung behalten",
+      "optionB": "Lieber Meinung revidieren, wenn neue Fakten kommen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-181",
+      "optionA": "Lieber laut streiten und sich dann versöhnen",
+      "optionB": "Lieber nie streiten und den Konflikt stillschweigend begraben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-182",
+      "optionA": "Lieber ein schlechtes Gewissen haben und weitermachen",
+      "optionB": "Lieber das Verhalten ändern und kein schlechtes Gewissen haben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-183",
+      "optionA": "Lieber Komplimente geben, auch wenn sie übertrieben sind",
+      "optionB": "Lieber echte Komplimente selten als häufige, die niemand glaubt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-184",
+      "optionA": "Lieber ein Job mit Dienstreisen – andere Städte, andere Perspektiven",
+      "optionB": "Lieber ein Job, bei dem du jeden Abend zu Hause schläfst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-185",
+      "optionA": "Lieber ein Job, bei dem du viel lernst, aber wenig verdienst",
+      "optionB": "Lieber ein Job, bei dem du viel verdienst, aber dich kaum entwickelst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-186",
+      "optionA": "Lieber im Sitzen arbeiten – Schreibtisch, Monitor, Stuhl",
+      "optionB": "Lieber im Stehen oder Bewegen – Stehtisch, Spazieren, Whiteboard",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-187",
+      "optionA": "Lieber in einer Stadt arbeiten, in der du wohnst",
+      "optionB": "Lieber pendeln und Abstand zwischen Arbeit und Zuhause haben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-188",
+      "optionA": "Lieber eine flache Hierarchie – alle auf Augenhöhe",
+      "optionB": "Lieber eine klare Hierarchie – du weißt, wer entscheidet",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-189",
+      "optionA": "Lieber morgens die wichtigste Aufgabe zuerst",
+      "optionB": "Lieber erst die leichten Aufgaben und dann Fahrt aufnehmen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-190",
+      "optionA": "Lieber einen Job mit viel Kundenkontakt",
+      "optionB": "Lieber einen Job, bei dem du hauptsächlich allein oder intern arbeitest",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-191",
+      "optionA": "Lieber kreative Berufe – weniger Sicherheit, mehr Ausdruck",
+      "optionB": "Lieber analytische Berufe – mehr Struktur, klare Ergebnisse",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-192",
+      "optionA": "Lieber in einem Land mit hoher Steuerlast, aber sehr guten öffentlichen Leistungen",
+      "optionB": "Lieber in einem Land mit niedrigen Steuern, aber du kümmerst dich selbst um alles",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-193",
+      "optionA": "Lieber ein soziales System, das jedem auffängt – auch wenn es manchmal ausgenutzt wird",
+      "optionB": "Lieber ein System, das nur denen hilft, die wirklich bedürftig sind und streng prüft",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-194",
+      "optionA": "Lieber Fahrradstadt – keine Autos in der Innenstadt, Radwege überall",
+      "optionB": "Lieber Autostadt – Parkplätze, Schnellstraßen, individuelle Mobilität",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-195",
+      "optionA": "Lieber eine Welt mit weniger sozialen Medien – weniger Vergleich, weniger Neid",
+      "optionB": "Lieber soziale Medien behalten – Verbindung, Austausch, Plattform für alle",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-196",
+      "optionA": "Lieber Vegetarier sein und es konsequent durchhalten",
+      "optionB": "Lieber Flexitarier – meistens wenig Fleisch, aber kein Dogma",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-197",
+      "optionA": "Lieber immer wissen, ob jemand dich mag oder nicht – sofort, ohne Rätsel",
+      "optionB": "Lieber es nie genau wissen und dafür die Spannung behalten",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-198",
+      "optionA": "Lieber für einen Monat jedes Essen gratis bekommen",
+      "optionB": "Lieber für einen Monat alle Transportmittel gratis nutzen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-199",
+      "optionA": "Lieber ein Haustier, das genau so lange lebt wie du",
+      "optionB": "Lieber ein Haustier, das 100 Jahre alt wird und dich überlebt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-200",
+      "optionA": "Lieber jeden Tag eine neue Fähigkeit für 24 Stunden haben – zufällig bestimmt",
+      "optionB": "Lieber eine einzige kleine Fähigkeit für immer – du wählst sie jetzt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-201",
+      "optionA": "Lieber jeden Tag dieselbe Route zur Arbeit",
+      "optionB": "Lieber jeden Tag eine andere Route – auch wenn es länger dauert",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-202",
+      "optionA": "Lieber Kugelschreiber – immer griffbereit, kein Nachfüllen nötig",
+      "optionB": "Lieber Füller – Ritual, Qualität, du machst dir Gedanken",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-203",
+      "optionA": "Lieber Wecker mit Snooze – du brauchst mehrere Anläufe",
+      "optionB": "Lieber Wecker ohne Snooze – einmal klingeln, einmal aufstehen, fertig",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-204",
+      "optionA": "Lieber im Café sitzen und arbeiten",
+      "optionB": "Lieber zu Hause in der eigenen Küche arbeiten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-205",
+      "optionA": "Beim Essen immer erst alle Beilagen aufessen, dann das Hauptgericht",
+      "optionB": "Alles abwechselnd essen – ein bisschen von allem, immer zusammen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-206",
+      "optionA": "Lieber einen kleinen, engen Wohnraum – gemütlich, pflegeleicht",
+      "optionB": "Lieber viel Platz – auch wenn er meistens leer ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-207",
+      "optionA": "Lieber immer mit Sonnencreme eincremen, auch im April",
+      "optionB": "Sonnencreme nur wenn es wirklich nötig scheint – gefühlt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-208",
+      "optionA": "Lieber direkt ansprechen, wenn dich etwas stört",
+      "optionB": "Lieber abwarten, ob es sich von selbst löst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-209",
+      "optionA": "Lieber kurze, häufige Nachrichten schicken",
+      "optionB": "Lieber lange, ausführliche Nachrichten – einmal, dafür vollständig",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-210",
+      "optionA": "Lieber mit Einwegrasierern rasieren – schnell, günstig, wegwerfbar",
+      "optionB": "Lieber einen Nassrasierer mit Klinge – Ritual, Qualität, nachhaltiger",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-211",
+      "optionA": "Lieber mit der Hand schreiben – Buchdruck der Persönlichkeit",
+      "optionB": "Lieber immer tippen – schneller, lesbarer, korrigierbarer",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-212",
+      "optionA": "Lieber spontan Freunde anrufen – ohne Plan, einfach so",
+      "optionB": "Lieber Treffen im Voraus planen – mit Termin und Agenda",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-213",
+      "optionA": "Lieber Kaffeepause allein – kurze Auszeit vom sozialen Dauerbetrieb",
+      "optionB": "Lieber Kaffeepause mit Kollegen – Klatsch, Austausch, Gemeinschaft",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-214",
+      "optionA": "Lieber im Dunkeln schlafen – absolute Finsternis",
+      "optionB": "Lieber mit etwas Restlicht – Straßenlaterne, LED, Nachtlicht",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-215",
+      "optionA": "Lieber immer denselben Tisch im Restaurant ansteuern",
+      "optionB": "Lieber immer einen neuen Platz in einem Restaurant ausprobieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-216",
+      "optionA": "Lieber auf Konzerten die Setlist vorher kennen",
+      "optionB": "Lieber ohne Setlist ins Konzert und sich überraschen lassen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-217",
+      "optionA": "Lieber Horrorfilme – Adrenalin, Schrecken, Nachleuchten",
+      "optionB": "Lieber Komödien – Lachen, Leichtigkeit, keine Albträume",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-218",
+      "optionA": "Lieblingsmusik laut mitsingen, auch wenn du nicht gut singst",
+      "optionB": "Musik hören ohne mitsingen – du genießt still und respektierst das Original",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-219",
+      "optionA": "Lieber einen Roman mit vielen Charakteren – großes Ensemble, komplexe Welt",
+      "optionB": "Lieber einen Roman mit wenigen Figuren – Tiefe statt Breite",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-220",
+      "optionA": "Lieber Live-Sport im Stadion – Atmosphäre, Gemeinschaft, Kälte",
+      "optionB": "Lieber Sport im TV – bequem, Zeitlupe, Kommentar",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-221",
+      "optionA": "Lieber wissenschaftliche Podcasts – Fakten, Hintergründe, Tiefe",
+      "optionB": "Lieber True-Crime-Podcasts – Spannung, Rätsel, dunkle Abgründe",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-222",
+      "optionA": "Lieber im Buchladen stöbern – zufällig entdecken",
+      "optionB": "Lieber gezielt online bestellen – effizient, rezensionsgestützt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-223",
+      "optionA": "Lieber Schwarz-Weiß-Fotos – Zeitlos, Kontrastreich, weniger ist mehr",
+      "optionB": "Lieber Farbfotos – echt, lebendig, wie du es erlebt hast",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-224",
+      "optionA": "Lieber eine Serie mit offenem Ende – das Publikum darf denken",
+      "optionB": "Lieber eine Serie mit klarem Abschluss – du willst wissen, wie es ausgeht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-225",
+      "optionA": "Lieber beim Reisen die Touristenattraktionen abhaken",
+      "optionB": "Lieber beim Reisen die lokalen Geheimtipps suchen – auch wenn es länger dauert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-226",
+      "optionA": "Lieber jemanden enttäuschen als ihn belügen",
+      "optionB": "Lieber eine kleine Lüge als eine große Enttäuschung",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-227",
+      "optionA": "Lieber zu vertrauen und manchmal betrogen werden",
+      "optionB": "Lieber misstrauisch sein und dafür niemals überrascht werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-228",
+      "optionA": "Lieber der sein, der Probleme benennt",
+      "optionB": "Lieber der sein, der Lösungen anbietet – ohne zu klagen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-229",
+      "optionA": "Lieber eine schwierige Entscheidung sofort treffen",
+      "optionB": "Lieber Zeit lassen und alle Optionen ausschöpfen, auch wenn es nervt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-230",
+      "optionA": "Lieber einer Überzeugung treu bleiben, die du schon lange hast",
+      "optionB": "Lieber die Meinung ändern, wenn neue Argumente kommen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-231",
+      "optionA": "Lieber Kritik offen annehmen – auch wenn sie wehtut",
+      "optionB": "Lieber Kritik innerlich abweisen und dann allein damit umgehen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-232",
+      "optionA": "Lieber Ratschläge geben, auch wenn niemand danach gefragt hat",
+      "optionB": "Lieber warten, bis jemand um Rat bittet – und dann alles geben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-233",
+      "optionA": "Lieber glücklich und ahnungslos sein",
+      "optionB": "Lieber informiert und manchmal besorgt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-234",
+      "optionA": "Lieber ein Praktikum machen, auch wenn du schon Berufserfahrung hast",
+      "optionB": "Lieber direkt in den Job einsteigen – Lernen on the job",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-235",
+      "optionA": "Lieber viele kurze Pausen über den Tag verteilen",
+      "optionB": "Lieber einen langen Mittagsbreak und sonst durcharbeiten",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-236",
+      "optionA": "Lieber in einem Beruf arbeiten, bei dem du täglich etwas Sichtbares produzierst",
+      "optionB": "Lieber in einem Beruf, bei dem du hinter den Kulissen Prozesse optimierst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-237",
+      "optionA": "Lieber Kritiker sein – du siehst, was nicht funktioniert",
+      "optionB": "Lieber Gestalter sein – du machst, was funktionieren könnte",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-238",
+      "optionA": "Lieber Verantwortung übernehmen, auch wenn du noch nicht ganz bereit bist",
+      "optionB": "Lieber warten, bis du wirklich sicher bist – dann erst handeln",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-239",
+      "optionA": "Lieber Ergebnisse präsentieren – du stehst gern im Vordergrund",
+      "optionB": "Lieber die Zahlen und Fakten bereitstellen, ohne selbst zu präsentieren",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-240",
+      "optionA": "Lieber in einer Branche arbeiten, über die du auf Partys reden kannst",
+      "optionB": "Lieber in einer Branche arbeiten, die zuverlässig nötig ist, auch wenn sie niemanden interessiert",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-241",
+      "optionA": "Lieber Erster im Büro sein – Ruhe, Überblick, Kaffee frisch",
+      "optionB": "Lieber Letzter gehen – alles fertig, niemand wartet mehr",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-242",
+      "optionA": "Lieber Zug als Flugzeug – langsamer, aber entspannter, weniger CO₂",
+      "optionB": "Lieber Flugzeug als Zug – schneller, direkter, manchmal günstiger",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-243",
+      "optionA": "Lieber in einer Gesellschaft leben, in der alle gleich viel verdienen",
+      "optionB": "Lieber in einer Gesellschaft, in der Leistung das Einkommen bestimmt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-244",
+      "optionA": "Lieber weniger Konsum, dafür bewusster kaufen",
+      "optionB": "Lieber viel kaufen, auch Günstiges – Auswahl ist Freiheit",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-245",
+      "optionA": "Lieber in einer Welt, in der alle Tiere Haustiere sein könnten",
+      "optionB": "Lieber in unserer Welt, in der Wildnis und Domestizierung getrennt sind",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-246",
+      "optionA": "Lieber auf Nummer sicher gehen – lieber einmal zu viel als zu wenig prüfen",
+      "optionB": "Lieber handeln und bei Fehlern korrigieren – Schnelligkeit schlägt Perfektionismus",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-247",
+      "optionA": "Lieber eine Superkraft, die nur du kennst und nie jemandem erklären kannst",
+      "optionB": "Lieber eine Superkraft, die alle kennen und für die du ständig gebeten wirst",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-248",
+      "optionA": "Lieber für immer dieselbe Größe Kleidung haben – nie zu-, nie abnehmen",
+      "optionB": "Lieber jedes Jahr ein anderes Körpergefühl – mit allen Konsequenzen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-249",
+      "optionA": "Lieber es regnet immer wenn du draußen bist, aber drinnen ist immer Sonnenschein",
+      "optionB": "Lieber immer Sonnenschein draußen, aber in Gebäuden ist es immer bewölkt und grau",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-250",
+      "optionA": "Lieber einmal im Leben eine Woche alles kostenlos bekommen",
+      "optionB": "Lieber jeden Tag einen zufälligen kleinen Gratisartikel für den Rest des Lebens",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-251",
+      "optionA": "Lieber eine heiße Tasse Tee oder Kakao an einem kalten Abend",
+      "optionB": "Lieber ein kaltes Bier oder eine Limo – auch im Winter",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-252",
+      "optionA": "Lieber sofort antworten, wenn eine Nachricht kommt",
+      "optionB": "Lieber erst in Ruhe nachdenken, dann antworten – auch wenn es Stunden dauert",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-253",
+      "optionA": "Lieber mit anderen zusammen kochen – mehr Spaß, mehr Chaos",
+      "optionB": "Lieber allein kochen – Konzentration, eigenes Tempo, kein Reinreden",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-254",
+      "optionA": "Lieber im Stehen essen, wenn es schnell gehen muss",
+      "optionB": "Lieber immer sitzen, auch wenn es nur ein Snack ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-255",
+      "optionA": "Lieber Vorhänge – weich, warm, dunkel, gemütlich",
+      "optionB": "Lieber Jalousien oder Rollos – präzise, modern, aufgeräumt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-256",
+      "optionA": "Lieber kurze, häufige Nickerchen tagsüber",
+      "optionB": "Lieber nur einmal nachts schlafen – kein Mittagsschlaf, kein Durcheinander",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-257",
+      "optionA": "Lieber im Supermarkt selbst scannen an der Selbstzahlerkasse",
+      "optionB": "Lieber an der Kasse mit einem echten Menschen – auch wenn die Schlange länger ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-258",
+      "optionA": "Lieber mit dem Fahrrad durch die Stadt – aktiv, flexibel, manchmal gefährlich",
+      "optionB": "Lieber zu Fuß – langsamer, aber du siehst mehr und kommst entspannt an",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-259",
+      "optionA": "Lieber immer mit Kopfhörer aus dem Haus gehen – vorbereitet auf alle Situationen",
+      "optionB": "Lieber ohne Kopfhörer – du bist offen für die Welt um dich herum",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-260",
+      "optionA": "Lieber das Geld für ein teures, seltenes Erlebnis ausgeben",
+      "optionB": "Lieber das Geld für viele kleine, günstige Alltagsfreuden ausgeben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-261",
+      "optionA": "Lieber immer die Uhr im Blick haben",
+      "optionB": "Lieber kein Zeitgefühl – du merkst es schon irgendwie",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-262",
+      "optionA": "Lieber ein langer Spaziergang ohne Ziel",
+      "optionB": "Lieber Sport mit klarem Plan und Ziel – Kalorien, Strecke, Zeit",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-263",
+      "optionA": "Lieber sofort zurückrufen, wenn du einen verpassten Anruf siehst",
+      "optionB": "Lieber eine Nachricht schicken – wer dringend etwas will, erklärt es kurz",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-264",
+      "optionA": "Lieber Bahnhof, Flughafen oder Bus – öffentlicher Ort als Treffpunkt",
+      "optionB": "Lieber immer bei jemandem zu Hause treffen – privater, gemütlicher",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-265",
+      "optionA": "Lieber Wochenmarkt statt Supermarkt – frisch, regional, Gespräch inklusive",
+      "optionB": "Lieber Supermarkt – alles auf einmal, Parkplatz, keine Warterei",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-266",
+      "optionA": "Lieber Gesellschaftsspiele – Interaktion, Strategie, manchmal Streit",
+      "optionB": "Lieber Videospiele – allein oder online, eigenes Tempo",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-267",
+      "optionA": "Lieber einen Song auf Repeat hören, bis du ihn auswendig kennst",
+      "optionB": "Lieber Abwechslung – kein Song mehr als zweimal hintereinander",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-268",
+      "optionA": "Lieber Dokumentarfilme über echte Menschen",
+      "optionB": "Lieber Spielfilme mit großem Budget und Hollywood-Stars",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-269",
+      "optionA": "Lieber Bücher mit Illustrationen – das Bild gibt dem Text einen Rahmen",
+      "optionB": "Lieber Bücher ohne Bilder – die Vorstellung ist das Bild",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-270",
+      "optionA": "Lieber Sportnachrichten täglich konsumieren",
+      "optionB": "Lieber Sportergebnisse nur dann schauen, wenn es um etwas geht",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-271",
+      "optionA": "Lieber ein Buch lesen, das dich herausfordert – schwierige Sprache, komplexe Themen",
+      "optionB": "Lieber ein Buch lesen, das dich entspannt – leicht, unterhaltsam, schnell fertig",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-272",
+      "optionA": "Lieber alte Klassiker immer wieder – die haben den Test der Zeit bestanden",
+      "optionB": "Lieber immer Neues entdecken – frisch, unbekannt, ohne Empfehlung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-273",
+      "optionA": "Lieber Theaterbesuch – live, unvergänglich, mit Programmheft",
+      "optionB": "Lieber Kinobesuch – entspannter, günstiger, mit Popcorn",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-274",
+      "optionA": "Lieber mit Musik einschlafen",
+      "optionB": "Lieber in Stille einschlafen – kein Ton, kein Rhythmus, nichts",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-275",
+      "optionA": "Lieber eine Biografie lesen – echte Menschen, echte Fehler",
+      "optionB": "Lieber einen historischen Roman – Fakten und Fiktion gemischt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-276",
+      "optionA": "Lieber aus eigenen Fehlern lernen – auch wenn es teuer ist",
+      "optionB": "Lieber aus den Fehlern anderer lernen – cleverer, günstiger",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-277",
+      "optionA": "Lieber mit vielen Meinungen gleichzeitig konfrontiert werden",
+      "optionB": "Lieber eine klare Position einnehmen und dabei bleiben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-278",
+      "optionA": "Lieber zu viel planen und dann improvisieren müssen",
+      "optionB": "Lieber gar nichts planen und trotzdem ankommen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-279",
+      "optionA": "Lieber der erste sein, der sich entschuldigt – auch wenn du nicht schuld bist",
+      "optionB": "Lieber warten, bis die andere Seite den ersten Schritt macht",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-280",
+      "optionA": "Lieber Fehler zugeben, sobald du sie erkennst",
+      "optionB": "Lieber erst alle Konsequenzen kennen, bevor du etwas zugibst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-281",
+      "optionA": "Lieber einer Sache 100 % geben und dabei alles andere vernachlässigen",
+      "optionB": "Lieber allem 70 % geben und dabei nichts perfekt, aber alles solide machen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-282",
+      "optionA": "Lieber zu allem eine Meinung haben – auch zu Dingen, die dich nichts angehen",
+      "optionB": "Lieber nur zu Themen sprechen, bei denen du wirklich Bescheid weißt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-283",
+      "optionA": "Lieber Regeln folgen und wissen, woran du bist",
+      "optionB": "Lieber Regeln hinterfragen – vielleicht gibt es einen besseren Weg",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-284",
+      "optionA": "Lieber einen Job, der dir genau sagt, was du tun sollst",
+      "optionB": "Lieber einen Job, bei dem du selbst herausfinden musst, was gebraucht wird",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-285",
+      "optionA": "Lieber viel Abwechslung im Job – jeden Tag anders",
+      "optionB": "Lieber Routine im Job – verlässlich, vorhersehbar, stressfreier",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-286",
+      "optionA": "Lieber ein Job mit Diensthandy und klarer Trennung",
+      "optionB": "Lieber ein Job, bei dem du ein Gerät für alles nutzt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-287",
+      "optionA": "Lieber ein Unternehmen mitgründen – Risiko, Aufbau, Eigenverantwortung",
+      "optionB": "Lieber in ein bestehendes Unternehmen einsteigen und mitgestalten",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-288",
+      "optionA": "Lieber das Projekt nach Plan und Deadline abliefern",
+      "optionB": "Lieber das Projekt abliefern, wenn es wirklich fertig ist – auch wenn sich der Termin verschiebt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-289",
+      "optionA": "Lieber Kollegen, die du auch privat magst",
+      "optionB": "Lieber professionelle Distanz zu Kollegen – Arbeit ist Arbeit",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-290",
+      "optionA": "Lieber in Sitzungen immer die erste Wortmeldung",
+      "optionB": "Lieber in Sitzungen zuhören und dann eine fundierte Zusammenfassung geben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-291",
+      "optionA": "Lieber eine klare Agenda für jedes Meeting",
+      "optionB": "Lieber offene Meetings – manchmal entsteht das Wichtigste spontan",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-292",
+      "optionA": "Lieber Haustiere in der Wohnung erlaubt – überall, für alle",
+      "optionB": "Lieber Haustierverbote in Mietwohnungen – Rücksicht auf alle Mieter",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-293",
+      "optionA": "Lieber Sonntagsöffnung für Supermärkte und Geschäfte",
+      "optionB": "Lieber Sonntagsruhe – der Sonntag gehört nicht dem Konsum",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-294",
+      "optionA": "Lieber Tempo 30 in der ganzen Stadt",
+      "optionB": "Lieber Tempo 50 auf Hauptstraßen – Effizienz und Fluss",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-295",
+      "optionA": "Lieber ein Welternährungsabkommen, das alle Länder verbindet",
+      "optionB": "Lieber regionale Lösungen – näher am Problem, flexibler in der Umsetzung",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-296",
+      "optionA": "Lieber kostenloser ÖPNV für alle Kinder und Jugendliche",
+      "optionB": "Lieber günstige Tickets für alle statt Gratisfahrten für bestimmte Gruppen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-297",
+      "optionA": "Lieber einmal im Jahr für einen Tag unsichtbar sein",
+      "optionB": "Lieber einmal im Jahr für einen Tag in Gedanken anderer Menschen lesen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-298",
+      "optionA": "Lieber immer der beste Witz in der Runde kennen – automatisch, mühelos",
+      "optionB": "Lieber immer wissen, wann du den Mund halten solltest – automatisch, mühelos",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-299",
+      "optionA": "Lieber in einer Welt, in der Autos fliegen können",
+      "optionB": "Lieber in einer Welt, in der Züge zehnmal schneller sind",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-300",
+      "optionA": "Lieber immer eine perfekte Antwort auf jede Frage wissen – mit einer Sekunde Verzögerung",
+      "optionB": "Lieber immer sofort eine gute Antwort wissen – auch wenn sie nicht perfekt ist",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-301",
+      "optionA": "Lieber immer denselben Lieblingsplatz im Restaurant",
+      "optionB": "Lieber jeden Besuch an einem anderen Tisch sitzen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-302",
+      "optionA": "Lieber Geldgeschenke geben – praktisch, individuell, keine Fehlgriffe",
+      "optionB": "Lieber ein persönlich ausgesuchtes Geschenk – Mühe zeigt Liebe",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-303",
+      "optionA": "Lieber mit Schirm in den Regen – vorbereitet, trocken, etwas unhandlich",
+      "optionB": "Lieber ohne Schirm – spontan, nass, frei",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-304",
+      "optionA": "Lieber Dinge reparieren lassen, auch wenn Neukauf billiger wäre",
+      "optionB": "Lieber neu kaufen, auch wenn es sich noch reparieren ließe",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-305",
+      "optionA": "Lieber immer die Treppe statt dem Aufzug – außer ab dem 5. Stock",
+      "optionB": "Lieber immer den Aufzug – du bist kein Sportler, du willst ankommen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-306",
+      "optionA": "Lieber früh buchen und günstig reisen",
+      "optionB": "Lieber spontan buchen und auf Last-Minute-Angebote hoffen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-307",
+      "optionA": "Lieber Postkarten schreiben auf Reisen",
+      "optionB": "Lieber Fotos schicken per Chat – gleicher Effekt, sofort da",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-308",
+      "optionA": "Lieber Wochenende mit vollen Aktivitäten planen",
+      "optionB": "Lieber Wochenende ohne Plan – was kommt, kommt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-309",
+      "optionA": "Lieber Mittagessen warm und frisch zubereitet",
+      "optionB": "Lieber Mittagessen kalt aus der Box – praktisch, vorbereitet, schnell",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-310",
+      "optionA": "Lieber Tagebuch führen – analog, ehrlich, privat",
+      "optionB": "Lieber kein Tagebuch – Vergangenheit verarbeitet man im Kopf, nicht auf Papier",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-311",
+      "optionA": "Lieber im Sommer frühmorgens joggen – kühl, ruhig, niemand schaut",
+      "optionB": "Lieber abends joggen – der Tag ist rum, du läufst ihn aus dem Körper",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-312",
+      "optionA": "Lieber beim Einkaufen Vergleiche machen und das Beste suchen",
+      "optionB": "Lieber das Erstbeste nehmen, das passt – Zeit ist Geld",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-313",
+      "optionA": "Lieber immer einen Puffer bei Deadlines einplanen",
+      "optionB": "Lieber bis zur letzten Minute arbeiten – Druck macht produktiv",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-314",
+      "optionA": "Lieber Geburtstagspartys feiern – mit vielen Menschen, laut und lang",
+      "optionB": "Lieber Geburtstag klein feiern – Abendessen mit wenigen Menschen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-315",
+      "optionA": "Lieber morgens Zeitung oder News lesen",
+      "optionB": "Lieber abends die Nachrichten des Tages zusammenfassen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-316",
+      "optionA": "Lieber Konzerte von Künstlern, die du liebst, auch wenn du jeden Song schon kennst",
+      "optionB": "Lieber Konzerte von Bands entdecken, die du noch nicht kennst",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-317",
+      "optionA": "Lieber Science-Fiction – Zukunft, Technologie, was-wäre-wenn",
+      "optionB": "Lieber historische Romane – echte Epochen, fremde Welten aus der Vergangenheit",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-318",
+      "optionA": "Lieber Serien mit kurzen Episoden – 25 Minuten, schnell abgehakt",
+      "optionB": "Lieber Serien mit langen Episoden – 60 Minuten, aber richtig drin",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-319",
+      "optionA": "Lieber Bücher auf Empfehlung von Freunden lesen",
+      "optionB": "Lieber Bücher auf Empfehlung eines Algorithmus lesen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-320",
+      "optionA": "Lieber nachts allein Musik hören – kein Kommentar, nur du und die Lautsprecher",
+      "optionB": "Lieber Musik mit jemandem teilen – „Hör mal, diese Stelle!\"",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-321",
+      "optionA": "Lieber ein Buch kaufen und es sofort anfangen",
+      "optionB": "Lieber Bücher kaufen und eine kleine Sammlung aufbauen, bevor man sie liest",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-322",
+      "optionA": "Lieber Krimis im TV – Derrick, Tatort, Sturm der Liebe",
+      "optionB": "Lieber Prestige-Dramen – Breaking Bad, The Wire, qualitativ hochwertig",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-323",
+      "optionA": "Lieber auf Instagram Bilder teilen",
+      "optionB": "Lieber auf X oder Mastodon Gedanken teilen – Text, keine Bilder",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-324",
+      "optionA": "Lieber ein persönliches Konzert für 50 Leute",
+      "optionB": "Lieber ein Stadionkonzert für 50.000 Leute",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-325",
+      "optionA": "Lieber Musik-Playlists von anderen übernehmen – fertig, kein Aufwand",
+      "optionB": "Lieber eigene Playlists aufwendig selbst kuratieren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-326",
+      "optionA": "Lieber heute anfangen und morgen verbessern",
+      "optionB": "Lieber erst perfekt planen und dann starten",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-327",
+      "optionA": "Lieber offen sagen, wenn du jemanden nicht magst",
+      "optionB": "Lieber höflich bleiben und den Abstand still vergrößern",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-328",
+      "optionA": "Lieber vieles ausprobieren und vieles lassen",
+      "optionB": "Lieber weniges tun und dafür richtig gut darin werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-329",
+      "optionA": "Lieber auf sich selbst angewiesen sein",
+      "optionB": "Lieber ein starkes soziales Netz haben und darauf bauen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-330",
+      "optionA": "Lieber in einem Konflikt sofort Klarheit schaffen",
+      "optionB": "Lieber abwarten – Konflikte lösen sich manchmal von selbst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-331",
+      "optionA": "Lieber jetzt genießen und später sparen",
+      "optionB": "Lieber jetzt sparen und später in Ruhe genießen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-332",
+      "optionA": "Lieber große Risiken eingehen und dabei manchmal scheitern",
+      "optionB": "Lieber kleine sichere Schritte machen und langsam wachsen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-333",
+      "optionA": "Lieber spontan Entscheidungen treffen – Instinkt geht vor Plan",
+      "optionB": "Lieber Entscheidungen schlafen lassen – auch die kleinen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-334",
+      "optionA": "Lieber offen über das Gehalt reden – mit Kollegen, mit Freunden",
+      "optionB": "Lieber Gehalt für sich behalten – kein Vergleich, kein Neid",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-335",
+      "optionA": "Lieber einen Mentor haben, der dich führt",
+      "optionB": "Lieber selbst rausfinden, was zu tun ist – Mentor optional",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-336",
+      "optionA": "Lieber in einer NGO oder Non-Profit arbeiten – Sinn über Geld",
+      "optionB": "Lieber in einem profitorientierten Unternehmen arbeiten – und privat Gutes tun",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-337",
+      "optionA": "Lieber klar definierte Ziele haben – Meilensteine, Deadlines, KPIs",
+      "optionB": "Lieber nach Gefühl arbeiten – du merkst selbst, wann etwas fertig ist",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-338",
+      "optionA": "Lieber in einer Branche arbeiten, in der du etwas verändern kannst",
+      "optionB": "Lieber in einer stabilen Branche arbeiten, die sich bewährt hat",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-339",
+      "optionA": "Lieber Chef sein, der Entscheidungen trifft",
+      "optionB": "Lieber Berater sein, der Empfehlungen gibt – ohne die Last der Entscheidung",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-340",
+      "optionA": "Lieber nach der Arbeit komplett abschalten – kein Handy, keine Mails",
+      "optionB": "Lieber immer erreichbar bleiben – auch nach Feierabend, weil du dich so sicherer fühlst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-341",
+      "optionA": "Lieber mit einem einzigen Partner oder Kunden sehr tief arbeiten",
+      "optionB": "Lieber mit vielen verschiedenen Kunden oder Partnern breit aufgestellt sein",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-342",
+      "optionA": "Lieber ein Leben mit weniger Besitz, dafür mehr Freiheit und Flexibilität",
+      "optionB": "Lieber Stabilität durch Eigentum – Wohnung, Auto, Möbel – auch wenn es bindet",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-343",
+      "optionA": "Lieber Sharing Economy – alles teilen, nichts besitzen müssen",
+      "optionB": "Lieber alles eigene Besitz – keine Abhängigkeit von Plattformen und anderen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-344",
+      "optionA": "Lieber ein Sozialsystem, das jeden auffängt – auch auf Kosten höherer Steuern",
+      "optionB": "Lieber niedrigere Steuern und sich selbst um die eigene Absicherung kümmern",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-345",
+      "optionA": "Lieber eine Welt, in der jeder überall wohnen kann, ohne Visumpflicht",
+      "optionB": "Lieber eine Welt mit geordneter Migration und klar geregelten Grenzen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-346",
+      "optionA": "Lieber in einer Stadt mit kostenlosem WLAN überall",
+      "optionB": "Lieber keine öffentliche Überwachungsinfrastruktur, auch wenn das kostenloses WLAN ausschließt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-347",
+      "optionA": "Lieber es schneit an Weihnachten immer – garantiert, zuverlässig",
+      "optionB": "Lieber es bleibt immer grün zu Weihnachten – kein Schnee, kein Glatteis",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-348",
+      "optionA": "Lieber für immer 10 % schneller laufen können als alle anderen",
+      "optionB": "Lieber für immer 10 % weniger schlafen brauchen als alle anderen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-349",
+      "optionA": "Lieber der sein, dem alle ihre Probleme erzählen",
+      "optionB": "Lieber der sein, der immer die richtigen Lösungen hat – aber dem niemand erzählt, was das Problem war",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-350",
+      "optionA": "Lieber einmal im Jahr für eine Woche ein komplett anderes Leben führen – zufällig bestimmt",
+      "optionB": "Lieber immer in deinem eigenen Leben bleiben – mit allen Routinen und Sicherheiten",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-351",
+      "optionA": "Lieber immer dasselbe Parfüm oder Deo – dein Duft, wiedererkennbar",
+      "optionB": "Lieber je nach Stimmung und Saison wechseln",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-352",
+      "optionA": "Lieber ein Glas Wasser sofort nach dem Aufwachen trinken",
+      "optionB": "Lieber erst Kaffee – Wasser ist für später",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-353",
+      "optionA": "Lieber Treffen spontan absagen, wenn man keine Lust mehr hat",
+      "optionB": "Lieber trotzdem hingehen – du hast zugesagt, und Zuverlässigkeit zählt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-354",
+      "optionA": "Lieber immer denselben Friseur oder Barbier",
+      "optionB": "Lieber je nach Laune und Ort wechseln",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-355",
+      "optionA": "Lieber Wäsche aufhängen und an der Luft trocknen",
+      "optionB": "Lieber den Wäschetrockner nutzen – schneller, egal wie das Wetter ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-356",
+      "optionA": "Lieber bei schlechtem Wetter drinnen bleiben",
+      "optionB": "Lieber bei jedem Wetter raus – schlechtes Wetter gibt es nicht, nur falsche Kleidung",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-357",
+      "optionA": "Lieber im Winter warme Suppe essen",
+      "optionB": "Lieber im Winter genauso wie im Sommer essen – keine Saisons im Essen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-358",
+      "optionA": "Lieber immer das gleiche Frühstück – bewährt, keine Entscheidung nötig",
+      "optionB": "Lieber jeden Morgen etwas anderes frühstücken – Abwechslung als Tagesstart",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-359",
+      "optionA": "Lieber Musik beim Arbeiten – je nach Aufgabe variiert",
+      "optionB": "Lieber Stille beim Arbeiten – kein Ton im Hintergrund, maximale Konzentration",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-360",
+      "optionA": "Lieber direkt nach Hause nach einem langen Tag",
+      "optionB": "Lieber noch schnell irgendwo einkehren – Abstand zwischen Arbeit und Wohnung",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-361",
+      "optionA": "Lieber Erinnerungsfotos machen – festhalten, was schön war",
+      "optionB": "Lieber den Moment erleben ohne Kamera – du weißt noch, wie es sich angefühlt hat",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-362",
+      "optionA": "Lieber bei Freunden übernachten statt im Hotel",
+      "optionB": "Lieber immer eigenes Zimmer im Hotel – Privatsphäre, eigenes Bad, keine Rücksicht",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-363",
+      "optionA": "Lieber im Stau Musik oder Podcast hören – du machst was Sinnvolles",
+      "optionB": "Lieber im Stau einfach nur fahren und warten – du bist eh machtlos",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-364",
+      "optionA": "Lieber immer pünktlich schlafen gehen – Routine, Qualität, kein Schlafdefizit",
+      "optionB": "Lieber dann schlafen, wenn man müde ist – Körper kennt sich selbst am besten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-365",
+      "optionA": "Lieber Kunstausstellungen zeitgenössischer Künstler",
+      "optionB": "Lieber klassische Gemälde und Skulpturen aus vergangenen Jahrhunderten",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-366",
+      "optionA": "Lieber Hörbuch statt Buch lesen – die Stimme macht den Unterschied",
+      "optionB": "Lieber selbst lesen – dein Tempo, deine Betonung, deine Bilder",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-367",
+      "optionA": "Lieber Comedy-Specials auf Netflix",
+      "optionB": "Lieber Late-Night-Show mit aktuellen politischen Witzen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-368",
+      "optionA": "Lieber Lieblingssongs auf einer Party hören",
+      "optionB": "Lieber auf einer Party Musik entdecken, die du noch nie gehört hast",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-369",
+      "optionA": "Lieber Sportarten im Fernsehen verfolgen, die du selbst betreibst",
+      "optionB": "Lieber Sportarten im Fernsehen schauen, die du selbst nie spielen würdest",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-370",
+      "optionA": "Lieber einen Roman mit nur einem Erzähler – eine Perspektive, klar und nah",
+      "optionB": "Lieber Romane mit mehreren Erzählerperspektiven – komplex, vielschichtig",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-371",
+      "optionA": "Lieber Musik aus deiner Jugend hören – jeder Song eine Erinnerung",
+      "optionB": "Lieber aktuelle Musik entdecken – immer auf dem neuesten Stand",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-372",
+      "optionA": "Lieber im Kino in der Mitte sitzen – bestes Bild, beste Akustik",
+      "optionB": "Lieber am Rand sitzen – schnell raus, keine Nachbarn auf einer Seite",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-373",
+      "optionA": "Lieber eine Zeitung abonnieren und täglich lesen",
+      "optionB": "Lieber verschiedene Quellen frei kombinieren – keine Bindung, mehr Vielfalt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-374",
+      "optionA": "Lieber Serien mit vielen Cliffhangern – du willst immer wissen, was kommt",
+      "optionB": "Lieber ruhige Serien ohne Cliffhanger – gutes Erzählen braucht keine Tricks",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-375",
+      "optionA": "Lieber zu viel Empathie haben – du leidest mit, aber du verstehst auch mehr",
+      "optionB": "Lieber weniger Empathie – du bist stabiler, aber manchmal kälter als du willst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-376",
+      "optionA": "Lieber immer das Beste von Menschen denken – auch wenn du dich manchmal täuschst",
+      "optionB": "Lieber realistisch bleiben – du wirst weniger enttäuscht und dafür öfter positiv überrascht",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-377",
+      "optionA": "Lieber Dinge selbst ausprobieren, bevor du andere fragst",
+      "optionB": "Lieber erst andere fragen und dann selbst machen – warum das Rad neu erfinden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-378",
+      "optionA": "Lieber bei Unrecht schweigen und den Weg des geringsten Widerstands gehen",
+      "optionB": "Lieber Unrecht ansprechen – auch wenn es unbequem ist und nichts ändert",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-379",
+      "optionA": "Lieber der sein, der Fehler sofort zugibt und weitermacht",
+      "optionB": "Lieber der sein, der Fehler erst analysiert, bevor er sie zugibt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-380",
+      "optionA": "Lieber immer wissen, wie viel du wiegst",
+      "optionB": "Lieber keine Waage zu Hause – du merkst selbst, wie du dich fühlst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-381",
+      "optionA": "Lieber ein Job mit viel Außenterminen und Bewegung",
+      "optionB": "Lieber ein Job mit fester Basis – Schreibtisch, Routinen, kein Pendeln",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-382",
+      "optionA": "Lieber morgens im Büro ankommen, wenn noch niemand da ist",
+      "optionB": "Lieber ankommen, wenn das Büro schon voll ist und sofort loslegen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-383",
+      "optionA": "Lieber für ein Unternehmen arbeiten, das du dir selbst erklären kannst",
+      "optionB": "Lieber für ein komplexes Unternehmen arbeiten, das du nie ganz überblickst, aber fasziniert",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-384",
+      "optionA": "Lieber einen Job, bei dem du sichtbar Gutes tust",
+      "optionB": "Lieber einen Job, bei dem du im Hintergrund Effizienz schaffst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-385",
+      "optionA": "Lieber viel Urlaub am Stück – vier Wochen, dann erholt",
+      "optionB": "Lieber viele kurze Urlaube übers Jahr verteilt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-386",
+      "optionA": "Lieber Aufgaben nach Priorität abarbeiten – das Wichtigste zuerst",
+      "optionB": "Lieber nach Aufwand sortieren – Kleines zuerst, Großes am Ende",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-387",
+      "optionA": "Lieber in einem Unternehmen aufsteigen, das du von innen kennst",
+      "optionB": "Lieber den Job wechseln, wenn du nicht mehr wächst – auch wenn es unbequem ist",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-388",
+      "optionA": "Lieber einen Job mit klar geregelten Arbeitszeiten",
+      "optionB": "Lieber einen Job mit flexiblen Zeiten – auch wenn die Grenzen manchmal verschwimmen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-389",
+      "optionA": "Lieber Tempolimit auf Autobahnen einführen – Sicherheit, Umwelt, Vernunft",
+      "optionB": "Lieber freie Fahrt auf der Autobahn – Eigenverantwortung, Freiheit, deutsches Kulturgut",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-390",
+      "optionA": "Lieber für alle Menschen gleicher Zugang zu Bildung – staatlich finanziert, kostenlos",
+      "optionB": "Lieber Bildung als private Investition – wer mehr will, zahlt mehr",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-391",
+      "optionA": "Lieber Grundeinkommen für alle – bedingungslos, kein Antrag, kein Nachweis",
+      "optionB": "Lieber ein bedarfsgeprüftes Sozialsystem – nur wer es wirklich braucht, bekommt es",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-392",
+      "optionA": "Lieber in einer Stadt mit vielen Grünflächen und Parks",
+      "optionB": "Lieber in einer dichten, urbanen Stadt mit kurzen Wegen und wenig Natur",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-393",
+      "optionA": "Lieber staatlich regulierter Mietmarkt – Schutz für Mieter",
+      "optionB": "Lieber freier Mietmarkt – Angebot und Nachfrage regeln es besser als der Staat",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP2-394",
+      "optionA": "Lieber weniger Plastik im Alltag – Mehrweg, Stoff, Glas, auch wenn es lästiger ist",
+      "optionB": "Lieber praktisch bleiben – Einwegplastik, wenn es Sinn macht, Recycling als Kompromiss",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-395",
+      "optionA": "Lieber immer die perfekte Parkplatzlücke finden – auf Knopfdruck, immer",
+      "optionB": "Lieber immer einen freien Sitzplatz im Restaurant ohne Reservierung finden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-396",
+      "optionA": "Lieber dein Haustier für einen Tag sprechen hören können",
+      "optionB": "Lieber deinen Chef für einen Tag schweigen sehen – er kann nichts sagen, nur zuhören",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-397",
+      "optionA": "Lieber einmal im Jahr für einen Tag das perfekte Wetter bestellen",
+      "optionB": "Lieber einmal im Jahr für einen Tag perfekten Schlaf garantiert bekommen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-398",
+      "optionA": "Lieber eine Welt, in der alle Briefe sofort ankommen – weltweit, kostenlos",
+      "optionB": "Lieber eine Welt, in der alle Pakete weltweit am nächsten Tag geliefert werden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-399",
+      "optionA": "Lieber einmal im Leben alle Sprachen für 24 Stunden fließend sprechen",
+      "optionB": "Lieber einmal im Leben alle Musikinstrumente für 24 Stunden perfekt spielen können",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP2-400",
+      "optionA": "Lieber der beste Koch der Welt sein, der immer nur für sich kocht",
+      "optionB": "Lieber ein mittelmäßiger Koch sein, der die Menschen um ihn herum glücklich macht",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    }
+  ]
+}

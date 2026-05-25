@@ -1,0 +1,3508 @@
+{
+  "id": "question-pack-1",
+  "name": "Question Pack 1",
+  "source": "AllesGesagt_Fragen_Datenbank.xlsx",
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "AZ-016",
+      "optionA": "Immer pünktlich erscheinen, auch wenn alle anderen stets zu spät kommen",
+      "optionB": "Sich dem sozialen Rhythmus anpassen und entspannt zehn Minuten später eintreffen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-017",
+      "optionA": "Deine ungelesenen 2.847 E-Mails auf einen Schlag löschen",
+      "optionB": "Sie sorgfältig eine nach der anderen bearbeiten, koste es was es wolle",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-018",
+      "optionA": "Jemandem sagen, dass er Spinat zwischen den Zähnen hat",
+      "optionB": "Es diskret verschweigen und hoffen, er merkt es selbst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-019",
+      "optionA": "Für immer das Handy vergessen können, aber nie den Schlüssel",
+      "optionB": "Für immer den Schlüssel vergessen können, aber nie das Handy",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-020",
+      "optionA": "In einem makellosen, klinisch aufgeräumten Zuhause leben, das sich nie wirklich wie ein Zuhause anfühlt",
+      "optionB": "In einem liebevoll chaotischen, lebendigen Zuhause leben, das nie wirklich sauber ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-021",
+      "optionA": "Wissen, wann du sterben wirst, aber nicht wie",
+      "optionB": "Wissen, wie du sterben wirst, aber nicht wann",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-022",
+      "optionA": "Das Leben einer einzigen Person retten, die du liebst",
+      "optionB": "Das Leben von hundert fremden Menschen retten",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-023",
+      "optionA": "In einer Welt ohne Leid leben, in der aber auch keine echte, intensive Freude existiert",
+      "optionB": "In unserer Welt leben – mit all ihrem Schmerz und all ihrer Intensität",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-024",
+      "optionA": "Immer die vollständige Wahrheit sagen, auch wenn sie zerstört",
+      "optionB": "Klug dosieren, was du preisgibst, und damit die Kontrolle über Narrative behalten",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-025",
+      "optionA": "Deine eigene Überzeugung aufgeben, wenn alle anderen anderer Meinung sind",
+      "optionB": "An deiner Überzeugung festhalten, auch wenn du damit vollkommen allein bist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-026",
+      "optionA": "Als gefeierter Künstler sterben, der zu Lebzeiten in Armut lebte",
+      "optionB": "Als vergessener Bankmanager sterben, der ein Leben in Wohlstand führte",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-027",
+      "optionA": "Einen Job haben, den du liebst, der aber die Welt nicht besser macht",
+      "optionB": "Einen Job haben, der die Welt verändert, den du aber innerlich hasst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-028",
+      "optionA": "Chef eines Teams von brillanten, aber charakterlich unmöglichen Menschen sein",
+      "optionB": "Chef eines Teams von mittelmäßigen, aber harmonischen Menschen sein",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-029",
+      "optionA": "Für eine Idee bekannt sein, die du gar nicht hattest",
+      "optionB": "Eine großartige Idee gehabt haben, für die ein anderer den Ruhm erntet",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-030",
+      "optionA": "In einem Startup arbeiten, das scheitern könnte, aber für das du brennst",
+      "optionB": "In einem Konzern arbeiten, der stabil ist, aber in dem du dich jeden Tag ein bisschen verlierst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-031",
+      "optionA": "Alle Bücher der Weltliteratur gelesen haben, aber unfähig sein, jemals ein eigenes zu schreiben",
+      "optionB": "Ein einziges, unsterbliches Buch schreiben, aber danach nie wieder ein anderes lesen können",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-032",
+      "optionA": "Nur noch Vinylplatten hören dürfen, aber alles, was je aufgenommen wurde, ist verfügbar",
+      "optionB": "Den kompletten Streaming-Katalog nutzen dürfen, aber ausschließlich über Bluetooth-Kopfhörer mit 20 % Akku",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-033",
+      "optionA": "Immer das Buch gelesen haben, bevor der Film erscheint",
+      "optionB": "Den Film immer zuerst sehen und das Buch danach lesen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-034",
+      "optionA": "Jede neue Serie mit drei Jahren Verspätung schauen – dafür garantiert ohne Spoiler",
+      "optionB": "Jede neue Serie sofort schauen, aber die letzten drei Minuten jeder Folge sind gespoilert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-035",
+      "optionA": "In einer funktionierenden Meritokratie leben, in der Talent entscheidet",
+      "optionB": "In einer imperfekten Demokratie leben, in der der Konsens entscheidet",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-036",
+      "optionA": "In einer Welt, in der alle Menschen gleich reich sind, aber niemand besonders reich",
+      "optionB": "In einer Welt, in der einige sehr reich, aber die Mehrheit in akzeptablem Wohlstand lebt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-037",
+      "optionA": "In einer Welt leben, in der alle Meinungen gleich viel wert sind",
+      "optionB": "In einer Welt leben, in der Expertise entscheidet, wessen Meinung Gehör findet",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-038",
+      "optionA": "Wählen müssen, auch wenn du keine Partei gut findest",
+      "optionB": "Das Recht haben zu schweigen und nicht zu wählen, ohne soziale Konsequenzen zu tragen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-039",
+      "optionA": "In einer Stadt leben, in der alles fußläufig erreichbar ist, es aber nichts Spektakuläres gibt",
+      "optionB": "In einer atemberaubenden Metropole leben, in der du für jedes Ziel mindestens 45 Minuten unterwegs bist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-040",
+      "optionA": "Die Fähigkeit besitzen, zu fliegen – aber nur im Sitzen und maximal 1,5 Meter über dem Boden",
+      "optionB": "Die Fähigkeit besitzen, Gedanken zu lesen – aber ausschließlich bei Menschen, die du nicht magst",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-041",
+      "optionA": "Als Tier in einer zukünftigen, perfekten Welt reinkarniert werden",
+      "optionB": "Als Mensch in einem durchschnittlich kaputten Zeitalter der Vergangenheit reinkarniert werden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-042",
+      "optionA": "Herausfinden, dass die Erde seit 200 Jahren heimlich von Außerirdischen regiert wird, die einen guten Job machen",
+      "optionB": "Herausfinden, dass die Erde nur von Menschen regiert wird, die einen katastrophalen Job machen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-043",
+      "optionA": "Für immer körperlich 25 Jahre alt bleiben, aber jeden Tag geistig wachsen",
+      "optionB": "Körperlich normal altern, aber geistig auf dem Stand von 25 eingefroren bleiben",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-044",
+      "optionA": "In einer perfekten Simulation leben, die dich glücklich macht – und es wissen",
+      "optionB": "In der echten, leidvollen Realität leben – und es wissen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-045",
+      "optionA": "Einmal im Leben vor einer Million Menschen eine meisterhafte Rede halten",
+      "optionB": "Ein Leben lang in kleinen Gruppen tiefgründige Gespräche führen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-046",
+      "optionA": "Beim Scheitern eines großen Projekts öffentlich Verantwortung übernehmen",
+      "optionB": "Beim Scheitern still akzeptieren, dass die Schuld auf andere fällt, und nur innerlich wissen, was wirklich geschah",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-047",
+      "optionA": "Immer wissen, was andere wirklich über dich denken",
+      "optionB": "Immer im Glauben leben, dass andere dich mögen – auch wenn sie dich insgeheim nicht ausstehen können",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-048",
+      "optionA": "Das Handy für immer aufgeben, dafür unbeschränkten Zugang zu allen Bibliotheken der Welt haben",
+      "optionB": "Das Handy für immer behalten, aber nie wieder ein Buch lesen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-049",
+      "optionA": "In einer Ehe leben, die perfekt funktioniert, aber in der die Leidenschaft längst erloschen ist",
+      "optionB": "In einer stürmischen Beziehung leben, voller Konflikte und voller Intensität",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-050",
+      "optionA": "Täglich mit öffentlichen Verkehrsmitteln fahren und dabei Menschenschicksale beobachten",
+      "optionB": "Täglich allein im Auto fahren und dabei vollständig mit dir allein sein",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-051",
+      "optionA": "Ein Geheimnis einer Person verraten, das ihr schadet, aber der Gesellschaft nützt",
+      "optionB": "Das Geheimnis hüten und die gesellschaftliche Ungerechtigkeit stillschweigend weiterbestehen lassen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-052",
+      "optionA": "In einer Demokratie leben, in der 51 % eine Tyrannei der Mehrheit ausüben können",
+      "optionB": "In einem System mit aufgeklärten Eliten leben, die das Gemeinwohl im Blick haben, aber niemanden vertreten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-053",
+      "optionA": "Jeden Morgen aufwachen und genau wissen, wie der Tag verlaufen wird",
+      "optionB": "Jeden Morgen aufwachen ohne die geringste Ahnung, was der Tag bringen wird",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-054",
+      "optionA": "Das Universum als sinnlos und zufällig akzeptieren und trotzdem Bedeutung schaffen",
+      "optionB": "An einen höheren Sinn glauben, der alles erklärt – auch wenn er sich nie beweisen lässt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-055",
+      "optionA": "Der Mensch sein, der ein perfektes Netzwerk pflegt, aber keine einzige tiefe Freundschaft hat",
+      "optionB": "Der Mensch sein, der drei enge Freundschaften hat, die ihn vollständig tragen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-056",
+      "optionA": "Dein ganzes Leben einem einzigen, alles verzehrenden Projekt widmen",
+      "optionB": "Viele Projekte beginnen und keines vollenden, dabei aber ein reiches, vielfältiges Leben führen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-057",
+      "optionA": "Als Satiriker mehr politische Wirkung erzielen als jeder Leitartikel",
+      "optionB": "Als Journalist mit nüchterner Analyse mehr Wirkung erzielen als die cleverste Satire",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-058",
+      "optionA": "Jede Entscheidung deines Lebens einmal rückgängig machen können – aber nur eine einzige",
+      "optionB": "Keine einzige Entscheidung rückgängig machen können, aber alle Konsequenzen um 50 % abschwächen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-059",
+      "optionA": "Die Sprache einer Kultur perfekt sprechen, ohne ihre Geschichte zu kennen",
+      "optionB": "Die Geschichte einer Kultur vollständig kennen, ohne ihre Sprache zu sprechen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-060",
+      "optionA": "Ein Kind großziehen, das deine Werte komplett ablehnt, aber glücklich ist",
+      "optionB": "Ein Kind großziehen, das deine Werte vollständig teilt, aber darunter leidet",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-061",
+      "optionA": "In einer Welt leben, in der Schönheit demokratisiert ist – alle sehen gleich attraktiv aus",
+      "optionB": "In unserer Welt leben, in der Schönheit ungleich verteilt ist, mit allen Privilegien und Ungerechtigkeiten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-062",
+      "optionA": "Eine perfekt funktionierende Maschine sein, die nichts fühlt",
+      "optionB": "Ein fehlbarer Mensch sein, der fühlt und dabei regelmäßig scheitert",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-063",
+      "optionA": "Den Rest deines Lebens auf einer einsamen Insel mit der perfekten Bibliothek verbringen",
+      "optionB": "Den Rest deines Lebens in einer lärmenden Weltstadt verbringen, ohne ein einziges Buch",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-064",
+      "optionA": "Immer das letzte Wort haben, auch wenn du weißt, dass du unrecht hast",
+      "optionB": "Immer das erste Wort haben, auch wenn du weißt, dass dir niemand wirklich zuhört",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-065",
+      "optionA": "Einer Lüge glauben, die dich schützt und glücklich macht",
+      "optionB": "Die Wahrheit kennen, die dich verletzt, aber frei macht",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-066",
+      "optionA": "Im Supermarkt strategisch die kürzeste Schlange wählen und dabei fast immer falsch liegen",
+      "optionB": "Intuitiv irgendeine Schlange nehmen und das Ergebnis gelassen akzeptieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-067",
+      "optionA": "Nachrichten sofort beantworten, egal zu welcher Uhrzeit",
+      "optionB": "Nachrichten erst lesen, dann als „ungelesen\" markieren und die Antwort auf „später\" verschieben – das nie kommt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-068",
+      "optionA": "Den Wecker zehnmal snoozen und dafür jeden Morgen in echtem Stress aufwachen",
+      "optionB": "Beim ersten Klingeln aufstehen und dafür täglich um 5:30 Uhr die Stille genießen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-069",
+      "optionA": "Bei Erkältung tapfer zur Arbeit gehen und dabei alle anstecken",
+      "optionB": "Bei Erkältung zu Hause bleiben und drei Tage lang schlechtes Gewissen haben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-070",
+      "optionA": "Beim Einschlafen alle peinlichen Situationen der letzten zwanzig Jahre Revue passieren lassen",
+      "optionB": "Beim Einschlafen grandiose Zukunftspläne entwerfen, die man morgens vergessen hat",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-071",
+      "optionA": "In einer Welt leben, in der Gerechtigkeit immer siegt – aber Jahrzehnte auf sich warten lässt",
+      "optionB": "In einer Welt leben, in der Ungerechtigkeit schnell bereinigt wird, aber nie vollständig",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-072",
+      "optionA": "Den Sinn des Lebens kennen, ihn aber niemandem mitteilen können",
+      "optionB": "Den Sinn des Lebens nicht kennen, aber mit allen darüber reden können",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-073",
+      "optionA": "Alle eigenen schlechten Eigenschaften klar sehen, sie aber nicht ändern können",
+      "optionB": "Keine eigenen schlechten Eigenschaften erkennen und in blissfuller Unwissenheit leben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-074",
+      "optionA": "Der Täter sein, der tief und aufrichtig bereut",
+      "optionB": "Das Opfer sein, das nicht vergeben kann und es weiß",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-075",
+      "optionA": "Für etwas verantwortlich gemacht werden, das du nicht getan hast",
+      "optionB": "Für etwas nicht verantwortlich gemacht werden, das du tatsächlich getan hast",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-076",
+      "optionA": "Ein verkanntes Genie sein, das zu Lebzeiten nie anerkannt wird",
+      "optionB": "Ein übergefeiertes Mittelmaß sein, das überall und für alles gelobt wird",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-077",
+      "optionA": "Eine Karriere haben, die dich vollständig erfüllt, für die sich aber niemand interessiert",
+      "optionB": "Eine Karriere haben, die alle bewundern, die dich aber innerlich leer lässt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-078",
+      "optionA": "Bei der Arbeit die beste Version deiner selbst sein und im Privatleben versagen",
+      "optionB": "Im Privatleben aufblühen und bei der Arbeit dauerhaft Mittelmaß bleiben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-079",
+      "optionA": "30 Jahre lang jeden Tag pünktlich um 6 Uhr aufstehen und strukturiert durcharbeiten",
+      "optionB": "30 Jahre lang nachts brillante Ideen haben und dabei chronisch zu spät kommen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-080",
+      "optionA": "Das Unternehmen retten und dabei 200 Stellen abbauen müssen",
+      "optionB": "Das Unternehmen scheitern lassen und damit 200 Jobs sofort verlieren",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-081",
+      "optionA": "Kulturell für immer in den 1990ern eingefroren sein – Musik, Film, Stil, Humor",
+      "optionB": "Kulturell immer am Puls der Gegenwart sein, aber nichts davon als „deine Ära\" empfinden",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-082",
+      "optionA": "Für immer keine Musik mehr hören können, dafür jeden Text der Weltliteratur lesen dürfen",
+      "optionB": "Für immer kein Buch mehr lesen können, dafür die gesamte Musikgeschichte unendlich oft hören dürfen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-083",
+      "optionA": "Ein weltbekanntes Gemälde besitzen, es aber niemandem zeigen dürfen",
+      "optionB": "Dasselbe Gemälde niemals besitzen, es aber jederzeit im Museum besuchen können",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-084",
+      "optionA": "In einer Welt ohne Kino leben – kein Film je wieder auf der großen Leinwand",
+      "optionB": "In einer Welt ohne Theater leben – keine Bühne, keine Live-Aufführung je wieder",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-085",
+      "optionA": "Den bedeutendsten Roman des Jahrhunderts schreiben, aber anonym bleiben müssen",
+      "optionB": "Einen mittelmäßigen Roman schreiben und damit weltberühmt werden",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-086",
+      "optionA": "In einer Welt leben, in der alle Menschen dieselbe politische Meinung haben – ewiger Friede, kein Diskurs",
+      "optionB": "In unserer Welt mit ihrer erschöpfenden, manchmal produktiven Meinungsvielfalt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-087",
+      "optionA": "In einer Welt ohne Nationalstaaten leben – eine einzige Menschheit, eine Verwaltung, eine Kultur",
+      "optionB": "In unserer Welt mit all ihren nationalen Identitäten, Kulturen und Konflikten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-088",
+      "optionA": "Für offene Grenzen weltweit stimmen, auch wenn das kurzfristig zu Chaos führt",
+      "optionB": "Für strikte Grenzkontrolle stimmen, auch wenn das kurzfristig Ungerechtigkeit bedeutet",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-089",
+      "optionA": "Ein Politiker sein, der lügt, aber damit echtes Gutes für die Gesellschaft bewirkt",
+      "optionB": "Ein Politiker sein, der immer die Wahrheit sagt, aber damit nie etwas bewegt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-090",
+      "optionA": "Einer Partei treu bleiben, auch wenn sie sich von ihren Idealen entfernt hat",
+      "optionB": "Die Partei wechseln, wenn eine andere deine Werte besser vertritt – auch wenn das als Verrat gilt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-091",
+      "optionA": "Jede Sprache der Welt fließend sprechen – dafür aber deine Muttersprache vollständig vergessen",
+      "optionB": "Nur deine Muttersprache sprechen, sie aber perfekter beherrschen als irgendjemand je zuvor",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-092",
+      "optionA": "Niemals Hunger spüren, aber dafür auch nie das sinnliche Vergnügen des Essens kennen",
+      "optionB": "Immer leicht hungrig sein, dafür aber jeden Bissen als intensiven Moment des Glücks erleben",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-093",
+      "optionA": "In einer Welt leben, in der alle Menschen telepathisch verbunden sind – keine Geheimnisse, keine Einsamkeit",
+      "optionB": "In unserer Welt absoluter geistiger Einsamkeit und vollständiger Gedankenfreiheit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-094",
+      "optionA": "Für 24 Stunden vollständig unsichtbar sein",
+      "optionB": "Für 24 Stunden alle Gedanken aller Menschen in deiner Umgebung lesen können",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-095",
+      "optionA": "Die Vergangenheit einmal für fünf Minuten beobachten können – kein Eingreifen möglich",
+      "optionB": "Die Zukunft einmal für fünf Minuten sehen können – kein Eingreifen möglich",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-096",
+      "optionA": "Auf Reisen immer zu viel einpacken und den zentnerschweren Koffer durch jede Stadt schleppen",
+      "optionB": "Auf Reisen immer zu wenig einpacken und ständig improvisieren, kaufen, improvisieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-097",
+      "optionA": "Der Mensch sein, der alle Geburtstage vergisst, aber mit spontanen Gesten glänzt",
+      "optionB": "Der Mensch sein, der alle Geburtstage kennt, beim Geschenk aber stets kapituliert",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-098",
+      "optionA": "Immer streng nach Rezept kochen und dafür verlässlich solide Ergebnisse liefern",
+      "optionB": "Immer frei improvisieren – manchmal ein Desaster, manchmal ein zufälliges Meisterwerk",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-099",
+      "optionA": "Einen Film, den du liebst, für immer immer wieder sehen können, bis in die Ewigkeit",
+      "optionB": "Jeden Film nur einmal sehen – dafür aber jedes Mal mit der Frische des ersten Mals",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-100",
+      "optionA": "Dein Leben akribisch planen und jeden unerwarteten Zufall systematisch ausschließen",
+      "optionB": "Deinem Instinkt folgen, nie wirklich planen und das Chaos als ultimative Freiheit begreifen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-101",
+      "optionA": "In einer Welt, in der alle Menschen stets moralisch korrekt handeln – aber ohne freien Willen",
+      "optionB": "In unserer Welt, in der echter freier Wille existiert, aber regelmäßig falsch eingesetzt wird",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-102",
+      "optionA": "Alle schönen Erinnerungen perfekt konservieren, aber alle schmerzhaften vergessen müssen",
+      "optionB": "Alle schmerzhaften Erfahrungen erinnern und als Antrieb nutzen, aber die schönen dabei verblassen sehen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-103",
+      "optionA": "Dankbar sein für das, was du hast, und nie nach mehr streben – vollständige innere Ruhe",
+      "optionB": "Immer nach mehr streben, dabei aber nie zur Ruhe kommen – vollständige innere Unruhe",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-104",
+      "optionA": "In einer Welt ohne Vergebung leben – jeder Fehler bleibt für immer definierend",
+      "optionB": "In einer Welt ohne bleibende Konsequenzen leben – jeder Fehler ist nach 24 Stunden vergessen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-105",
+      "optionA": "Sicher sein, im Leben das Richtige getan zu haben, es aber nie beweisen können",
+      "optionB": "Unsicher sein, ob du das Richtige getan hast, aber von allen anderen dafür anerkannt werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-106",
+      "optionA": "Den Rest deines Berufslebens als Pionier in einem völlig neuen Feld arbeiten – alles unbekannt",
+      "optionB": "Als unangefochtener Meister in einem etablierten Feld arbeiten – alles bekannt, alles beherrschbar",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-107",
+      "optionA": "Einmal in deiner Karriere spektakulär und öffentlich scheitern und daran endgültig wachsen",
+      "optionB": "Niemals wirklich scheitern und damit nie wissen, was du wirklich aushältst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-108",
+      "optionA": "Geliebt werden für eine Arbeit, die du insgeheim für deine schwächste hältst",
+      "optionB": "Kritisiert werden für eine Arbeit, die du persönlich für dein Meisterwerk hältst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-109",
+      "optionA": "Allein arbeiten, alle Lorbeeren ernten und alle Fehler allein verantworten",
+      "optionB": "Im Team arbeiten, Erfolge teilen und Fehler gemeinsam tragen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-110",
+      "optionA": "Eine sichere Karriere mit klar definierten Aufstiegsmöglichkeiten und vorhersehbarer Zukunft",
+      "optionB": "Eine unsichere Karriere mit unbegrenztem Potenzial und vollständiger Ungewissheit",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-111",
+      "optionA": "In einer Welt ohne soziale Medien aufgewachsen sein – weniger Vergleiche, weniger Reichweite",
+      "optionB": "In einer Welt mit sozialen Medien aufwachsen – mehr Vernetzung, mehr permanenter Selbstinszenierungsdruck",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-112",
+      "optionA": "Den letzten bedeutenden Roman der Weltliteratur geschrieben haben",
+      "optionB": "Die letzte große Symphonie der Musikgeschichte komponiert haben",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-113",
+      "optionA": "Einer Kunstform dein Leben widmen, die niemanden interessiert, die du aber leidenschaftlich liebst",
+      "optionB": "Eine Kunstform betreiben, die alle lieben, die dich aber heimlich bis auf die Knochen langweilt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-114",
+      "optionA": "Der Mensch sein, der immer alle kulturellen Referenzen kennt und mühelos versteht",
+      "optionB": "Der Mensch sein, der brillante Referenzen macht, die niemand versteht – die aber perfekt wären, wenn alle sie täten",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-115",
+      "optionA": "Niemals wieder ein Konzert verpassen – dafür aber niemals alleine Musik hören können",
+      "optionB": "Niemals wieder ein Konzert besuchen – dafür Musik immer in vollkommener, heiliger Einsamkeit erleben",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-116",
+      "optionA": "Im Fahrstuhl das Gespräch mit Fremden konsequent vermeiden – Blick aufs Handy, Ende der Geschichte",
+      "optionB": "Im Fahrstuhl immer das Gespräch suchen, auch wenn beide Seiten es eigentlich nicht wollen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-117",
+      "optionA": "Unter Online-Artikeln die Kommentare lesen und sich dabei langsam den Glauben an die Menschheit abtrainieren",
+      "optionB": "Kommentarspalten konsequent ignorieren und in wohliger Unkenntnis der Abgründe leben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-118",
+      "optionA": "Alles Unbenutzte sofort wegwerfen – radikal, befreiend, manchmal bereut",
+      "optionB": "Alles horten für den Tag, an dem man es vielleicht doch noch braucht – der nie kommt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-119",
+      "optionA": "Nachrichten jeden Morgen als erstes lesen und in Weltschmerz in den Tag starten",
+      "optionB": "Nachrichten vollständig aus dem Leben streichen und in strukturierter Unkenntnis Entscheidungen treffen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-120",
+      "optionA": "Im Café arbeiten, umgeben von produktivem Rauschen und fremden Dramen",
+      "optionB": "Zu Hause in absolutem Schweigen arbeiten und dabei die eigene Prokrastination als einzige Ablenkung haben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-121",
+      "optionA": "Frei sein und dabei allein",
+      "optionB": "Eingeschränkt sein und dabei vollständig geliebt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-122",
+      "optionA": "Unsterblich sein, sich aber über Jahrhunderte so sehr verändern, dass du dich nicht mehr erkennst",
+      "optionB": "Sterblich sein und damit als das enden, was du immer warst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-123",
+      "optionA": "Wissen, welche Entscheidung in deinem Leben die richtige gewesen wäre – und es nicht mehr ändern können",
+      "optionB": "Nie wissen, welche Entscheidung die richtige war – aber jede davon vollständig leben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-124",
+      "optionA": "Für Gerechtigkeit einmal ungerecht handeln",
+      "optionB": "Für den Frieden eine Ungerechtigkeit stillschweigend ertragen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-125",
+      "optionA": "Als moralische Instanz gelten, obwohl du weißt, dass du es nicht verdienst",
+      "optionB": "Als moralisch zweifelhaft gelten, obwohl du weißt, dass dein Handeln das Richtige war",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-126",
+      "optionA": "In einem Beruf arbeiten, der in 20 Jahren verschwunden sein wird, aber jetzt deinen Lebensunterhalt sichert",
+      "optionB": "In einem Beruf arbeiten, der in 20 Jahren die Welt prägt, der dich aber jetzt kaum ernährt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-127",
+      "optionA": "Immer der Mentor sein, der gibt – und nie der Lehrling, der empfängt",
+      "optionB": "Immer der Lehrling sein, der wächst – und nie der Mentor, der formt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-128",
+      "optionA": "Bekannt sein als jemand, der immer pünktlich liefert – aber solide, nie brillant",
+      "optionB": "Bekannt sein als jemand, der immer zu spät liefert – aber wenn, dann außergewöhnlich",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-129",
+      "optionA": "Den ganzen Tag einen Beruf ausüben, den du liebst, aber dabei kaum mit Menschen sprechen",
+      "optionB": "Den ganzen Tag mit Menschen arbeiten in einem Beruf, der dich kalt lässt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-130",
+      "optionA": "In deiner Karriere immer fair spielen und damit nie ganz nach oben kommen",
+      "optionB": "Strategisch rücksichtslos sein, ganz nach oben kommen – und damit leben müssen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-131",
+      "optionA": "Alle Kunst intellektuell vollständig verstehen, aber nichts davon jemals emotional fühlen",
+      "optionB": "Nichts über Kunsttheorie wissen, aber von manchen Werken so bewegt werden, dass du weinst",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-132",
+      "optionA": "Den letzten Satz eines Buches immer zuerst lesen, bevor du auf Seite 1 beginnst",
+      "optionB": "Niemals den letzten Satz lesen, auch wenn die Spannung unerträglich ist",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-133",
+      "optionA": "In einer Welt, in der alle Musik KI-generiert ist und kein Mensch mehr ein Instrument spielt",
+      "optionB": "In einer Welt, in der alle Musik live gespielt wird, aber keine einzige Aufnahme existiert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-134",
+      "optionA": "Den unveröffentlichten letzten Roman deines Lieblingsautors lesen, den er aus gutem Grund unter Verschluss hielt",
+      "optionB": "Das Manuskript niemals öffnen und das Geheimnis für immer wahren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-135",
+      "optionA": "Die Sprache der Mathematik perfekt beherrschen und damit die Welt erklären können",
+      "optionB": "Die Sprache der Poesie perfekt beherrschen und damit die Welt fühlen lassen können",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-136",
+      "optionA": "In einer Welt leben, in der alle Lügen sofort als solche erkannt werden – kein Bluff, kein Takt, keine Diplomatie",
+      "optionB": "In einer Welt leben, in der alle Wahrheiten sofort bezweifelt werden – Fakten sind nur eine weitere Meinung",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-137",
+      "optionA": "In einer Gesellschaft leben, die Fehler hart bestraft, aber daraus lernt und sich weiterentwickelt",
+      "optionB": "In einer Gesellschaft leben, die Fehler stets verzeiht, aber sie daher immer wieder begeht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-138",
+      "optionA": "Für eine Vermögenssteuer stimmen, die auch dein eigenes Vermögen schmälert",
+      "optionB": "Gegen eine solche Steuer stimmen, auch wenn du weißt, dass andere sie bitter nötig hätten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-139",
+      "optionA": "In einer Welt leben, in der alle Informationen vollständig frei zugänglich sind – auch die gefährlichen",
+      "optionB": "In einer Welt leben, in der alle Informationen von Experten kuratiert werden – auch die unbequemen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-140",
+      "optionA": "Das Wahlrecht auf alle ausdehnen – ohne Alters- oder Bildungsgrenze, bedingungslos",
+      "optionB": "Das Wahlrecht an einen nachgewiesenen Grundwissenstest zur Demokratie knüpfen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-141",
+      "optionA": "Mit deinem zehnjährigen Ich für einen einzigen Tag die Rollen tauschen",
+      "optionB": "Mit deinem achtzigjährigen Ich für einen einzigen Tag die Rollen tauschen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-142",
+      "optionA": "Für immer nur noch in einer einzigen Stadt der Welt leben dürfen – du wählst sie jetzt, sofort",
+      "optionB": "Unbegrenzt durch die Welt reisen dürfen, aber nirgendwo länger als drei Wochen bleiben",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-143",
+      "optionA": "Einmal eine Stunde mit der klügsten Persönlichkeit der gesamten Menschheitsgeschichte sprechen",
+      "optionB": "Hundert Stunden mit zehn der interessantesten Zeitgenossen verbringen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-144",
+      "optionA": "Dein Name in 500 Jahren auf jedem Kontinent bekannt sein – du weißt aber nicht warum",
+      "optionB": "Dein Name in 500 Jahren vollständig vergessen sein – du weißt aber genau, warum",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-145",
+      "optionA": "Die Fähigkeit haben, jede Pflanze zum Blühen zu bringen, die du berührst – aber jedes Tier flieht vor dir",
+      "optionB": "Die Fähigkeit haben, jedes Tier zu zähmen, das du berührst – aber jede Pflanze stirbt in deiner Nähe",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-146",
+      "optionA": "Dein Leben akribisch nach Plan gestalten und jeden Zufall systematisch ausschließen",
+      "optionB": "Deinem Instinkt blind folgen, nie planen und das Chaos als ultimative Form der Freiheit begreifen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-147",
+      "optionA": "In einem Restaurant immer das bestellen, was der Kellner empfiehlt – bedingungslos",
+      "optionB": "Die Karte stundenlang studieren, dann das bestellen, was du sowieso immer nimmst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-148",
+      "optionA": "Den Film im Kino auch dann zu Ende schauen, wenn er nach 20 Minuten öde ist",
+      "optionB": "Aufstehen und gehen, wenn ein Film nach 20 Minuten öde ist – auch unter den Blicken aller",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-149",
+      "optionA": "Mit dem Vorgesetzten per Du sein und dafür die professionelle Distanz verlieren",
+      "optionB": "Beim förmlichen Sie bleiben und dafür niemals als Teil des inneren Zirkels gelten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-150",
+      "optionA": "Wissen, wer hinter einem viral gegangenen anonymen Post steckt – und es für dich behalten",
+      "optionB": "Nicht wissen, wer dahintersteckt, und ewig mit der Neugier leben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-151",
+      "optionA": "Alles, was dir lieb und teuer ist, eines Tages weggeben und dafür vollständig frei sein",
+      "optionB": "Deine Schätze hüten – materiell und emotional – und dafür immer ein klein wenig gefangen bleiben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-152",
+      "optionA": "Wissen, dass du eine Nebenfigur im Leben eines anderen Menschen bist",
+      "optionB": "Überzeugt sein, der Protagonist deines eigenen Lebens zu sein – auch ohne jeden Beweis",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-153",
+      "optionA": "Die Welt nachhaltig verbessern, aber dafür nicht in Erinnerung bleiben",
+      "optionB": "In der Erinnerung der Menschen fortleben, ohne die Welt wirklich verbessert zu haben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-154",
+      "optionA": "Dem Schmerz ins Gesicht sehen, der kurz weh tut, aber langfristig heilt",
+      "optionB": "Der Bequemlichkeit nachgeben, die gerade gut tut, aber langfristig schadet",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-155",
+      "optionA": "Für das Gemeinwohl einmal gegen die Interessen deiner nächsten Angehörigen handeln",
+      "optionB": "Für deine Familie einmal gegen das Gemeinwohl handeln",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-156",
+      "optionA": "Das erste Startup gründen, das die Welt verändert – dann scheitern und nie wieder etwas Bedeutendes tun",
+      "optionB": "30 Jahre unauffällig solide Arbeit leisten und dann mit einem letzten Meisterwerk alles überstrahlen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-157",
+      "optionA": "Den besten Rat deines Lebens von einem völlig Fremden erhalten haben",
+      "optionB": "Den schlechtesten Rat deines Lebens von deinem engsten Vertrauten erhalten haben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-158",
+      "optionA": "Einmal in deiner Karriere ein hohes Risiko eingehen, das sich vollständig auszahlt",
+      "optionB": "Niemals ein Risiko eingehen und dafür nie das Hoch kennen, aber auch nie das Tief",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-159",
+      "optionA": "Geliebt werden für eine Arbeit, die du insgeheim für deine schwächste hältst",
+      "optionB": "Kritisiert werden für eine Arbeit, die du für dein persönliches Meisterwerk hältst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-160",
+      "optionA": "Das eigene Unternehmen aufgeben, wenn es moralisch kompromittiert ist – auch wenn du damit alles verlierst",
+      "optionB": "Das eigene Unternehmen weiterführen, einen moralischen Kompromiss akzeptieren und rationalisieren",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-161",
+      "optionA": "In einer Welt ohne Humor leben – alles ist ernst, präzise und verlässlich",
+      "optionB": "In einer Welt ohne Ernst leben – alles ist witzig, leicht und letztlich bedeutungslos",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-162",
+      "optionA": "Kulturell immer zu früh dran sein – Trends vorhersagen, aber nie ihren Höhepunkt erleben",
+      "optionB": "Kulturell immer zu spät dran sein – Trends erst nach ihrer Blüte entdecken, dafür aber mit Tiefgang",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-163",
+      "optionA": "In einer Welt leben, in der Popkultur komplett verschwunden ist – kein Mainstream, keine Massenproduktion",
+      "optionB": "In einer Welt leben, in der Hochkultur vollständig demokratisiert ist – jeder hat Zugang, niemand einen Vorsprung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-164",
+      "optionA": "Das einzige Exemplar eines verlorenen Kunstwerks besitzen, es aber nie zeigen dürfen",
+      "optionB": "Das verlorene Kunstwerk der Öffentlichkeit übergeben und dabei jedes persönliche Anrecht daran aufgeben",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-165",
+      "optionA": "Den Rest deines Lebens die Musik hören, die du mit 17 geliebt hast – und nichts Neues mehr entdecken",
+      "optionB": "Den Rest deines Lebens immer nur neue Musik entdecken – und dabei nie mehr das Gefühl des Vertrauten haben",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-166",
+      "optionA": "Jemandem auf der Straße sagen, dass er etwas fallen gelassen hat – auch wenn es persönlichen Aufwand bedeutet",
+      "optionB": "Es ignorieren und weitergehen, weil die Welt es auch so regelt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-167",
+      "optionA": "Mit einem Stift in ein Buch schreiben, unterstreichen, Gedanken ranschreiben – es lebendig machen",
+      "optionB": "Ein Buch niemals markieren oder beschreiben – Bücher sind unverletzliche Objekte",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-168",
+      "optionA": "Im Urlaub alle Sehenswürdigkeiten pflichtbewusst abhaken und abends erschöpft, aber kulturell gesättigt ins Bett fallen",
+      "optionB": "Gar nichts planen, einfach schlendern und riskieren, das Wichtigste zu verpassen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-169",
+      "optionA": "Sich für einen Fehler entschuldigen, auch wenn du das Gefühl hast, dass der andere mindestens genauso schuld war",
+      "optionB": "Schweigen und auf eine organische Auflösung warten, die meistens nicht kommt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-170",
+      "optionA": "Bei einer Party früher gehen, auch wenn du gerade das beste Gespräch des Abends führst",
+      "optionB": "Immer bis zum bitteren Ende bleiben, auch wenn du seit Stunden innerlich weg bist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-171",
+      "optionA": "Das WLAN-Passwort sofort herausrücken, sobald Gäste eintreten",
+      "optionB": "Es absichtlich eine angemessene Weile zurückhalten und beobachten, wie lange es dauert, bis jemand fragt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-172",
+      "optionA": "Den Kühlschrank vollständig aufräumen und aufbrauchen, bevor du neu einkaufst",
+      "optionB": "Einfach obendrauf schichten, was neu ist, und die Archäologie des Inhalts ignorieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-173",
+      "optionA": "Sich täglich 30 Minuten gezielt langweilen – kein Handy, kein Input, nur Stille",
+      "optionB": "Jede freie Sekunde mit Content, Podcasts oder Nachrichten füllen, weil Langeweile sich falsch anfühlt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-174",
+      "optionA": "Das Böse in sich klar erkennen, benennen und damit umgehen",
+      "optionB": "Das Böse in sich verleugnen – und dadurch für andere gefährlich werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-175",
+      "optionA": "Für die eigene Überzeugung leiden, weil man es nicht anders kann",
+      "optionB": "Die eigene Überzeugung flexibel anpassen, um das Leiden zu vermeiden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-176",
+      "optionA": "Sterblichkeit als das akzeptieren, was dem Leben erst Bedeutung und Dringlichkeit verleiht",
+      "optionB": "Sterblichkeit als die einzige echte, unverzeihliche Tragödie des menschlichen Daseins betrachten",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-177",
+      "optionA": "In einer Welt leben, in der alle Menschen exakt gleich behandelt werden",
+      "optionB": "In einer Welt leben, in der alle Menschen gerecht behandelt werden – was nicht dasselbe ist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-178",
+      "optionA": "Der Erste sein, der eine neue Idee hat – und dafür ausgelacht wird",
+      "optionB": "Der Zweite sein, der sie popularisiert – und dafür gefeiert wird",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-179",
+      "optionA": "Einem engen Freund eine Wahrheit sagen, die seine gesamte Weltanschauung erschüttert",
+      "optionB": "Die Wahrheit für sich behalten und ihn in seiner komfortablen, aber falschen Illusion lassen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-180",
+      "optionA": "Die Verantwortung für einen Fehler übernehmen, den du nicht gemacht hast, um jemanden zu schützen",
+      "optionB": "Schweigen und die Person, die den Fehler gemacht hat, selbst in die Verantwortung entlassen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-181",
+      "optionA": "Als Kind auf einer liebevollen Lüge aufgebaut worden sein – und jetzt die Wahrheit kennen und trotzdem dankbar sein",
+      "optionB": "Als Kind auf einer harten Wahrheit aufgebaut worden sein, die dir Chancen genommen, aber Klarheit gegeben hat",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-182",
+      "optionA": "Der Chef sein, den alle mögen, dem aber niemand wirklich zuhört",
+      "optionB": "Der Chef sein, den alle respektieren, den aber niemand wirklich mag",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-183",
+      "optionA": "Für einen Job, der dich begeistert, alle sozialen Bindungen hinter sich lassen und in eine neue Stadt ziehen",
+      "optionB": "Den Job ablehnen und für die sozialen Bindungen bleiben – und es nie ganz vergessen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-184",
+      "optionA": "Der Erfinder einer Technologie sein, die die Welt verändert – zum Guten und zum Schlechten zugleich",
+      "optionB": "Der Ethiker sein, der die Folgen dieser Technologie klar benennt, sie aber nicht aufhalten kann",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-185",
+      "optionA": "In einem Beruf arbeiten, in dem du täglich messbare Ergebnisse siehst – Zahlen, Produkte, Abschlüsse",
+      "optionB": "In einem Beruf arbeiten, dessen Wirkung sich erst in Generationen zeigt und den du selbst nicht mehr erlebst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-186",
+      "optionA": "Im Meeting immer der sein, der spricht, Themen setzt und die Richtung vorgibt",
+      "optionB": "Im Meeting der sein, der zuhört – und am Ende den einen Satz sagt, der alles verändert",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-187",
+      "optionA": "Genau einmal in eine absolute berufliche Sackgasse geraten und von null anfangen müssen",
+      "optionB": "Immer einen Ausweg finden und dadurch nie die rohe Befreiung des radikalen Neuanfangs kennen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-188",
+      "optionA": "Deine besten Arbeitsjahre in einem sterbenden Beruf verbringen – mit voller Hingabe",
+      "optionB": "Rechtzeitig umsteigen, immer aber das Gefühl tragen, nicht alles gegeben zu haben",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-189",
+      "optionA": "Für deine Arbeit in einem Unternehmen bekannt werden, das du moralisch ablehnst",
+      "optionB": "In einem Unternehmen arbeiten, das du vollständig unterstützt, aber das kaum jemand kennt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-190",
+      "optionA": "Das Original immer dem Remake vorziehen – ausnahmslos und prinzipiell",
+      "optionB": "Das Remake dem Original vorziehen, wenn es objektiv besser ist – und dafür die Blicke ertragen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-191",
+      "optionA": "Die literarische Biografie deines Lieblingsautors lesen und dabei all seine dunklen Seiten entdecken",
+      "optionB": "Die Person hinter der Kunst im Mythos belassen und nur die Werke kennen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-192",
+      "optionA": "Für immer nur Schwarzweißfilme schauen – dafür aber die gesamte Filmgeschichte zugänglich",
+      "optionB": "Nur Farbfilme schauen – dafür aber alles, was je in Farbe gedreht wurde",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-193",
+      "optionA": "In einer Welt ohne Nostalgie leben – kein Zurückschauen, kein Heimweh, keine Retrowellen",
+      "optionB": "In einer Welt leben, die vollständig von Nostalgie beherrscht wird und dabei aufgehört hat, Neues zu schaffen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-194",
+      "optionA": "Alle Alben deines Lieblingskünstlers gut finden, aber keines wirklich lieben",
+      "optionB": "Ein einziges Album dieses Künstlers absolut lieben und alles andere nur höflich ertragen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-195",
+      "optionA": "Niemals wieder einen schlechten Film zu Ende schauen – konsequent aufstehen und gehen",
+      "optionB": "Jeden Film zu Ende schauen, egal wie schlecht, weil man ihm die Chance schuldet",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-196",
+      "optionA": "In einer Welt ohne Popkultur aufwachsen – kein Mainstream, keine Massenphänomene, keine gemeinsamen Referenzen",
+      "optionB": "In einer Welt, in der Hochkultur vollständig demokratisiert ist – alle haben Zugang, niemand mehr einen Vorsprung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-197",
+      "optionA": "Den Roman, den du liebst, verfilmt sehen wollen – und enttäuscht werden",
+      "optionB": "Den Roman nicht verfilmt sehen wollen – und es trotzdem passiert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-198",
+      "optionA": "In einer vollständig überwachten Gesellschaft ohne Verbrechen leben",
+      "optionB": "In einer vollständig freien Gesellschaft mit allen Konsequenzen dieser Freiheit",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-199",
+      "optionA": "Eine Weltregierung mit echter Machtfülle befürworten – eine Menschheit, eine Entscheidungsinstanz",
+      "optionB": "Die heutige Staatenwelt mit all ihrer Rivalität, Ineffizienz und kulturellen Vielfalt verteidigen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-200",
+      "optionA": "Das bedingungslose Grundeinkommen einführen, auch wenn ein Teil der Gesellschaft damit buchstäblich nichts tut",
+      "optionB": "Es ablehnen, weil gesellschaftlicher Zusammenhalt Leistungserwartung braucht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-201",
+      "optionA": "Für den Schutz der Umwelt auf persönlichen Wohlstand verzichten, der dir objektiv zusteht",
+      "optionB": "Den Wohlstand beanspruchen und die ökologischen Konsequenzen mit Kompensationsversprechen rationalisieren",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-202",
+      "optionA": "In einer Welt leben, in der Nachrichten ohne Emotion und Storytelling vermittelt werden – reine, trockene Fakten",
+      "optionB": "In einer Welt, in der Nachrichten als Narrative aufbereitet werden, die berühren und dabei manchmal verzerren",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-203",
+      "optionA": "Zivilcourage zeigen, die dir persönlich schadet, aber anderen direkt nützt",
+      "optionB": "Die Situation bewusst ignorieren, weil du erkennst, dass der persönliche Preis zu hoch ist",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-204",
+      "optionA": "Eine Demokratie verteidigen, in der gerade dein ärgster politischer Gegner die Mehrheit hat",
+      "optionB": "Eine wohlmeinende Autokratie akzeptieren, in der zufällig deine Werte regieren",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-205",
+      "optionA": "Den Klimawandel mit einer globalen Notmaßnahme bekämpfen, die massive persönliche Freiheiten einschränkt",
+      "optionB": "Mit freiwilligen Maßnahmen vorgehen, die moralisch sauber sind, aber zu langsam greifen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-206",
+      "optionA": "In einem Land leben, das militärisch stark, aber kulturell verarmt ist",
+      "optionB": "In einem Land leben, das militärisch schutzlos, aber kulturell außergewöhnlich reich ist",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-207",
+      "optionA": "Jeden Menschen, den du triffst, für genau drei Sekunden vollständig durchschauen – Motive, Ängste, Sehnsüchte",
+      "optionB": "Von niemanden je wirklich durchschaut werden können – absolute innere Unzugänglichkeit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-208",
+      "optionA": "In einer Welt leben, in der Träume – mit Einwilligung – öffentlich als Stream abgespielt werden können",
+      "optionB": "In unserer Welt mit ihren privaten, unzensierten, manchmal alptraumhaften Träumen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-209",
+      "optionA": "Als eine bedeutende historische Persönlichkeit aufwachen und ihr Leben ab diesem Moment weiterführen",
+      "optionB": "Als vollständig fiktive Romanfigur aufwachen und deren Geschichte ab dem ersten Satz selbst schreiben",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-210",
+      "optionA": "In einer Welt ohne Musik aufwachsen und sie dann mit 30 Jahren zum allerersten Mal hören",
+      "optionB": "Mit Musik aufwachsen und sie mit 30 Jahren für immer und vollständig verlieren",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-211",
+      "optionA": "Für einen Monat in einer selbst gewählten Epoche der Vergangenheit leben – beobachtend, ohne einzugreifen",
+      "optionB": "Für einen Monat in einer zufälligen Epoche der Zukunft leben – beobachtend, ohne einzugreifen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-212",
+      "optionA": "Dein eigenes Begräbnis als unsichtbarer Beobachter erleben",
+      "optionB": "Die Geburt des ersten Menschen erleben, der nach dir benannt wird",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-213",
+      "optionA": "In einem Land leben, in dem alle Gebäude perfekte Fassaden sind, aber nichts dahinter existiert",
+      "optionB": "In einem Land, in dem alle Gebäude innen atemberaubend sind, außen aber absolut trostlos",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-214",
+      "optionA": "Für immer Zahlen in ihrer vollständigen mathematischen Schönheit sehen – aber Poesie nie mehr verstehen",
+      "optionB": "Poesie in ihrer ganzen emotionalen Tiefe fühlen – aber Zahlen nie mehr als mehr als Symbole begreifen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-215",
+      "optionA": "Die Fähigkeit haben, jedem Menschen zu sagen, was er hören möchte – und es immer zu meinen",
+      "optionB": "Die Fähigkeit haben, jedem Menschen zu sagen, was er hören muss – und es immer sagen zu müssen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-216",
+      "optionA": "Beim Abendessen alle Handys offen auf dem Tisch liegen lassen – jeder so, wie er will",
+      "optionB": "Beim Betreten des Restaurants alle Handys in eine Schachtel in der Mitte legen – ohne Ausnahme",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-217",
+      "optionA": "Täglich Sport treiben, auch wenn du partout keine Lust hast",
+      "optionB": "Nur Sport treiben, wenn du wirklich willst – und dafür gelegentlich wochenlang komplett ausfallen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-218",
+      "optionA": "Die Überraschung eines Geburtstagsgeschenks bis zur letzten Sekunde lügerisch schützen",
+      "optionB": "Die Wahrheit verraten, wenn dich jemand direkt danach fragt – das Erlebnis ist ohnehin zweitrangig",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-219",
+      "optionA": "Auf einer Party immer derjenige sein, der das Gespräch am Laufen hält – mit Witz, Energie und Themen",
+      "optionB": "Auf einer Party derjenige sein, der zuhört und die eine präzise Frage stellt, die alles verändert",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-220",
+      "optionA": "Sachen sofort reparieren lassen, sobald sie kaputt sind",
+      "optionB": "Sie ewig mit Riss, Defekt oder Macke weiterbenutzen, weil sie irgendwie trotzdem funktionieren",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-221",
+      "optionA": "Den eigenen Geburtstag jedes Jahr groß feiern – andere feiern dich, du lässt es zu",
+      "optionB": "Den eigenen Geburtstag so unauffällig wie möglich halten – kein Aufsehen, kein Mittelpunkt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-222",
+      "optionA": "Beim Einkaufen immer zur Eigenmarke greifen – pragmatisch, günstig, ohne Markenmythos",
+      "optionB": "Immer die bekannte Marke wählen – auch wenn du weißt, dass du die Werbung kaufst, nicht das Produkt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-223",
+      "optionA": "Sich täglich 30 Minuten gezielt langweilen – kein Handy, kein Input, nur Stille und den eigenen Kopf",
+      "optionB": "Jede freie Sekunde mit Podcasts, Content oder Nachrichten füllen, weil unstrukturierte Zeit sich falsch anfühlt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-224",
+      "optionA": "Von Geburt an wissen, was du im Leben tun willst – kein Suchen, kein Zweifeln, nur Weg",
+      "optionB": "Ein Leben lang suchen und dabei Dinge entdecken, die du nie gesucht hättest",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-225",
+      "optionA": "Eine KI erschaffen, die intelligenter ist als jeder Mensch – und damit die menschliche Überlegenheit ein für alle Mal abgeben",
+      "optionB": "Auf eine solche KI verzichten und den menschlichen Vorrang verteidigen, auch wenn die Welt langsamer vorankommt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-226",
+      "optionA": "In einer Welt leben, in der Empathie durch Technologie perfekt simuliert werden kann – zuverlässig, skalierbar, verfügbar",
+      "optionB": "In einer Welt, in der Empathie ausschließlich biologisch, unvollständig und damit kostbar ist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-227",
+      "optionA": "Das Richtige tun, weil du dafür belohnt wirst",
+      "optionB": "Das Richtige tun, weil du es als richtig erkannt hast – auch ohne jede Gegenleistung",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-228",
+      "optionA": "Sich verändern und dabei alte Freunde verlieren, weil die neue Version von dir sich entfernt hat",
+      "optionB": "Dieselbe Person bleiben und dafür die Nähe der alten Freunde vollständig bewahren",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-229",
+      "optionA": "Den Rest deines Lebens in vollständiger innerer Ruhe verbringen – aber dabei nichts mehr erschaffen",
+      "optionB": "Kreativ bleiben und die innere Unruhe, die Kreativität begleitet, als unvermeidlichen Preis akzeptieren",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-230",
+      "optionA": "Einem sterbenden Fremden eine Lüge erzählen, die ihn friedlich und versöhnt sterben lässt",
+      "optionB": "Ihm die Wahrheit sagen – auch wenn sie ihn am Ende noch quält",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-231",
+      "optionA": "In einer Welt, in der alle Menschen denselben Intellekt haben – keine Einsamkeit durch Überlegenheit, keine Inspiration durch Genie",
+      "optionB": "In unserer Welt ungleich verteilter Intelligenz – mit all ihren Privilegien, Ungerechtigkeiten und Ausnahmen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-232",
+      "optionA": "Das erste Buch publizieren, das niemand versteht – aber das in 50 Jahren kanonisch sein wird",
+      "optionB": "Ein Buch schreiben, das jeder sofort versteht und genauso schnell wieder vergisst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-233",
+      "optionA": "Den Job deines Lebens annehmen, der dich zwingt, täglich eng mit einer Person zusammenzuarbeiten, die du nicht ausstehen kannst",
+      "optionB": "Den Job ablehnen und auf den nächsten warten – der vielleicht nie kommt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-234",
+      "optionA": "Bekannt sein für etwas, das du in einer einzigen inspirierten Stunde geschaffen hast",
+      "optionB": "Bekannt sein für ein Werk, das dich zehn Jahre harter, disziplinierter Arbeit gekostet hat",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-235",
+      "optionA": "Immer der erste Ansprechpartner für alle sein – Ratgeber, Problemlöser, emotionale Stütze – und dafür nie selbst Hilfe einfordern",
+      "optionB": "Bewusst Grenzen ziehen und damit von manchen als kalt wahrgenommen werden",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-236",
+      "optionA": "Dein Unternehmen auf dem absoluten Höhepunkt verkaufen und damit loslassen, was du aufgebaut hast",
+      "optionB": "Es behalten, am Höhepunkt festhalten – und riskieren, dass es von dort nur noch abwärtsgehen kann",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-237",
+      "optionA": "Eine Karriere in der Öffentlichkeit führen – sichtbar, angreifbar, möglicherweise unvergesslich",
+      "optionB": "Eine Karriere hinter den Kulissen führen – unsichtbar, geschützt und hocheffektiv",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-238",
+      "optionA": "Für immer in deiner Komfortzone bleiben und dort das absolute Maximum herausholen",
+      "optionB": "Die Komfortzone ständig verlassen und dafür nie wirklich Meister von irgendetwas werden",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-239",
+      "optionA": "Alle Musik, Filme und Bücher deiner Jugend noch einmal mit vollständig frischen Augen erleben – als wäre es das erste Mal",
+      "optionB": "Sie niemals wieder anfassen, um die Erinnerung daran makellos und unberührt zu lassen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-240",
+      "optionA": "Zu einem Konzert eines Künstlers gehen, von dem du weißt, dass er privat moralisch fragwürdig ist",
+      "optionB": "Auf das Konzert verzichten – und damit auch die Kunst für die Person des Künstlers bestrafen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-241",
+      "optionA": "In einer Welt, in der jede kreative Arbeit sofort und automatisch ihrem Schöpfer zugeordnet wird – kein Pseudonym, kein Anonymat",
+      "optionB": "In einer Welt, in der alle Werke ohne Autorschaft existieren und allein für sich selbst stehen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-242",
+      "optionA": "Den Rest deines Lebens ausschließlich Bücher lesen, die vor 1900 erschienen sind",
+      "optionB": "Den Rest deines Lebens ausschließlich Bücher lesen, die nach 2000 erschienen sind",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-243",
+      "optionA": "In einer Welt, in der Fotografie nie erfunden wurde – alle Erinnerungen ausschließlich in Gemälden, Skulpturen und Texten",
+      "optionB": "In unserer Welt der fotografischen Überflutung, in der jeder Moment archiviert wird und damit auch ein bisschen stirbt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-244",
+      "optionA": "Ein Lied mögen, dessen Text du inhaltlich vollständig ablehnst – und es trotzdem immer wieder hören",
+      "optionB": "Es nie wieder anhören können, weil der Text für dich alles vergiftet – auch die Melodie",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-245",
+      "optionA": "Das kulturelle Erbe einer fremden Kultur tiefer kennen als das eigene",
+      "optionB": "Das eigene kulturelle Erbe vollständig kennen und vertreten – auch wenn es weniger fasziniert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-246",
+      "optionA": "In einer direkten Demokratie leben, in der jeder Bürger über jede Entscheidung abstimmt – langsam, mühsam, vollständig legitimiert",
+      "optionB": "In einer repräsentativen Demokratie, in der du alle vier Jahre abstimmst und den Rest vollständig delegierst",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-247",
+      "optionA": "Den Rechtsstaat verteidigen, auch wenn er in einem konkreten, offensichtlichen Fall das falsche Ergebnis produziert",
+      "optionB": "Im Einzelfall außerhalb des Rechtsstaats handeln, wenn das Ergebnis gerechter wäre – und damit das Prinzip aushöhlen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-248",
+      "optionA": "In einer Gesellschaft ohne private Schulen leben – alle Kinder in dieselben öffentlichen Institutionen",
+      "optionB": "In einer Gesellschaft, in der Bildungsvielfalt das unbestrittene Recht der Eltern ist, auch wenn sie Ungleichheit produziert",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-249",
+      "optionA": "Für eine staatliche Regulierung von Algorithmen eintreten, die bestimmen, was Menschen zu sehen bekommen",
+      "optionB": "Gegen jede Form von Algorithmen-Regulierung sein, weil Technologieneutralität ein Grundprinzip der Freiheit ist",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-250",
+      "optionA": "In einer Gesellschaft, die Altern als medizinisches Problem betrachtet und mit allen Mitteln bekämpft",
+      "optionB": "In einer Gesellschaft, die Altern als natürliche Würde akzeptiert, kultiviert und nicht pathologisiert",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-251",
+      "optionA": "Für eine obligatorische digitale Identität eintreten, die alle Aktivitäten im Netz zuordenbar macht",
+      "optionB": "Für das absolute Recht auf digitale Anonymität eintreten – mit allen Konsequenzen, die das ermöglicht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-252",
+      "optionA": "In einer Welt ohne Urheberrecht leben – alle Ideen gehören allen, sofort und bedingungslos",
+      "optionB": "In unserer Welt, in der geistiges Eigentum geschützt wird – und damit gelegentlich missbraucht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-253",
+      "optionA": "Den Krieg grundsätzlich ablehnen, auch wenn er im konkreten Fall das kleinere Übel wäre",
+      "optionB": "Krieg als ultima ratio akzeptieren – auch wenn diese Logik historisch immer wieder missbraucht wurde",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-254",
+      "optionA": "In einer Welt, in der religiöse Institutionen keinerlei politischen Einfluss haben",
+      "optionB": "In einer Welt, in der spirituelle Werte explizit und transparent Teil politischer Entscheidungsprozesse sind",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-255",
+      "optionA": "In einer Gesellschaft, die Leistung bedingungslos belohnt – auch wenn Ausgangsbedingungen unfair waren",
+      "optionB": "In einer Gesellschaft, die Chancengleichheit über Leistungsgerechtigkeit stellt – auch wenn das Mittelmäßigkeit begünstigt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-256",
+      "optionA": "Die Gedanken von Tieren vollständig verstehen – dafür aber keine menschliche Sprache mehr sprechen können",
+      "optionB": "Die menschliche Sprache in absoluter Meisterschaft beherrschen – aber von der Welt der Tiere vollständig abgeschnitten sein",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-257",
+      "optionA": "Niemals wieder Schmerzen spüren – physisch oder emotional – dafür aber auch keine tiefe Freude mehr erleben",
+      "optionB": "Allen Schmerz des Lebens weiter tragen und dafür die volle Intensität der Freude behalten",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-258",
+      "optionA": "Als Geist genau 100 Jahre nach deinem Tod für einen einzigen Tag in die Welt zurückkehren – nur beobachtend",
+      "optionB": "Sofort nach dem Tod für eine einzige Stunde zurückkehren – um dich zu verabschieden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-259",
+      "optionA": "Jeden Abend mit einer zufälligen, bereits vergessenen Erinnerung aus deiner Vergangenheit einschlafen",
+      "optionB": "Jeden Abend eine unverständliche Szene aus deiner Zukunft sehen – ohne Kontext, ohne Erklärung",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-260",
+      "optionA": "In einer Welt, in der alle Menschen dieselbe Traumlandschaft teilen – ein kollektiver Schlafraum für jede Nacht",
+      "optionB": "In unserer Welt vollständig privater, chaotischer Traumwelten, in die niemand je eindringen kann",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-261",
+      "optionA": "Die Möglichkeit haben, einem einzigen Menschen in der Geschichte einen Brief zuzustellen – er wird ihn lesen",
+      "optionB": "Einen Brief von einem einzigen, frei gewählten Menschen aus der Geschichte erhalten und lesen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-262",
+      "optionA": "In einer Welt leben, in der Farben Klänge erzeugen – Synästhesie als universelle menschliche Norm",
+      "optionB": "In unserer Welt, in der Sinne getrennt sind und Synästhesie ein seltenes, unerklärbares Privileg bleibt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-263",
+      "optionA": "Deine Träume vollständig aufgezeichnet und unzensiert für alle veröffentlichen lassen",
+      "optionB": "Niemals wieder einen einzigen Traum erinnern – dafür aber ausgeschlafen und vollständig klar aufwachen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-264",
+      "optionA": "In einer Welt aufwachsen, in der jedem Menschen bei der Geburt seine Hauptbegabung mitgeteilt wird – kein Suchen, kein Irren",
+      "optionB": "In unserer Welt des mühsamen, manchmal lebenslangen Selbst-Entdeckens – mit allem Scheitern, das dazugehört",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-265",
+      "optionA": "Die Fähigkeit haben, jeden Gegenstand durch Berühren seine vollständige Geschichte zu erfahren",
+      "optionB": "Die Fähigkeit haben, jeden Gegenstand durch Berühren dauerhaft und vollständig unsichtbar zu machen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-266",
+      "optionA": "Beim Kochen parallel aufräumen und dabei im kontrollierten Chaos kochen",
+      "optionB": "Nach dem Kochen alles auf einmal abwaschen und dafür während des Kochens in totaler Ordnung denken",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-267",
+      "optionA": "Nachrichten mit dem Smartphone im Bett lesen – das letzte Bild des Tages ist die Weltkrise",
+      "optionB": "Das Handy konsequent aus dem Schlafzimmer verbannen und dafür mit den eigenen Gedanken einschlafen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-268",
+      "optionA": "Jemandem direkt sagen, dass er dich nervt – klar, riskant, oft heilsam",
+      "optionB": "Es still hinnehmen, höflich bleiben und dabei langsam innerlich brodeln",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-269",
+      "optionA": "Auf der Straße einen Fremden nach dem Weg fragen – schnell, pragmatisch, demütig",
+      "optionB": "Lieber zehn Minuten in die falsche Richtung laufen, als zuzugeben, dass man verloren ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-270",
+      "optionA": "Selbstgespräche laut und ungeniert führen – in der Wohnung, manchmal auf der Straße",
+      "optionB": "Selbstgespräche führen, aber sofort verstummen, sobald jemand in Hörweite kommen könnte",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-271",
+      "optionA": "Beim Telefonieren zwanghaft auf und ab gehen – Bewegung macht Gedanken",
+      "optionB": "Beim Telefonieren vollständig stillsitzen – Konzentration braucht Ruhe",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-272",
+      "optionA": "Immer zwei Stunden zu früh am Flughafen sein und die Zeit irgendwie totschlagen",
+      "optionB": "Immer auf die letzte Minute ankommen, die Bordkarte schwitzend vorzeigen und dabei innerlich jubeln",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-273",
+      "optionA": "Den Kassenbon immer nehmen, auch wenn du ihn sofort wegwirfst",
+      "optionB": "Konsequent keinen Bon nehmen und dafür ein kleines, gut gepflegtes Umweltgewissen tragen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-274",
+      "optionA": "Ein Leben ohne Fehler führen – aber damit auch ohne Risiko und ohne echtes Wachstum",
+      "optionB": "Ein Leben voller Fehler führen – und daran tatsächlich, schmerzhaft, nachhaltig wachsen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-275",
+      "optionA": "Jemandem helfen, den du magst, der aber klar im Unrecht ist",
+      "optionB": "Jemandem helfen, den du nicht magst, der aber klar im Recht ist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-276",
+      "optionA": "In einer Welt, in der moralisch zählt, was du beabsichtigt hast – nicht was du angerichtet hast",
+      "optionB": "In einer Welt, in der nur die Konsequenzen zählen – egal wie gut oder schlecht deine Absicht war",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-277",
+      "optionA": "Den Mut aufbringen, „Nein\" zu sagen, auch wenn es die Beziehung kostet",
+      "optionB": "„Ja\" sagen und die Harmonie erhalten – auch wenn du dabei innerlich Stück für Stück zerbrichst",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-278",
+      "optionA": "Rache nehmen, die sich gerecht anfühlt – und dabei merken, dass sie nichts wirklich verändert",
+      "optionB": "Vergeben, was sich zutiefst ungerecht anfühlt – und dabei merken, dass du selbst der einzige bist, der frei wird",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-279",
+      "optionA": "Für Ideale leben, die du nie vollständig erreichst, und dabei immer hinter dir selbst zurückbleiben",
+      "optionB": "Nach kleineren, erreichbaren Maßstäben leben und sie vollständig, ohne innere Schuld erfüllen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-280",
+      "optionA": "Die Welt als grundlegend gut betrachten – naiv, aber auch befreiend",
+      "optionB": "Die Welt als grundlegend gleichgültig betrachten – klarer, aber auch kälter",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-281",
+      "optionA": "Einem Kind eine schwierige Wahrheit über das Leben frühzeitig beibringen – damit es vorbereitet ist",
+      "optionB": "Seine Kindheit so lang wie möglich in Unschuld belassen – damit es sie wirklich erlebt hat",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-282",
+      "optionA": "Unter einem schlechten Chef arbeiten, von dem du trotzdem täglich etwas Wichtiges lernst",
+      "optionB": "Unter einem guten Chef arbeiten, unter dem du kaum wächst, weil er alles besser und selbst macht",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-283",
+      "optionA": "Das Angebot annehmen, deine Idee für viel Geld zu verkaufen – auch wenn du weißt, dass der Käufer sie entstellt",
+      "optionB": "Das Angebot ablehnen und riskieren, dass die Idee nie ihre Form findet",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-284",
+      "optionA": "Das Lob, das dir zusteht, aktiv und ohne Scham einfordern",
+      "optionB": "Darauf vertrauen, dass gute Arbeit sich von selbst zeigt – was leider meistens nicht stimmt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-285",
+      "optionA": "Ein Werkzeug bauen, das alles einfacher macht – und damit deinen eigenen Beruf überflüssig macht",
+      "optionB": "Das Werkzeug nicht bauen und dafür weiterhin gebraucht werden",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-286",
+      "optionA": "Immer in der ersten Reihe sitzen – sichtbar, exponiert, angreifbar, möglicherweise unvergesslich",
+      "optionB": "Immer in der zweiten Reihe – einflussreich hinter den Kulissen, abgesichert, unbesungen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-287",
+      "optionA": "Den Preis für das Lebenswerk erhalten, bevor du dein bestes Werk getan hast",
+      "optionB": "Ihn erst erhalten, wenn es zu spät ist, um ihn wirklich zu genießen – aber dann wirklich verdient",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-288",
+      "optionA": "In einem Beruf arbeiten, in dem du täglich direkt siehst, wie du das Leben von Menschen verbesserst",
+      "optionB": "An unsichtbaren Systemen arbeiten, die alles am Laufen halten, aber niemanden je persönlich berühren",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-289",
+      "optionA": "Einen Künstler persönlich kennenlernen – und riskieren, das Werk danach nie mehr gleich sehen zu können",
+      "optionB": "Den Künstler niemals treffen und damit den Mythos, der das Werk trägt, vollständig bewahren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-290",
+      "optionA": "Ein Konzert erleben, das technisch nicht perfekt ist, aber emotional unvergesslich und wild",
+      "optionB": "Eine technisch makellose Aufnahme hören, der die Seele und die Unvollkommenheit des Lebendigen fehlt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-291",
+      "optionA": "Den Klassiker lesen, den alle kennen, den aber niemand wirklich gelesen hat",
+      "optionB": "Das unbekannte Buch lesen, das dein Leben verändert – über das du aber mit niemandem sprechen kannst",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-292",
+      "optionA": "Die Sprache eines Landes lernen, bevor du es bereist – mit Aufwand, aber mit Tiefe",
+      "optionB": "Ohne Sprachkenntnisse reisen und dafür völlig offen für das Unerwartete und Missverständliche sein",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-293",
+      "optionA": "In einer Welt ohne Übersetzungen leben – jeder liest nur das Original seiner Muttersprache",
+      "optionB": "In unserer Welt, in der Übersetzung immer Interpretation ist – und damit immer auch ein neues Werk",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-294",
+      "optionA": "Einen Film, von dem du weißt, dass er dich erschüttert, trotzdem sehen – weil er wichtig ist",
+      "optionB": "Auf ihn verzichten, weil du das Recht hast, manche Dinge nicht wissen zu wollen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-295",
+      "optionA": "Kulturell immer zur Avantgarde gehören – erste Reihe, Premieren, Referenzen, die noch keiner versteht",
+      "optionB": "Immer der sein, der Dinge entdeckt, wenn alle anderen sie schon vergessen haben – mit mehr Tiefgang, weniger Status",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-296",
+      "optionA": "In einer Gesellschaft, in der jeder Bürger verpflichtend ein Jahr Gemeinschaftsdienst leistet – Pflege, Bildung, Umwelt",
+      "optionB": "In einer Gesellschaft, in der Gemeinschaftsdienst freiwillig ist – und entsprechend selten geleistet wird",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-297",
+      "optionA": "Für vollständige Vermögenstransparenz aller Politiker eintreten – Konten, Kontakte, Interessen, öffentlich",
+      "optionB": "Dagegen sein, weil diese Transparenzpflicht das Amt für normale Privatpersonen schlicht unzumutbar macht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-298",
+      "optionA": "Das Recht auf Vergessenwerden im Internet vollständig durchsetzen – auch wenn damit historische Wahrheit getilgt wird",
+      "optionB": "Das digitale Gedächtnis schützen – auch wenn es Menschen dauerhaft an ihren schlimmsten Momenten festhält",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-299",
+      "optionA": "In einer Welt, in der alle Medien öffentlich-rechtlich finanziert sind – kein privates Medienunternehmen mehr",
+      "optionB": "In einer Welt mit vollständig privatem Medienmarkt – keine öffentlich-rechtliche Instanz, kein staatlicher Auftrag",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-300",
+      "optionA": "Reparationen für historisches Unrecht unterstützen – auch wenn du oder deine Familie direkt davon betroffen wäre",
+      "optionB": "Dagegen sein, weil kollektive Schuld keine gerechte moralische Kategorie ist",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-301",
+      "optionA": "In einer Welt, in der alle gesellschaftlichen Entscheidungen von Algorithmen getroffen werden, die auf Gemeinwohl optimiert sind",
+      "optionB": "In unserer Welt, in der Menschen entscheiden – ineffizient, voreingenommen, aber verantwortlich",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-302",
+      "optionA": "Für die vollständige Legalisierung aller Drogen eintreten – mit Regulierung, Aufklärung, Eigenverantwortung",
+      "optionB": "Beim Verbot bleiben, auch wenn du weißt, dass es nicht funktioniert, aber das Signal wichtig findest",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-303",
+      "optionA": "In einer Welt, in der alle politischen Debatten von unabhängigen Faktencheckern in Echtzeit moderiert werden",
+      "optionB": "In unserer Welt, in der politische Aussagen erst im Nachhinein und unvollständig überprüft werden",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-304",
+      "optionA": "Das Recht auf Sterbehilfe vollständig und ohne Einschränkung unterstützen",
+      "optionB": "Es ablehnen – weil du weißt, dass jedes System, das es erlaubt, irgendwann unter Druck gerät",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-305",
+      "optionA": "In einer Gesellschaft, die Leistung bedingungslos belohnt – unabhängig davon, wie ungleich die Startbedingungen waren",
+      "optionB": "In einer Gesellschaft, die Chancengleichheit über Leistungsgerechtigkeit stellt – auch wenn das gelegentlich Mittelmäßigkeit begünstigt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-306",
+      "optionA": "Alle vergangenen Versionen von dir selbst für einen Tag treffen – du mit 7, mit 16, mit 25",
+      "optionB": "Alle zukünftigen Versionen von dir für einen Tag treffen – du mit 45, mit 65, mit 85",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-307",
+      "optionA": "In einer Welt, in der alle Menschen exakt gleich lang schlafen müssen – acht Stunden, kein Spielraum",
+      "optionB": "In unserer Welt individuell unterschiedlicher Schlafbedürfnisse und der ewigen Schuld, zu wenig oder zu viel zu schlafen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-308",
+      "optionA": "Die Fähigkeit haben, jeden Text aller Bücher der Welt wörtlich auswendig zu zitieren – aber keinen eigenen Gedanken formulieren können",
+      "optionB": "Keine einzige Zeile zitieren können – dafür aber jede eigene Idee mit präziser, origineller Sprache ausdrücken",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-309",
+      "optionA": "In einer Welt leben, in der Applaus physisch schmerzt – Anerkennung hat einen echten Preis",
+      "optionB": "In einer Welt, in der Kritik sich angenehm anfühlt – Wachstum fühlt sich gut an, ist aber auch verführerisch",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-310",
+      "optionA": "Für einen Tag das Leben einer Person tauschen, die du bewunderst – und dann mit diesem Wissen weiterleben",
+      "optionB": "Für einen Tag das Leben einer Person tauschen, die du nicht verstehst – und dann mit diesem Wissen zurückkehren",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-311",
+      "optionA": "In einer Welt, in der jeder Mensch eine sichtbare Zahl über dem Kopf trägt, die seinen aktuellen Stresslevel anzeigt",
+      "optionB": "In unserer Welt, in der emotionale Zustände vollständig unsichtbar sind und permanent missverstanden werden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-312",
+      "optionA": "Die Möglichkeit haben, einen einzigen Tag aus deinem Leben vollständig zu löschen – rückwirkend, als hätte er nie existiert",
+      "optionB": "Einen einzigen Tag aus deinem Leben zu einem kristallklaren, unveränderlichen Erlebnis einzufrieren, das immer verfügbar ist",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-313",
+      "optionA": "In einer Welt, in der alle Menschen eine identische Lebenserwartung von 80 Jahren haben – Gewissheit, Planung, kein Zufall",
+      "optionB": "In unserer Welt vollständiger Ungewissheit – niemand weiß, wie viel Zeit noch bleibt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-314",
+      "optionA": "Wissen, welches Gespräch in deinem Leben das bedeutsamste war, das du geführt hast",
+      "optionB": "Wissen, welches Gespräch das bedeutsamste gewesen wäre – das du nie geführt hast",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-315",
+      "optionA": "Die Fähigkeit haben, für jeden Menschen, dem du begegnest, sofort zu wissen, was ihn im Leben am meisten schmerzt",
+      "optionB": "Für jeden Menschen sofort wissen, was ihn am meisten begeistert – und ihn genau darüber ansprechen können",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-316",
+      "optionA": "Eine Nachricht abschicken, die du gestern getippt, aber aus Unsicherheit nie gesendet hast",
+      "optionB": "Sie für immer löschen – und mit der Frage leben, was gewesen wäre",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-317",
+      "optionA": "Im Restaurant eine falsch gebrachte Bestellung zurückgehen lassen – höflich, aber bestimmt",
+      "optionB": "Die falsche Bestellung still essen, um niemandem Mühe zu machen – und leise unzufrieden bleiben",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-318",
+      "optionA": "Als Erster auf eine Gruppennachricht antworten und damit Ton und Richtung des Gesprächs setzen",
+      "optionB": "Warten, bis andere geantwortet haben, und dann dosiert und mit Überblick beitragen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-319",
+      "optionA": "Fremden Kindern auf dem Spielplatz „Vorsicht, das ist gefährlich!\" rufen",
+      "optionB": "Schauen, schweigen und darauf vertrauen, dass es nicht deine Verantwortung ist",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-320",
+      "optionA": "Das Gespräch mit dem Sitznachbarn im Zug proaktiv beginnen – offen für alles, was kommt",
+      "optionB": "Kopfhörer rein und das soziale Moratorium der Zugfahrt vollständig auskosten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-321",
+      "optionA": "Jedes begonnene Buch zu Ende lesen – Pflichtgefühl gegenüber dem Autor und dem eigenen Anfang",
+      "optionB": "Ein Buch nach 50 Seiten weglegen, wenn es nicht zündet – ohne ein Gramm schlechtes Gewissen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-322",
+      "optionA": "Beim Kochen für andere immer fragen, was sie sich wünschen",
+      "optionB": "Das kochen, was du selbst liebst – und darauf vertrauen, dass gutes Essen sich durchsetzt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-323",
+      "optionA": "Straßenmusikanten immer etwas geben – unabhängig davon, ob die Musik dir gefällt",
+      "optionB": "Nur denen geben, die dich wirklich bewegen – Qualität soll Anerkennung steuern",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-324",
+      "optionA": "Lieber derjenige sein, der zu viel fühlt – intensiv, verletzlich, manchmal überwältigt",
+      "optionB": "Lieber derjenige sein, der wenig fühlt – stabil, geschützt, manchmal leer",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-325",
+      "optionA": "Für Ideengerechtigkeit eintreten: die beste Idee gewinnt – unabhängig davon, wer sie hat",
+      "optionB": "Für Kontextgerechtigkeit: wer eine Idee hat und unter welchen Umständen, ist immer mitrelevant",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-326",
+      "optionA": "Jemandem die Chance geben, seinen schwersten Fehler dir gegenüber zu korrigieren – auch wenn du dabei verletzt wirst",
+      "optionB": "Die Verbindung abbrechen, um dich zu schützen – auch wenn du weißt, dass er sich verändert hat",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-327",
+      "optionA": "Einer Überzeugung treu bleiben, die dir einmal wichtig war, obwohl du merkst, dass du nicht mehr dieselbe Person bist",
+      "optionB": "Die alte Überzeugung loslassen – und damit auch einen Teil deiner früheren Identität freigeben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-328",
+      "optionA": "In einer Welt aufwachsen, in der du niemals mit dem Tod konfrontiert wirst – kein Verlust, kein Abschied",
+      "optionB": "In unserer Welt, in der der Tod jeden formt und das Abschiednehmen zu den prägendsten Erfahrungen des Lebens gehört",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-329",
+      "optionA": "Für Gerechtigkeit auf Kosten der Effizienz eintreten – langsam, mühsam, aber moralisch sauber",
+      "optionB": "Für Effizienz auf Kosten der Gerechtigkeit – schnell, produktiv, manchmal kalt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-330",
+      "optionA": "Leiden als notwendige Bedingung für tiefes Verstehen akzeptieren – kein Schmerz, keine Tiefe",
+      "optionB": "Leiden als reines Übel betrachten, das es um jeden Preis zu vermeiden gilt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-331",
+      "optionA": "Die Möglichkeit haben, die moralische Qualität deiner eigenen Handlungen objektiv zu messen – schwarz auf weiß",
+      "optionB": "Niemals sicher sein, ob du wirklich das Richtige tust – nur näherungsweise, tastend, zweifelnd",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-332",
+      "optionA": "Eine Idee, die du für wichtig hältst, öffentlich vertreten, auch wenn sie gerade zutiefst unpopulär ist",
+      "optionB": "Auf den richtigen Moment warten, wenn die Idee anschlussfähiger ist – und riskieren, dass er nie kommt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-333",
+      "optionA": "Die Karriere für ein Jahr unterbrechen – Auszeit, Selbstfindung, echter Verlust an Dynamik",
+      "optionB": "Durcharbeiten und die Auszeit auf die Rente vertagen – die vielleicht nicht so kommt wie erhofft",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-334",
+      "optionA": "Mit jemandem konkurrieren, den du magst und respektierst – fair, schmerzhaft, wachsend",
+      "optionB": "Mit jemandem konkurrieren, den du nicht magst – leichter zu rechtfertigen, aber vergiftend",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-335",
+      "optionA": "Als Erster in einem Unternehmen sein – es mitformen, seine DNA prägen, aber bei null anfangen",
+      "optionB": "In ein gewachsenes Unternehmen einsteigen und sofort Strukturen, Ressourcen und Kollegennetzwerke vorfinden",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-336",
+      "optionA": "Den eigenen Arbeitsplatz vollständig personalisieren – Fotos, Pflanzen, Objekte, die von dir erzählen",
+      "optionB": "Den Arbeitsplatz bewusst neutral und leer halten – professionelle Distanz als Prinzip",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-337",
+      "optionA": "Jemandem in deiner Karriere einen entscheidenden Gefallen tun – ohne je eine Gegenleistung zu erwarten",
+      "optionB": "Jeden Gefallen als bewusstes Investment in eine Gegenseitigkeit verstehen, die du irgendwann einfordern wirst",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-338",
+      "optionA": "Ein schlechtes Feedback sofort ansprechen – direkt, klar, riskant",
+      "optionB": "Es schlucken, still daran arbeiten und dabei nie wissen, ob die andere Seite es überhaupt bemerkt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-339",
+      "optionA": "Den Originalschauplatz eines geliebten Buches oder Films besuchen – und riskieren, dass er die Illusion zerstört",
+      "optionB": "Den Ort niemals besuchen und ihn vollständig in der Vorstellung bewahren, wo er perfekt ist",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-340",
+      "optionA": "Eine Sprache lernen, die du nie fließend sprechen wirst, die dir aber die Tür zu einer Kultur öffnet",
+      "optionB": "Eine Sprache weiter perfektionieren, die du bereits gut kannst – Tiefe statt Breite",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-341",
+      "optionA": "In einer Welt, in der Bücher personalisiert sind – jedes Exemplar enthält genau den Text, den du gerade brauchst",
+      "optionB": "In unserer Welt, in der alle dasselbe lesen und darüber streiten, sich irren und übereinstimmen können",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-342",
+      "optionA": "Das Werk eines Künstlers verehren, den du als Person zutiefst moralisch verachtest",
+      "optionB": "Das Werk konsequent ablehnen, weil du Person und Kunst als untrennbar betrachtest",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-343",
+      "optionA": "Den Rest deines Lebens ausschließlich in einem einzigen Musikgenre zuhause sein, das du liebst",
+      "optionB": "Niemals in einem Genre verfallen – überall neugierig, nirgendwo wirklich heimisch",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-344",
+      "optionA": "Ein Kultfilm sein: von Millionen obsessiv verehrt, von der breiten Masse nie wirklich verstanden",
+      "optionB": "Ein Blockbuster sein: von Milliarden gesehen, morgen schon vergessen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-345",
+      "optionA": "Immer als Erster über neue Musik reden und damit gelegentlich spektakulär falsch liegen",
+      "optionB": "Warten, bis sich eine Einschätzung gesetzt hat, und erst dann mit Überzeugung sprechen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-346",
+      "optionA": "Für eine gesetzliche Obergrenze persönlichen Reichtums eintreten – niemand besitzt mehr als das Hundertfache des Mindestlohns",
+      "optionB": "Gegen jede Begrenzung sein – Eigentumsfreiheit ist ein Grundrecht, auch wenn sie zu extremer Ungleichheit führt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-347",
+      "optionA": "In einer Welt, in der Bildung nicht zertifiziert wird – kein Diplom, kein Abschluss, nur nachgewiesene Kompetenz",
+      "optionB": "In unserer Welt formaler Zertifikate, die Türen öffnen und schließen – unabhängig von tatsächlicher Fähigkeit",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-348",
+      "optionA": "Für verpflichtende politische Bildung eintreten, die explizit demokratische Grundwerte lehrt",
+      "optionB": "Gegen jede Staatspädagogik sein, die Werte vorschreibt – auch wenn diese Werte gut gemeint sind",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-349",
+      "optionA": "In einer Gesellschaft leben, in der Armut vollständig abgeschafft ist – erkauft durch erhebliche staatliche Kontrolle",
+      "optionB": "In unserer Gesellschaft mit ihrer Freiheit und ihrer ungelösten, strukturellen Armut",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-350",
+      "optionA": "Für eine globale CO₂-Steuer eintreten, die ärmere Länder überproportional belastet, aber das Klima tatsächlich rettet",
+      "optionB": "Auf langsamere, aber gerechtere Instrumente setzen – und dabei das Klimafenster verpassen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-351",
+      "optionA": "Für die Abschaffung des Erbrechts eintreten – kein Vermögen wird über den Tod hinaus weitergegeben",
+      "optionB": "Das Erbrecht als Grundrecht auf Fürsorge für die eigenen Kinder verteidigen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-352",
+      "optionA": "In einer Gesellschaft, in der alle staatlichen Ausgaben in Echtzeit vollständig transparent für jeden Bürger sichtbar sind",
+      "optionB": "In unserer Welt begrenzter Haushaltsdebatte, deliberativer Kontrolle und nötiger Bürokratie",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-353",
+      "optionA": "Für eine gesetzliche Pflicht zur Organspende eintreten – Opt-out statt Opt-in",
+      "optionB": "Das Opt-in-Modell verteidigen: Schweigen bedeutet Ablehnung, und das ist ein Grundrecht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-354",
+      "optionA": "In einer Gesellschaft leben, in der alle Löhne öffentlich bekannt sind – keine Gehaltsgeheimnisse, keine Scham",
+      "optionB": "In unserer Welt, in der Gehalt ein privates Tabu ist – mit allem Schweigen und aller Ungerechtigkeit, die das erzeugt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-355",
+      "optionA": "In einer Gesellschaft, in der alle politischen Positionen öffentlich zugänglich sind – kein geheimes Wahlrecht",
+      "optionB": "In unserer Gesellschaft mit der Privatsphäre der Wahlentscheidung als absolutem Grundrecht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-356",
+      "optionA": "Die Fähigkeit haben, jedem Gespräch auf der Welt unsichtbar beizuwohnen – nur zuhörend, nie eingreifend",
+      "optionB": "Die Fähigkeit haben, jedes Gespräch der Welt mit einem einzigen Wort zu beenden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-357",
+      "optionA": "Deine gesamte Kindheit noch einmal erleben – aber mit dem vollständigen Bewusstsein und Wissen deines heutigen Alters",
+      "optionB": "Dein heutiges Leben noch einmal von vorn beginnen – aber ohne jede Erinnerung an das, was du gelernt hast",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-358",
+      "optionA": "Die Fähigkeit haben, jeden Menschen durch Berühren um zehn Jahre zu altern",
+      "optionB": "Die Fähigkeit haben, jeden Menschen durch Berühren um zehn Jahre zu verjüngen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-359",
+      "optionA": "In einer Welt ohne Schlaf existieren – 24 produktive Stunden, kein Traum, keine Erholung",
+      "optionB": "In einer Welt schlafen, in der Träume so kohärent und reich sind, dass sie sich wie ein zweites vollständiges Leben anfühlen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-360",
+      "optionA": "Für immer wissen, wenn jemand lügt – kein Irrtum, keine Ausnahme, vollständige Gewissheit",
+      "optionB": "Niemals wissen, wenn jemand lügt – vollständige, unwiderrufliche Vertrauensbereitschaft",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-361",
+      "optionA": "In einer Welt, in der jeder Mensch bei der Geburt einem zufälligen Land zugewiesen wird – Nationalität erst mit 18 frei wählbar",
+      "optionB": "In unserer Welt, in der Nationalität durch Geburt definiert und damit lebenslang prägend ist",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-362",
+      "optionA": "Wissen, dass deine Erinnerungen zu 30 % falsch sind – aber nicht wissen, welche",
+      "optionB": "Wissen, dass deine Erinnerungen zu 100 % korrekt sind – aber unfähig sein, auch nur eine jemals zu vergessen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-363",
+      "optionA": "In einer Welt, in der Regen verlässlich immer nur nachts um 3 Uhr fällt – kein nasser Schuh, kein Regenschirm",
+      "optionB": "In unserer Welt unberechenbaren Wetters – mit all seiner Romantik, Enttäuschung und lähmenden Ungewissheit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-364",
+      "optionA": "Die Fähigkeit haben, fünf Minuten deines eigenen Schmerzes auf einen anderen zu übertragen – der eingewilligt hat",
+      "optionB": "Die Fähigkeit haben, den Schmerz eines anderen für fünf Minuten vollständig auf dich zu nehmen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-365",
+      "optionA": "In einer Welt aufwachsen, in der alle Entscheidungen deiner Kindheit öffentlich dokumentiert und jederzeit abrufbar sind",
+      "optionB": "In unserer Welt, in der die Kindheit das vielleicht letzte ist, was wirklich privat bleibt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-366",
+      "optionA": "Bei Regen ohne Schirm draußen bleiben – nass werden, aber frei sein",
+      "optionB": "Sofort Schutz suchen und dabei geduldig auf das Ende des Regens warten",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-367",
+      "optionA": "Im Supermarkt immer dasselbe kaufen – du weißt, was du liebst, und du liebst, was du kennst",
+      "optionB": "Jede Woche etwas Neues ausprobieren – auch wenn du dabei gelegentlich Geld für Dinge versetzt, die du nie wieder kaufst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-368",
+      "optionA": "Beim Spaziergang immer dieselbe Route nehmen, die du auswendig kennst und dabei nie überrascht wirst",
+      "optionB": "Immer eine andere Route wählen – auch wenn du dich gelegentlich verlaufst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-369",
+      "optionA": "Jemandem eine Bitte abschlagen, der dich schon mehrfach enttäuscht hat",
+      "optionB": "Wieder Ja sagen – weil du die Hoffnung auf Veränderung nicht aufgeben kannst",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-370",
+      "optionA": "Wichtige Dinge immer von Hand schreiben – langsamer, aber mit anderer Tiefe",
+      "optionB": "Alles am Computer tippen – schneller, durchsuchbar, aber distanzierter zum eigenen Denken",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-371",
+      "optionA": "Als jemand gelten, der oft Komplimente macht – aufmunternd, manchmal nicht ganz ehrlich",
+      "optionB": "Als jemand gelten, der selten Komplimente macht – aber wenn, dann immer absolut aufrichtig",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-372",
+      "optionA": "Im Hotel das Bett machen, obwohl der Zimmerservice es sowieso täglich macht",
+      "optionB": "Es ungemacht lassen – das ist der eigentliche Luxus: jemand anderes kümmert sich",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-373",
+      "optionA": "Beim Essen immer alles aufessen, was auf dem Teller liegt – auch wenn du längst satt bist",
+      "optionB": "Aufhören, wenn du satt bist – auch wenn noch Essen auf dem Teller liegt und alle anderen schauen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-374",
+      "optionA": "In einer Welt aufwachsen, in der du zu jedem Zeitpunkt weißt, ob du von jemandem geliebt wirst – ohne Zweifel, ohne Interpretation",
+      "optionB": "In unserer Welt, in der Liebe immer auch Unsicherheit, Rätselraten und Deutung bedeutet",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-375",
+      "optionA": "Sich für eine Stunde vollständig in eine andere Person versetzen – ihre Perspektive, ihren Schmerz, ihre Freude",
+      "optionB": "Sich selbst für eine Stunde vollständig von außen betrachten – als wäre man der objektive Beobachter des eigenen Lebens",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-376",
+      "optionA": "Einem sterbenden Menschen sagen, dass er ein gutes Leben geführt hat – auch wenn du das nicht vollständig glaubst",
+      "optionB": "Es ungesagt lassen und riskieren, dass er in Unklarheit darüber stirbt, was andere wirklich dachten",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-377",
+      "optionA": "In einer Gesellschaft leben, die Vergessen als Gnade betrachtet und aktiv kultiviert – Fehler dürfen verschwinden",
+      "optionB": "In einer Gesellschaft, die kollektives Erinnern als moralische Pflicht versteht – Fehler müssen bleiben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-378",
+      "optionA": "Die eigene Verletzlichkeit offen zeigen – auch wenn sie ausgenutzt werden könnte",
+      "optionB": "Verletzlichkeit verbergen, um sich zu schützen – und damit die Möglichkeit echter Verbindung zu begrenzen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-379",
+      "optionA": "In einer Welt, in der alle Menschen vollständig transparent darüber sind, was sie voneinander wollen – keine Andeutungen, kein Schweigen",
+      "optionB": "In unserer Welt, in der soziale Interaktion von Zwischentönen, Schweigen und gegenseitiger Interpretation lebt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-380",
+      "optionA": "Einem Freund raten, eine Entscheidung zu treffen, die du für falsch hältst – weil er deinen Rat gefordert hat, nicht deine Meinung",
+      "optionB": "Ihn ungebeten auf das hinweisen, was du als Fehler erkennst – und dafür vielleicht die Freundschaft riskieren",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-381",
+      "optionA": "Für ein Leben eintreten, das auf Sicherheit und Vorhersehbarkeit ausgerichtet ist – wenig Risiko, wenig Verlust, wenig Ekstase",
+      "optionB": "Für ein Leben, das auf Intensität und Risiko setzt – viel Möglichkeit, viel Verlust, viel Lebendigkeit",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-382",
+      "optionA": "Immer um Hilfe bitten, wenn du sie brauchst – effizient, demütig, manchmal als Schwäche wahrgenommen",
+      "optionB": "Alles allein durcharbeiten – langsamer, erschöpfender, aber mit dem Gefühl vollständiger Eigenverantwortung",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-383",
+      "optionA": "Den schwersten Moment deiner Karriere – Kündigung, Scheitern, öffentliche Blamage – im Nachhinein als Wendepunkt erkennen",
+      "optionB": "Ihn bis zum Schluss als Unrecht empfinden – ohne Versöhnung, ohne Deutung, nur als das, was er war",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-384",
+      "optionA": "Als Führungskraft die unbequeme Entscheidung früh und klar treffen – auch wenn sie unpopulär ist",
+      "optionB": "Abwarten und auf eine Selbstlösung hoffen – die meistens nicht kommt und die Situation verschlimmert",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-385",
+      "optionA": "In einem Beruf mit vollständiger Autonomie arbeiten, aber ohne Kollegen – alle Entscheidungen, alle Verantwortung, allein",
+      "optionB": "In einem Beruf mit echtem Team und ständiger Abstimmung – mehr Kompromiss, mehr Reibung, mehr Rückhalt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-386",
+      "optionA": "Jemandem, der dich für einen Job empfohlen hat, danach enttäuschen – weil du die Erwartungen nicht erfüllst",
+      "optionB": "Einen Job ablehnen, für den du empfohlen wurdest, weil du weißt, dass du nicht passt – und damit den Empfehlenden vor dir schützt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-387",
+      "optionA": "Den Rest des Berufslebens in einer Branche verbringen, die du zufällig betreten hast, die aber gut läuft",
+      "optionB": "Die sichere Branche verlassen und in die wechseln, für die du wirklich brennst – mit allen Risiken",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-388",
+      "optionA": "Die Karriere als Weg zu persönlicher Entfaltung betrachten – Wachstum ist das Ziel, Geld der Nebeneffekt",
+      "optionB": "Die Karriere als Mittel zum Leben betrachten – gut bezahlt, solide, und die eigentliche Entfaltung woanders suchen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-389",
+      "optionA": "Einen großen Roman in einer Woche verschlingen – intensiv, atemlos, unvergesslich",
+      "optionB": "Denselben Roman drei Monate lang in kleinen Abschnitten lesen – langsam einsinken, tiefer verstehen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-390",
+      "optionA": "In einer Welt, in der alle Kunstformen gleich wertgeschätzt werden – Meme und Gemälde, TikTok und Sinfonie",
+      "optionB": "In einer Welt mit expliziter kultureller Hierarchie, in der bestimmte Formen als höher und würdiger gelten",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-391",
+      "optionA": "Für immer nur noch Musik in deiner Muttersprache hören – alles andere fühlt sich fremd an",
+      "optionB": "Nur noch Musik in Sprachen hören, die du nicht verstehst – der Text wird zum reinen Klang",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-392",
+      "optionA": "Das erste Mal eine Oper sehen und danach nie wieder hingehen – keine andere Aufführung könnte das je übertreffen",
+      "optionB": "Die Oper mit bescheidenen Erwartungen betreten und jedes Mal überrascht werden – kleines Glück, keine Enttäuschung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-393",
+      "optionA": "In einer Welt, in der Kulturerbe vollständig digitalisiert ist und nie verloren gehen kann – aber das Original existiert nicht mehr",
+      "optionB": "In unserer Welt, in der das Original zerstört werden kann – und gerade deshalb kostbar, einmalig, lebendig ist",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-394",
+      "optionA": "Den Originalschauplatz eines geliebten Romans aufsuchen – und dabei den Text für immer neu lesen",
+      "optionB": "Die Sprache eines Landes lernen, das politisch alles falsch macht, das du aber kulturell tief liebst",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-395",
+      "optionA": "In einer Welt, in der alle Bücher personalisiert sind – du liest nie dasselbe wie ein anderer Mensch",
+      "optionB": "In unserer Welt, in der alle dasselbe lesen und darüber streiten, sich irren und gemeinsam ergriffen sein können",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-396",
+      "optionA": "Für eine Impfpflicht eintreten, die nachweislich die öffentliche Gesundheit schützt – auch auf Kosten der Körperautonomie",
+      "optionB": "Für absolute Körperautonomie eintreten – auch wenn Einzelne damit andere gefährden können",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-397",
+      "optionA": "In einer Gesellschaft, in der alle Straftaten nach vollständiger Wiedergutmachung vollständig vergeben werden – auch die schwersten",
+      "optionB": "In einer Gesellschaft, die bestimmte Vergehen dauerhaft im Lebenslauf verankert und nicht vergibt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-398",
+      "optionA": "Für eine strikte institutionelle Trennung von Kirche und Staat eintreten – Religion bleibt vollständig Privatsache",
+      "optionB": "Für eine Gesellschaft, in der religiöse Überzeugungen ausdrücklich Teil des öffentlichen Diskurses sein dürfen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-399",
+      "optionA": "Für eine Schule ohne Noten eintreten – nur Kompetenzprofile, individuelles Feedback, kein Ranking",
+      "optionB": "Für ein klares Notensystem sein – Leistung muss messbar, vergleichbar und transparent sein",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-400",
+      "optionA": "In einer Welt, in der alle Menschen denselben kostenlosen Zugang zu Gesundheitsversorgung haben – unabhängig von Einkommen",
+      "optionB": "In einer Welt, in der ein Zwei-Klassen-System existiert – bessere Versorgung ist kaufbar, aber das System funktioniert",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-401",
+      "optionA": "Für eine Beschränkung der Amtszeiten aller politischen Posten eintreten – auch wenn damit wertvolle Expertise verloren geht",
+      "optionB": "Für unbegrenzte Amtszeiten sein, wenn das Volk es demokratisch so will",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-402",
+      "optionA": "Für eine staatliche Regulierung von Algorithmen eintreten, die nachweislich gesellschaftliche Polarisierung erzeugen",
+      "optionB": "Gegen jede Regulierung sein – auch wenn du die Schäden als real anerkennst",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-403",
+      "optionA": "In einer Gesellschaft leben, in der Sport als staatliche Priorität gilt – Breitenförderung, Gesundheit als politisches Ziel",
+      "optionB": "Sport vollständig dem Markt überlassen – wer zahlt, spielt, wer nicht zahlt, schaut zu",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-404",
+      "optionA": "In einer Gesellschaft, in der politische Parteien verboten sind – jeder Politiker tritt als Einzelperson an",
+      "optionB": "In unserer Gesellschaft des Parteiensystems – mit Fraktionszwang, Kompromiss und struktureller Stabilität",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-405",
+      "optionA": "Für eine gesetzliche Pflicht zur Offenlegung aller Lobbykontakte von Politikern eintreten – vollständig und in Echtzeit",
+      "optionB": "Dagegen sein, weil diese Transparenz effektive Interessenvertretung unmöglich macht",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-406",
+      "optionA": "In einer Welt, in der Gerüche vollständig archiviert werden können – der Duft der Kindheit ist jederzeit abrufbar",
+      "optionB": "In unserer Welt, in der Gerüche flüchtig sind und gerade deshalb die intensivsten Erinnerungen auslösen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-407",
+      "optionA": "Die Fähigkeit haben, jeden Gegenstand durch bloßes Ansehen perfekt und sofort zu kopieren – identisch, ohne Aufwand",
+      "optionB": "Die Fähigkeit haben, jeden Gegenstand durch bloßes Ansehen dauerhaft und vollständig zu zerstören",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-408",
+      "optionA": "In einer Welt, in der jeder Mensch ein unsichtbares Etikett trägt, das seinen dominanten Charakterzug zeigt – für alle lesbar, nur für einen selbst nicht",
+      "optionB": "In unserer Welt, in der niemand weiß, wie er wirklich auf andere wirkt – Selbstbild und Fremdbild klaffen immer auseinander",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-409",
+      "optionA": "Als erster Mensch allein auf dem Mars aufwachen – niemand sonst ist da, Rückkehr unmöglich, aber das Universum gehört dir",
+      "optionB": "Auf der Erde bleiben und wissen, dass du diese Gelegenheit hattest und abgelehnt hast",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-410",
+      "optionA": "In einer Welt, in der Geräusche sichtbare Farben im Raum erzeugen – jede Note, jedes Wort färbt die Luft",
+      "optionB": "In unserer Welt der getrennten Sinne, in der Musik nur im Ohr und im Kopf existiert – unsichtbar, intim",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-411",
+      "optionA": "Die Möglichkeit haben, in deinem Leben genau eine Person zu wählen, die dich vollständig versteht – auch wenn ihr euch nie trefft",
+      "optionB": "Viele Menschen, die dich jeweils ein bisschen verstehen, aber niemanden, der dich jemals ganz versteht",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-412",
+      "optionA": "Wissen, was alle Menschen über dich denken – alles, ungefiltert, für immer",
+      "optionB": "Niemals wissen, was irgendjemand über dich denkt – absolutes Rauschen, keine Signale, keine Orientierung",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-413",
+      "optionA": "In einer Welt, in der Bücher seufzen, wenn man sie nicht liest, und lautlos jubeln, wenn man sie aufschlägt",
+      "optionB": "In unserer Welt, in der Bücher stumme Objekte sind – ihre Wirkung entfaltet sich nur im Leser, nicht in sich selbst",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-414",
+      "optionA": "Für immer fünf Sprachen auf perfektem Niveau sprechen – alle aus dem 16. Jahrhundert, keine noch gesprochen",
+      "optionB": "Für immer fünf Sprachen auf solidem B1-Niveau sprechen – alle modernen Weltsprachen, überall einsetzbar",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-415",
+      "optionA": "In einer Welt, in der alle Menschen exakt dieselben sieben Stunden schlafen – synchron, keine Ausnahme",
+      "optionB": "In unserer Welt individueller Schlafrhythmen – mit Schuld, Jetlag, Schichtarbeit, aber auch heiliger Nachtfreiheit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-416",
+      "optionA": "Die Wohnung aufräumen, bevor Gäste kommen – auch wenn du weißt, dass es ihnen egal ist",
+      "optionB": "Sie so lassen, wie sie ist – weil das ehrlicher ist und die richtigen Gäste es verstehen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-417",
+      "optionA": "Beim Warten in der Schlange reflexartig auf das Handy schauen",
+      "optionB": "Die Zeit wirklich damit verbringen, die Menschen um dich herum zu beobachten – ohne Ablenkung",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-418",
+      "optionA": "Im Urlaub immer das beste Restaurant recherchieren, reservieren und gezielt aufsuchen",
+      "optionB": "Spontan in das erste Restaurant hineingehen, das von außen gut aussieht – und das Risiko genießen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-419",
+      "optionA": "Das Tagebuch führen und dabei vollständig ehrlich sein – auch wenn es sich selbst anklagt",
+      "optionB": "Das Tagebuch führen und dabei so schreiben, als würde es irgendwann jemand lesen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-420",
+      "optionA": "Im Café immer denselben Stammtisch suchen – und unzufrieden sein, wenn er besetzt ist",
+      "optionB": "Immer an einen anderen Tisch setzen und das als tägliche kleine Freiheit begreifen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-421",
+      "optionA": "Morgens als allererstes den E-Mail-Posteingang öffnen – sofort wissen, was die Welt von dir will",
+      "optionB": "Ihn erst nach dem Frühstück öffnen – eine letzte Bastion der Ruhe, jeden Morgen neu verteidigt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-422",
+      "optionA": "Kleidung, die dir nicht mehr passt, behalten – du kommst irgendwann wieder rein, du weißt es",
+      "optionB": "Sie sofort weggeben und den Platz, den Raum und die Gewissheit freimachen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-423",
+      "optionA": "Die schwierigste Aufgabe des Tages zuerst erledigen – morgens, mit voller Energie, ohne Aufschub",
+      "optionB": "Sie auf den Abend schieben und den Morgen für die leichteren Dinge nutzen – und sie meistens trotzdem noch rechtzeitig schaffen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-424",
+      "optionA": "Dankbarkeit täglich als bewusste Praxis üben – gezielt, strukturiert, trainiert",
+      "optionB": "Dankbarkeit als etwas betrachten, das sich spontan einstellt oder eben nicht – aber nicht kultiviert werden muss",
+      "category": "Philosophie & Moral",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-425",
+      "optionA": "Einem Menschen vergeben, der dich tief verletzt hat – weil du weißt, dass Vergeben dich befreit, nicht ihn",
+      "optionB": "Nicht vergeben – und dabei wissen, dass dich das am Ende mehr kostet als ihn",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-426",
+      "optionA": "In einer Welt, in der alle Menschen wissen, dass sie statistisch gesehen moralisch durchschnittlich sind – kein Sonderanspruch",
+      "optionB": "In unserer Welt, in der fast jeder glaubt, besser als der Durchschnitt zu sein – was mathematisch nicht möglich ist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-427",
+      "optionA": "Das Beste in anderen sehen – auch wenn du weißt, dass es gelegentlich naiv ist",
+      "optionB": "Das Realistische in anderen sehen – auch wenn es dich mit der Zeit zynischer macht",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-428",
+      "optionA": "Einem sterbenden Menschen sagen, dass sein verstorbener Angehöriger ihn vermissen würde – auch wenn du es nicht weißt, weil es hilft",
+      "optionB": "Es nicht sagen – weil du nur das sagst, was du wirklich weißt, selbst in diesem Moment",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-429",
+      "optionA": "In einer Welt, in der alle Menschen ihre tiefsten Ängste öffentlich sichtbar tragen – keine verborgene Schwäche",
+      "optionB": "In unserer Welt privater Ängste – die manchmal stärken, manchmal isolieren, aber immer uns selbst gehören",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-430",
+      "optionA": "Für das Recht eintreten, Fehler zu machen – auch große, auch mehrfach – und immer die Chance zur Korrektur zu bekommen",
+      "optionB": "Für das Recht eintreten, nicht auf ewig mit dem schlimmsten Fehler des eigenen Lebens identifiziert zu werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-431",
+      "optionA": "Ein Leben in der Gewissheit verbringen, dass du geliebt wirst – immer, ohne Zweifel, ohne Verdienst",
+      "optionB": "Ein Leben in der Hoffnung auf Liebe verbringen – tastend, riskant, manchmal enttäuscht, immer lebendig",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-432",
+      "optionA": "In einem Beruf bleiben, der dir zu wenig Herausforderung bietet, der aber Zeit und Energie für das lässt, was du wirklich liebst",
+      "optionB": "In einem Beruf arbeiten, der dich vollständig fordert – und dafür alle anderen Lebensbereiche leerlaufen lässt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-433",
+      "optionA": "Einen Mentor haben, der immer zu dir steht – auch wenn du falsch liegst, auch wenn du Fehler machst",
+      "optionB": "Einen Mentor haben, der dir schonungslos sagt, wenn du falsch liegst – auch wenn es wehtut und die Beziehung belastet",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-434",
+      "optionA": "Die Idee, die dich wach hält, sofort umsetzen – unfertig, roh, riskant, lebendig",
+      "optionB": "Sie weiter durchdenken, bis sie vollständig ist – und dabei riskieren, dass der Moment dafür nie kommt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-435",
+      "optionA": "Als Person bekannt sein, die Versprechen immer hält – auch wenn es dich unverhältnismäßig viel kostet",
+      "optionB": "Versprechen mit hoher, aber nicht absoluter Verlässlichkeit geben – und damit flexibler, aber weniger vertrauenswürdig sein",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-436",
+      "optionA": "Das eigene Scheitern öffentlich dokumentieren – als Lernangebot für andere und als persönliche Verarbeitung",
+      "optionB": "Scheitern vollständig privat halten – was niemandem außer dir hilft, aber deine Würde schützt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-437",
+      "optionA": "In einem Job bleiben, den du gleichgültig findest, der dir aber finanzielle Sicherheit und Freizeit für alles andere gibt",
+      "optionB": "Ihn verlassen – für Unsicherheit und die Chance auf etwas, das sich richtig anfühlt",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-438",
+      "optionA": "Für Leistung eintreten, die sich in Zahlen messen lässt – klar, vergleichbar, objektiv angreifbar",
+      "optionB": "Für Leistung eintreten, die sich nicht messen lässt – Fürsorge, Kreativität, Bildung, Vertrauen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-439",
+      "optionA": "Die Autobiografie einer Person lesen, die du bewunderst – und dabei riskieren, dass das Bild bröckelt",
+      "optionB": "Keine Autobiografie lesen und das Bild makellos und projektionsfähig bewahren",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-440",
+      "optionA": "In einer Welt, in der alle Kunst sofort öffentlich kommentiert und bewertet wird – keine stille Rezeption",
+      "optionB": "In einer Welt, in der Kunstrezeption vollständig privat ist – kein Kommentar, keine Bewertung, nur Erfahrung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-441",
+      "optionA": "Den Rest deines Lebens nur Musik hören, die du bereits kennst und liebst – keine Überraschungen, keine Enttäuschungen",
+      "optionB": "Aktiv nach Musik suchen, die du noch nicht kennst – und dabei riskieren, sie nie so zu lieben wie das Vertraute",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-442",
+      "optionA": "In einer Welt, in der kein einziges Kunstwerk jemals verloren gegangen wäre – alles erhalten, alles vollständig zugänglich",
+      "optionB": "In unserer Welt, in der Verlust zur Geschichte gehört – Fragmente, Gerüchte, Lücken, die die Fantasie füllt",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-443",
+      "optionA": "In einer Welt, in der Filme keine Musik haben – nur Bild, Dialog und Stille als emotionale Mittel",
+      "optionB": "In unserer Welt, in der Filmmusik Emotionen lenkt, verstärkt und den Zuschauer manchmal manipuliert",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-444",
+      "optionA": "Die Kulturszene deiner Heimatstadt vollständig kennen und aktiv mitgestalten",
+      "optionB": "Immer in fremden Städten Kultur entdecken und dabei die eigene Szene vernachlässigen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-445",
+      "optionA": "Ein Buch, das du bereits kennst, noch einmal lesen – Sicherheit, Trost, neue Schichten bei zweiter Begegnung",
+      "optionB": "Immer ein neues Buch aufschlagen – Risiko, Überraschung, manchmal Enttäuschung, manchmal Entdeckung",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-446",
+      "optionA": "In einer Welt, in der alle Politiker verpflichtend zehn Jahre in einem anderen Beruf gearbeitet haben müssen",
+      "optionB": "In unserer Welt, in der Berufspolitiker von früh an in den Strukturen des politischen Betriebs aufwachsen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-447",
+      "optionA": "Für eine globale Plansprache eintreten, die alle Menschen lernen – neutral, niemandes Heimvorteil, eigens entwickelt",
+      "optionB": "Die Sprachenvielfalt der Welt verteidigen – auch wenn sie Kommunikation ständig erschwert und Ungleichheit produziert",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-448",
+      "optionA": "In einer Gesellschaft, in der alle öffentlichen Verkehrsmittel kostenlos sind – finanziert durch Steuern, genutzt von allen",
+      "optionB": "In einer Gesellschaft, in der Mobilität vollständig dem Markt überlassen wird – wer zahlt, bewegt sich",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-449",
+      "optionA": "Für eine universelle Vier-Tage-Arbeitswoche eintreten – auch wenn die wirtschaftliche Produktivität messbar sinkt",
+      "optionB": "Für die Fünf-Tage-Woche sein – weil Arbeit nicht nur Geld, sondern Struktur, Würde und Sinn gibt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-450",
+      "optionA": "Für eine globale Mindeststeuer für Unternehmen eintreten, die Steueroasen vollständig abschafft",
+      "optionB": "Für Steuerwettbewerb zwischen Ländern sein – weil er Staaten zur Effizienz zwingt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-451",
+      "optionA": "In einer Gesellschaft, in der soziale Medien für alle unter 16 Jahren gesetzlich verboten sind",
+      "optionB": "In einer Gesellschaft, die auf Medienkompetenz und Erziehung setzt und keine Verbote einführt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-452",
+      "optionA": "Für eine staatlich geförderte Kulturgrundversorgung eintreten – jeder Bürger erhält ein Jahresbudget für Theater, Konzerte, Bücher",
+      "optionB": "Kultur vollständig dem freien Markt überlassen – was nachgefragt wird, überlebt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-453",
+      "optionA": "In einer Welt, in der alle Länder ihre Militärausgaben auf 1 % des BIP begrenzen – Vertrauen statt Abschreckung",
+      "optionB": "In unserer Welt realistischer Sicherheitspolitik, in der Abschreckung als Stabilitätsgarant gilt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-454",
+      "optionA": "Für eine gesetzliche Mindestquote für Frauen in Führungspositionen eintreten – auch wenn das gelegentlich weniger erfahrene Kandidaten begünstigt",
+      "optionB": "Gegen jede Quote sein – Kompetenz darf das einzige legitime Kriterium sein",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-455",
+      "optionA": "Für eine Schulpflicht eintreten, die explizit demokratische Werte und kritisches Denken lehrt – auch wenn das staatliche Wertevorgabe bedeutet",
+      "optionB": "Gegen jede staatliche Wertepädagogik sein – Bildung ohne Gesinnungsauftrag",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-456",
+      "optionA": "In einer Welt, in der Zeit rückwärts läuft – jeden Abend wirst du jünger, jeden Morgen weißt du etwas weniger",
+      "optionB": "In unserer Welt, in der Zeit vorwärts läuft – jeden Morgen etwas mehr erfahren, jeden Abend etwas weniger Zeit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-457",
+      "optionA": "In einer Welt, in der alle Menschen dieselbe innere Hintergrundmelodie des Lebens hören – ein kollektiver Soundtrack",
+      "optionB": "In unserer Welt, in der jeder seinen eigenen inneren Klang trägt – unbekannt für alle anderen, manchmal einsam, immer eigen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-458",
+      "optionA": "Für einen Tag das vollständige Erinnerungsvermögen eines 90-jährigen Menschen haben – alle Jahrzehnte, alle Details, alle Verluste",
+      "optionB": "Für einen Tag das vollständige Vergessen eines Neugeborenen – alles ist neu, alles passiert zum ersten Mal",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-459",
+      "optionA": "In einer Welt, in der dein Schatten immer das tut, was du eigentlich möchtest – unzensiert, sichtbar für alle",
+      "optionB": "In unserer Welt, in der der innere Impuls verborgen bleibt und du selbst entscheidest, was du zeigst",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-460",
+      "optionA": "Die Fähigkeit haben, zu riechen, ob ein Mensch lügt – absolut zuverlässig, kein Irrtum möglich",
+      "optionB": "Die Fähigkeit haben, zu riechen, ob ein Mensch Angst hat – absolut zuverlässig, kein Irrtum möglich",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-461",
+      "optionA": "Wissen, welches einzige Buch dein Leben am meisten verändert hat",
+      "optionB": "Wissen, welches einzige Gespräch dein Leben am meisten verändert hat",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-462",
+      "optionA": "Die Fähigkeit haben, jeden Menschen mit einer einzigen Geste vollständig zu beruhigen – kein Konflikt, keine Eskalation",
+      "optionB": "Die Fähigkeit haben, jeden Menschen mit einer einzigen Geste vollständig zu sich selbst zurückzubringen – auch wenn das unbequem ist",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-463",
+      "optionA": "In einer Welt, in der jeder Mensch bei der Geburt ein zufälliges historisches Jahrzehnt als Referenzrahmen zugeteilt bekommt – du denkst in den 1920ern, lebst aber heute",
+      "optionB": "In unserer Welt, in der alle im selben Gegenwartsrahmen denken – mit der kollektiven Blindheit, die das erzeugt",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-464",
+      "optionA": "In einer Welt, in der jeder Mensch genau einen einzigen Fremdsprachensatz perfekt sprechen kann – frei wählbar, für immer",
+      "optionB": "In unserer Welt, in der Spracherwerb mühsam, unvollständig und prinzipiell unbegrenzt ist",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-465",
+      "optionA": "Die Fähigkeit haben, jede Pflanze, die du siehst, sofort beim lateinischen und volkssprachlichen Namen zu nennen",
+      "optionB": "Jedes Tier, das du siehst, sofort vollständig in seiner Lebensweise, seinen Gewohnheiten und Bedürfnissen zu verstehen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-466",
+      "optionA": "Das Geburtstagskind immer anrufen – Stimme, Nähe, echter Moment",
+      "optionB": "Nur eine Nachricht schicken – schnell, herzlich, aber auf Distanz",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-467",
+      "optionA": "In fremden Wohnungen diskret die Bücherregale lesen – und dabei einen Menschen wie ein Buch lesen",
+      "optionB": "Höflich nicht schauen – Bücher im Regal sind Intimität, die man nicht ohne Einladung berührt",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-468",
+      "optionA": "Immer Ja sagen, wenn man nach dem Befinden gefragt wird – auch wenn es gerade nicht stimmt",
+      "optionB": "Ehrlich antworten – auch wenn das die Frage zu einer Einladung macht, die niemand erwartet hat",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-469",
+      "optionA": "Das letzte Stück Kuchen nehmen, weil es da ist und du Hunger hast",
+      "optionB": "Es stehen lassen – weil immer jemand hätte kommen können, der es mehr verdient hätte",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-470",
+      "optionA": "Beim Warten immer Musik hören – jede Pause füllen, dem Schweigen nichts überlassen",
+      "optionB": "Die Stille des Wartens aushalten – und darin manchmal überraschend klar werden",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-471",
+      "optionA": "Jahrestage und Jubiläen akribisch im Kalender notieren und zuverlässig begehen",
+      "optionB": "Sie aus dem Gedächtnis begehen – unvollkommen, manchmal zu spät, aber organisch und ungeplant",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-472",
+      "optionA": "Beim Einschlafen das Licht immer vollständig ausschalten – auch wenn das Aufstehen kostet",
+      "optionB": "Das Licht anlassen, bis man fast eingeschlafen ist – und es dann im Halbschlaf löschen",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-473",
+      "optionA": "Ein Gespräch niemals mit dem letzten Wort beenden – das Schweigen des anderen darf nachwirken",
+      "optionB": "Immer das letzte Wort haben – nicht aus Egozentrik, sondern weil du nie weißt, was du sonst bereust",
+      "category": "Alltag & Neurosen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-474",
+      "optionA": "Sich stärker um das kümmern, was nach deinem Tod aus der Welt wird, als um das eigene Wohlbefinden",
+      "optionB": "Nur das eigene Leben als wirklich relevant betrachten – du bist danach nicht mehr da, um irgendetwas davon zu erleben",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-475",
+      "optionA": "Das Beste des eigenen Lebens bereits hinter sich haben – und es wissen",
+      "optionB": "Das Beste noch vor sich haben – und es nicht wissen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-476",
+      "optionA": "Für das eigene Gewissen leben – auch wenn keine Konsequenz droht und niemand zusieht",
+      "optionB": "Für die Konsequenzen leben – und das Gewissen erst danach und nur bei Bedarf befragen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-477",
+      "optionA": "Den eigenen Charakter als im Wesentlichen unveränderlich betrachten – du bist, wer du bist",
+      "optionB": "Ihn als dauerhaft formbar betrachten – du bist stets, wer du gerade dabei bist zu werden",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-478",
+      "optionA": "In einer Welt leben, in der Selbstmitleid vollständig verboten ist – du darfst leiden, aber nie jammern",
+      "optionB": "In unserer Welt, in der Selbstmitleid manchmal die einzige ehrliche, vollständig menschliche Reaktion ist",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-479",
+      "optionA": "Für die Unsterblichkeit der Seele eintreten – und dabei wissen, dass du es glaubst, weil du es brauchst",
+      "optionB": "Sie vollständig ablehnen – weil jeder Glaube, der aus Bedürftigkeit entsteht, unter Verdacht steht",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-480",
+      "optionA": "In einer Welt, in der alle Menschen objektiv wissen, wie gut oder schlecht sie anderen gegenüber waren – kein Selbstbetrug",
+      "optionB": "In unserer Welt, in der jeder seine eigene Version der Geschichte hat – und das manchmal das Einzige ist, was uns trägt",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-481",
+      "optionA": "Dein Leben vollständig nach deinen Werten ausrichten – auch wenn das Menschen kostet, die du liebst",
+      "optionB": "Die eigenen Werte dort zurückstellen, wo sie die Menschen, die du liebst, verlieren ließen",
+      "category": "Philosophie & Moral",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-482",
+      "optionA": "Alles, was du weißt, ohne Vorbehalt und ohne strategisches Zurückhalten mit anderen teilen",
+      "optionB": "Wissen als Ressource betrachten, die du mit Bedacht und Strategie einsetzt – nie ganz offen, nie ganz verschlossen",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-483",
+      "optionA": "Am Ende eines langen Berufslebens auf ein einziges, unvergessliches Werk zurückblicken können",
+      "optionB": "Auf viele solide, gute, aber kaum erinnerte Werke zurückblicken – ein ehrliches Handwerk, kein Monument",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-484",
+      "optionA": "Im Beruf das tun, womit du angefangen hast – und dabei ein wirklicher, unbestrittener Meister werden",
+      "optionB": "Ständig neu beginnen – immer Lernender, nie Meister, aber auch nie eingerostet und nie gleichgültig",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-485",
+      "optionA": "Das Unternehmen, das du aufgebaut hast, deinen Kindern hinterlassen – als Erbe und Aufgabe",
+      "optionB": "Es an jemanden verkaufen, der es wirklich weiterbringen kann – auch wenn das Loslassen das Schwerste ist",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-486",
+      "optionA": "Den letzten Arbeitstag deines Lebens genauso verbringen wie den ersten – Kontinuität als Würde",
+      "optionB": "Ihn so verbringen, dass dein zwanzigjähriges Ich es niemals hätte ahnen oder vorhersagen können",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-487",
+      "optionA": "Für einen Job bezahlt werden, den du sowieso und aus freien Stücken getan hättest",
+      "optionB": "Einen Job tun, für den du nicht bezahlt wirst, der aber das Bedeutsamste und Echteste ist, was du je getan hast",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-488",
+      "optionA": "Als Person bekannt sein, die Wissen großzügig und vollständig weitergibt – ohne strategischen Vorbehalt",
+      "optionB": "Als Person bekannt sein, die Wissen klug dosiert – stets wertvoll, aber nie vollständig greifbar",
+      "category": "Beruf & Erfolg",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-489",
+      "optionA": "Das Buch, das dein Leben verändert hat, jemandem empfehlen – und riskieren, dass es bei ihm nichts bewirkt",
+      "optionB": "Es nie empfehlen – weil Enttäuschung das Buch für dich vergiften würde und manche Erfahrungen zu intim sind",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-490",
+      "optionA": "In einer Welt, in der alle Musiker zwingend anonym bleiben – kein Name, kein Gesicht, nur Musik",
+      "optionB": "In unserer Welt, in der Persönlichkeit, Bild und Mythos eines Künstlers genauso vermarktet werden wie der Klang",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-491",
+      "optionA": "Das letzte Exemplar eines verlorenen Klassikers sein – du trägst den gesamten Text im Kopf, kannst ihn aber nie aufschreiben",
+      "optionB": "Der einzige Mensch sein, dem dieses Werk vollständig unbekannt ist – in einer Welt, in der alle anderen es kennen",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-492",
+      "optionA": "In einer Welt, in der alle Werke nach dem Tod ihres Schöpfers sofort gemeinfrei werden – kein Erbe, keine Kontrolle",
+      "optionB": "In unserer Welt, in der Urheberrechte noch Jahrzehnte nach dem Tod kontrolliert und vererbt werden",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-493",
+      "optionA": "Immer das erste Lied eines Albums als das bedeutendste betrachten – die Eröffnung ist das Versprechen",
+      "optionB": "Immer das letzte Lied als das eigentliche Herzstück – der Abschluss zeigt, was der Künstler wirklich meinte",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-494",
+      "optionA": "In einer Welt ohne Aufnahmen – jedes Konzert, jede Aufführung, jeder Auftritt ist flüchtig und für immer vorbei",
+      "optionB": "In unserer Welt, in der alles aufgezeichnet werden kann und echte Flüchtigkeit fast unmöglich ist",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-495",
+      "optionA": "Den Rest deines Lebens in einer Sprache denken, die nicht deine Muttersprache ist",
+      "optionB": "Immer in der Muttersprache denken – und dabei täglich eine andere Sprache sprechen, als wärst du jemand anderes",
+      "category": "Kultur & Popkultur",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-496",
+      "optionA": "In einer Welt, in der alle Parteiprogramme verpflichtend auf zwei Seiten zusammengefasst sein müssen – Klarheit erzwungen",
+      "optionB": "In unserer Welt detaillierter Programme, die niemand liest, die aber den Raum für Nuance und Kompromiss offenhalten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-497",
+      "optionA": "Für eine Wehrpflicht für alle eintreten – unabhängig von Geschlecht, unter vollständiger demokratischer Kontrolle",
+      "optionB": "Für eine ausschließlich freiwillige Armee sein – professionell, kleiner, aber ohne staatlichen Zwang am Körper",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-498",
+      "optionA": "In einer Gesellschaft, in der jeder Mensch mindestens ein Jahr im Ausland gelebt haben muss, bevor er abstimmen darf",
+      "optionB": "In unserer Gesellschaft, in der Heimat keine Vorbedingung für demokratische Teilhabe ist und sein darf",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-499",
+      "optionA": "Für ein vollständiges Ende aller Tierversuche eintreten – auch wenn das medizinischen Fortschritt messbar verlangsamt",
+      "optionB": "Für Tierversuche unter strengen ethischen Bedingungen sein – menschliches Leben hat für dich moralischen Vorrang",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-500",
+      "optionA": "In einer Welt, in der alle Waffen weltweit vollständig abgeschafft werden – verifizierbar, endgültig, ohne Ausnahme",
+      "optionB": "In unserer Welt, in der das Gleichgewicht der Bewaffnung als der einzige realistische Stabilitätsgarant gilt",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-501",
+      "optionA": "Für eine Erbschaftssteuer von 100 % eintreten – kein generationenübergreifender Reichtum, jeder beginnt gleich",
+      "optionB": "Für das Erbrecht als heiliges Prinzip der Fürsorge zwischen Generationen eintreten – Familie als moralische Einheit",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-502",
+      "optionA": "In einer Welt, in der alle Verträge automatisch nach zehn Jahren auslaufen und neu verhandelt werden müssen – Ehe, Arbeit, Staatsbürgerschaft",
+      "optionB": "In unserer Welt, in der Dauerhaftigkeit und Bindung als Grundlage gesellschaftlichen Vertrauens gelten",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-503",
+      "optionA": "In einer Welt, in der alle Gesetze automatisch nach zwanzig Jahren ablaufen und aktiv erneuert werden müssen",
+      "optionB": "In unserer Welt, in der Gesetze dauerhaft gelten, bis jemand sie aktiv aufhebt – Stabilität als Grundprinzip",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-504",
+      "optionA": "Für eine globale Demokratie eintreten – ein Weltparlament, das in globalen Fragen verbindlich entscheidet",
+      "optionB": "Die nationale Souveränität als letzten Schutzwall gegen globale Machtzentralisierung verteidigen",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-505",
+      "optionA": "In einer Gesellschaft leben, in der alle Bürger verpflichtend an einer Bürgerversammlung teilnehmen, die einmal jährlich über ein zentrales Thema entscheidet",
+      "optionB": "In unserer Gesellschaft, in der politische Beteiligung vollständig freiwillig ist – mit allen Folgen dieser Freiheit",
+      "category": "Politik & Gesellschaft",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-506",
+      "optionA": "Die Fähigkeit haben, einmal täglich für exakt drei Sekunden die Zeit anzuhalten – du bewegst dich, alle anderen nicht",
+      "optionB": "Die Fähigkeit haben, einmal täglich für exakt drei Sekunden alle Geräusche der Welt gleichzeitig zu hören",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-507",
+      "optionA": "Für immer nur noch Gedanken haben, die du laut aussprechen würdest – vollständige innere Transparenz",
+      "optionB": "Für immer nur noch Gedanken haben, die du niemals aussprechen würdest – vollständige innere Verborgenheit",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-508",
+      "optionA": "Einmal im Leben für 24 Stunden der bekannteste Mensch der Welt sein – alle kennen deinen Namen, alle denken an dich",
+      "optionB": "Das gesamte Leben vollständig unbekannt bleiben – kein digitaler Fußabdruck, keine Erwähnung, keine Spur",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-509",
+      "optionA": "In einer Welt, in der alle Menschen bei ihrem Tod einen letzten Satz hinterlassen, der öffentlich gespeichert wird – für immer, für alle",
+      "optionB": "In unserer Welt, in der letzte Worte oft nicht gehört, nicht überliefert oder schlicht falsch erinnert werden",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-510",
+      "optionA": "Wissen, dass du in deinem Leben genau eine wirklich originelle Idee gehabt hast – und nur diese eine",
+      "optionB": "Wissen, dass du keine einzige originelle Idee hattest – nur außergewöhnlich präzise Verbindungen bestehender Ideen",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-511",
+      "optionA": "Die Fähigkeit haben, jede Entscheidung, die du bereut hast, für fünf Minuten noch einmal zu sehen – du beobachtest dich, aber kannst nicht eingreifen",
+      "optionB": "Alle Entscheidungen, die du je bereut hast, vollständig und für immer vergessen – kein Bedauern, aber auch keine Lektion",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "AZ-512",
+      "optionA": "In einer Welt, in der Bücher die Persönlichkeit ihres letzten Lesers annehmen – jedes Exemplar ist einzigartig und lebt weiter",
+      "optionB": "In unserer Welt, in der Bücher unveränderlich sind und jeder Leser seinen ganz eigenen Weg durch denselben Text findet",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-513",
+      "optionA": "Die Fähigkeit haben, jedes Schloss der Welt ohne Schlüssel und ohne Gewalt zu öffnen",
+      "optionB": "Die Fähigkeit haben, jede Tür der Welt dauerhaft und unwiderruflich zu versiegeln",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "AZ-514",
+      "optionA": "In einer Welt, in der alle Menschen dieselben Witze kennen und verstehen – globaler Humor, niemand ausgeschlossen",
+      "optionB": "In unserer Welt, in der Humor tief kulturell ist – exklusiv, oft verbindend, manchmal verletzend, immer verrätselnd",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AZ-515",
+      "optionA": "Am Ende deines Lebens wissen, welchen einzigen Satz du gesagt hast, der bei jemandem für immer geblieben ist",
+      "optionB": "Am Ende deines Lebens wissen, welchen einzigen Satz du hättest sagen sollen – und niemals gesagt hast",
+      "category": "Absurdes & Hypothetisches",
+      "difficulty": "Tiefgründig"
+    }
+  ]
+}
