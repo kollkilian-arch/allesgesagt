@@ -4,7 +4,7 @@ const path = require("path");
 const { Server } = require("socket.io");
 
 const PORT = process.env.PORT || 3000;
-const HOST = process.env.HOST || "127.0.0.1";
+const HOST = process.env.HOST || "0.0.0.0";
 const ROOM_CODE_LENGTH = 5;
 const TIMER_OPTIONS = [15, 30, 45, 60];
 
@@ -36,7 +36,12 @@ const rooms = new Map();
 
 const app = express();
 const server = http.createServer(app);
-const io = new Server(server);
+const io = new Server(server, {
+  cors: {
+    origin: "*", // Erlaubt alle Frontends. Kann später auf deine spezifische Domain eingeschränkt werden.
+    methods: ["GET", "POST"]
+  }
+});
 
 app.use(express.static(path.join(__dirname, "public")));
 
