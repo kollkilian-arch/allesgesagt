@@ -94,6 +94,46 @@ function renderLanding() {
         ${mode === "create" ? renderCreateForm() : renderJoinForm()}
       </div>
     </section>
+    <section class="rules">
+      <h2 class="rules-heading">Spielregeln</h2>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <span class="rule-number">1</span>
+          <div>
+            <strong>Hot Seat</strong>
+            <p>Reihum sitzt eine Person im Hot Seat und beantwortet eine Frage – geheim zwischen A und B.</p>
+          </div>
+        </div>
+        <div class="rule-card">
+          <span class="rule-number">2</span>
+          <div>
+            <strong>Tippen</strong>
+            <p>Alle anderen tippen gleichzeitig und ebenfalls geheim, welche Antwort die Hot-Seat-Person wählen wird.</p>
+          </div>
+        </div>
+        <div class="rule-card">
+          <span class="rule-number">3</span>
+          <div>
+            <strong>Auflösung &amp; Diskussion</strong>
+            <p>Die Antworten werden aufgedeckt. Wer richtig getippt hat, bekommt einen Punkt – und dann wird diskutiert.</p>
+          </div>
+        </div>
+        <div class="rule-card">
+          <span class="rule-number">4</span>
+          <div>
+            <strong>Schlusswort</strong>
+            <p>Jede Person legt vor dem Spiel ein persönliches Schlusswort fest. Wer es ausspricht, beendet das Spiel sofort.</p>
+          </div>
+        </div>
+        <div class="rule-card">
+          <span class="rule-number">5</span>
+          <div>
+            <strong>Spielende</strong>
+            <p>Das Spiel endet, sobald jemand das Punktelimit erreicht – oder ein Schlusswort fällt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   `;
 }
 
