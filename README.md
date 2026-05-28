@@ -41,6 +41,6 @@ npm run smoke:socket
 
 ## Fragen
 
-Die Fragen liegen in `question-packs/Question Pack 1.json` und `question-packs/Question Pack 2.json`. Jedes Pack enthält `name`, `schemaVersion`, `source` und ein `questions`-Array mit `id`, `optionA`, `optionB`, `category` und `difficulty`.
+Die Fragen liegen in `question-packs/Question Pack 1.json`, `question-packs/Question Pack 2.json` und `question-packs/Question Pack 3.json`. Jedes Pack enthält `name`, `schemaVersion`, `source` und ein `questions`-Array mit `id`, `optionA`, `optionB`, `category` und `difficulty`.
 
 Weitere Packs können später als eigene JSON-Dateien im selben Format ergänzt und in `server.js` unter `QUESTION_PACKS` geladen werden.

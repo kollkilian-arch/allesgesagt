@@ -1,0 +1,1408 @@
+{
+  "id": "question-pack-3",
+  "name": "Question Pack 3",
+  "source": "/Users/kiliankoll/Alles gesagt - Fragen/AllesGesagt_QuestionPack3.xlsx",
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "QP3-001",
+      "optionA": "Den ersten Schritt machen – du riskierst die Ablehnung, aber du weißt, woran du bist",
+      "optionB": "Warten, bis der andere den ersten Schritt macht – weniger Risiko, mehr Unsicherheit",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-002",
+      "optionA": "Große romantische Gesten – Überraschungsreisen, Blumen, Briefe",
+      "optionB": "Kleine tägliche Aufmerksamkeiten – Kaffee kochen, an den anderen denken, da sein",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-003",
+      "optionA": "Nach einer Trennung klarer Schnitt – kein Kontakt, frischer Start",
+      "optionB": "Mit dem Ex befreundet bleiben – möglich, aber selten einfach",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-004",
+      "optionA": "Eifersucht als Zeichen, dass dem anderen etwas an dir liegt",
+      "optionB": "Eifersucht als rotes Flag – Kontrolle hat in einer Beziehung nichts zu suchen",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-005",
+      "optionA": "Partner, der alles mit dir teilt – keine Geheimnisse, totale Offenheit",
+      "optionB": "Partner, der eigene Geheimnisse hat – Privatheit als Zeichen von Respekt",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-006",
+      "optionA": "Gemeinsam schlafen – Nähe, Wärme, manchmal zu warm",
+      "optionB": "Getrennte Schlafzimmer – besser schlafen, aber weniger Intimität",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-007",
+      "optionA": "Jemanden über eine Dating-App kennenlernen – effizient, ehrlich, gefiltert",
+      "optionB": "Jemanden im echten Leben kennenlernen – zufällig, organisch, unplanbar",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-008",
+      "optionA": "Partner, der dir widerspricht, wenn er anderer Meinung ist",
+      "optionB": "Partner, der zustimmt und den Frieden wahrt – auch wenn er heimlich anderer Meinung ist",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-009",
+      "optionA": "Lieber Single und frei als in einer mäßigen Beziehung",
+      "optionB": "Lieber in einer soliden, aber nicht perfekten Beziehung als allein",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-010",
+      "optionA": "Früh heiraten und gemeinsam wachsen",
+      "optionB": "Lang warten, bis man genau weiß, wer man ist – dann heiraten",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-011",
+      "optionA": "Partner mit denselben Interessen und Hobbies – Gleichklang, gegenseitiges Verständnis",
+      "optionB": "Partner, der komplett anders ist – Faszination, Ergänzung, manchmal Reibung",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-012",
+      "optionA": "Streit vor dem Einschlafen klären – auch wenn es lange dauert",
+      "optionB": "Streit schlafen lassen – morgen sieht alles anders aus",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-013",
+      "optionA": "Liebe auf den ersten Blick glauben – es gibt sie, du weißt es sofort",
+      "optionB": "Liebe braucht Zeit – Vertrautheit, Vertrauen, gemeinsame Erfahrungen",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-014",
+      "optionA": "Frühzeitig über Heirat und Kinder sprechen – Klarheit von Anfang an",
+      "optionB": "Das organisch kommen lassen – Druck erzeugt keine Liebe",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-015",
+      "optionA": "Gemeinsames Konto in der Partnerschaft – vollständige finanzielle Transparenz",
+      "optionB": "Getrenntes Konto – Unabhängigkeit und weniger Konfliktpotenzial",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-016",
+      "optionA": "Jahrestage jedes Jahr bewusst feiern – Ritual, Dankbarkeit, Erinnerung",
+      "optionB": "Jahrestage nicht groß feiern – Liebe zeigt sich täglich, nicht einmal im Jahr",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-017",
+      "optionA": "Partner, der dich überrascht – spontan, unberechenbar, aufregend",
+      "optionB": "Partner, der verlässlich ist – du weißt immer, woran du bist",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-018",
+      "optionA": "Paartherapie in einer Krise – professionelle Hilfe als Stärke",
+      "optionB": "Probleme selbst lösen – du willst es aus eigener Kraft schaffen",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-019",
+      "optionA": "Partner, der dir sagt, wenn du einen Fehler machst – ehrlich, manchmal schmerzhaft",
+      "optionB": "Partner, der dich immer unterstützt – auch wenn du falsch liegst",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-020",
+      "optionA": "Geliebt werden – du bist der Empfangende, der Verwöhnte",
+      "optionB": "Jemanden lieben – du bist der Aktive, der Gebende",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Tiefgründig"
+    },
+    {
+      "id": "QP3-021",
+      "optionA": "Erstes Date: Essen gehen – Gespräch, Atmosphäre, klarer Rahmen",
+      "optionB": "Erstes Date: etwas unternehmen – Aktivität, weniger Druck, mehr Spaß",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-022",
+      "optionA": "Mit dem Partner zusammen wohnen – alle Momente teilen",
+      "optionB": "Getrennte Wohnungen trotz Beziehung – Sehnsucht, Eigenständigkeit, Reise zueinander",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-023",
+      "optionA": "Hochzeit groß feiern – Fest, Freunde, Familie, Erinnerung",
+      "optionB": "Standesamtlich klein – nur die Wichtigsten, ohne Aufwand",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-024",
+      "optionA": "Lieber jemanden kennenlernen, wenn du verliebt und strahlend bist",
+      "optionB": "Lieber jemanden kennenlernen, wenn du geerdet und ausgeglichen bist",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-025",
+      "optionA": "Liebesbriefe schreiben – handgeschrieben, zeitlos, mutig",
+      "optionB": "Liebeslieder schicken – ein Lied sagt manchmal mehr als tausend Worte",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-026",
+      "optionA": "Scharf – je heißer, desto besser, Schmerz als Genuss",
+      "optionB": "Mild – der Eigengeschmack des Essens soll dominieren, kein Feuer",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-027",
+      "optionA": "Wein – Komplexität, Terroir, passt zu allem was wichtig ist",
+      "optionB": "Bier – ehrlich, erfrischend, gesellig",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-028",
+      "optionA": "Süß – Schokolade, Kuchen, Eis, du brauchst den Zucker",
+      "optionB": "Salzig – Chips, Käse, Oliven, herzhafte Gelüste gewinnen immer",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-029",
+      "optionA": "Große Portionen – satt werden ist das Ziel, Reste sind Bonus",
+      "optionB": "Kleine, feine Gerichte – Qualität über Quantität, du genießt jeden Bissen",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-030",
+      "optionA": "Fast Food gelegentlich – du genießt es ohne schlechtes Gewissen",
+      "optionB": "Fast Food nie – du hast eine Grenze gezogen und bleibst dabei",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-031",
+      "optionA": "Frühstück als größte Mahlzeit – Energie für den Tag, morgens alles geben",
+      "optionB": "Abendessen als Hauptereignis – tagsüber minimalistisch, abends ausgiebig",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-032",
+      "optionA": "Wasser mit Kohlensäure – prickelnd, erfrischend, belebt",
+      "optionB": "Wasser ohne Kohlensäure – klar, rein, keine Diskussion",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-033",
+      "optionA": "Frisch kochen – jeden Tag neue Zutaten, spontaner Einkauf",
+      "optionB": "Meal Prep sonntags – die ganze Woche vorbereitet, kein täglicher Stress",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-034",
+      "optionA": "Pizza selbst machen – Teig, Sauce, der ganze Spaß",
+      "optionB": "Pizza liefern lassen – heiß geliefert, du sparst Zeit und Nerven",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-035",
+      "optionA": "Rotwein – kräftig, komplex, zum Abend hin",
+      "optionB": "Weißwein – frisch, leicht, passt zu mehr Situationen",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-036",
+      "optionA": "Espresso – konzentriert, kurz, wach in einem Schluck",
+      "optionB": "Cappuccino – cremig, milchig, ein kleines Erlebnis",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-037",
+      "optionA": "Sushi – leicht, frisch, Japan in jedem Bissen",
+      "optionB": "Pizza – klassisch, wärmend, nie ein Fehler",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-038",
+      "optionA": "Streetfood auf der Straße – authentisch, günstig, gesellschaftlich",
+      "optionB": "Restauranterlebnis mit Service, Karte und Atmosphäre",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-039",
+      "optionA": "Steak medium – rosa, saftig, so wie es sein soll",
+      "optionB": "Steak well done – du willst sicher gehen und stehst dazu",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-040",
+      "optionA": "Dessert bestellen, immer, auch wenn du eigentlich satt bist",
+      "optionB": "Kein Dessert – du kannst aufhören, wann du satt bist",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-041",
+      "optionA": "Selber backen – das Haus riecht nach Butter und du weißt, was drin ist",
+      "optionB": "Beim Bäcker kaufen – Profis backen einfach besser",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-042",
+      "optionA": "Exotische Küche entdecken – thai, äthiopisch, peruanisch, immer neugierig",
+      "optionB": "Klassisch kochen, was du kennst – verlässlich, bewährt, kaum Fehlgriffe",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-043",
+      "optionA": "Gin Tonic – bitter, aromatisch, der Cocktail der Erwachsenen",
+      "optionB": "Mojito – frisch, minzig, Sommer in einem Glas",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-044",
+      "optionA": "Brunch am Wochenende – das beste beider Welten, viel Zeit",
+      "optionB": "Normales Mittag – Struktur, kein stundenlanger Aufwand",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-045",
+      "optionA": "Kochbücher – physisch, mit Fotos, als Objekt und Inspiration",
+      "optionB": "YouTube-Rezepte – schnell, detailliert, Schritt für Schritt zum Ziel",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-046",
+      "optionA": "Satt und zufrieden nach dem Essen – du hast bekommen, was du wolltest",
+      "optionB": "Leicht hungrig aufhören – du weißt, dass du dann besser schläfst und lebendiger bist",
+      "category": "Essen & Trinken",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "QP3-047",
+      "optionA": "Curry als schnelles Abendessen – würzig, wärmend, in 20 Minuten fertig",
+      "optionB": "Pasta als schnelles Abendessen – einfach, zuverlässig, immer lecker",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-048",
+      "optionA": "Vegetarische Alternativen – du findest sie gut genug, wenn sie gut gemacht sind",
+      "optionB": "Echtes Fleisch – Ersatzprodukte überzeugen dich geschmacklich nicht",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-049",
+      "optionA": "Intervallfasten – du isst in einem Zeitfenster und fühlst dich dabei besser",
+      "optionB": "Drei Mahlzeiten am Tag – Struktur, soziale Rhythmen, kein Hunger-Experiment",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-050",
+      "optionA": "Weinflasche öffnen und genießen – der Abend gehört dir und dem Glas",
+      "optionB": "Cocktail mixen – mehr Aufwand, mehr Spaß, du bist dein eigener Barkeeper",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-051",
+      "optionA": "Pauschalreise – alles inklusive, kein Stress, einfach genießen",
+      "optionB": "Individuell planen – jede Entscheidung selbst treffen, echtes Abenteuer",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-052",
+      "optionA": "Flugzeug – schnell, weit weg, manchmal anstrengend",
+      "optionB": "Zug – langsam, gemütlich, die Landschaft gehört zum Reisen dazu",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-053",
+      "optionA": "Städtereise – Museum, Café, Architektur, Nachtleben",
+      "optionB": "Natur pur – Berge, Wälder, Seen, kein WLAN",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-054",
+      "optionA": "Alleine reisen – eigener Rhythmus, unerwartete Begegnungen",
+      "optionB": "Mit Freunden reisen – gemeinsame Erinnerungen, geteilte Kosten",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-055",
+      "optionA": "Luxushotel – perfekter Service, weiche Betten, Ruhe",
+      "optionB": "Hostel oder Airbnb – authentisch, billig, manchmal chaotisch",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-056",
+      "optionA": "Sommer am Meer – Sonne, Sand, Cocktails",
+      "optionB": "Winter in den Bergen – Schnee, Fondue, Lagerfeuer",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-057",
+      "optionA": "Weit weg fliegen – exotische Kulturen, langer Urlaub",
+      "optionB": "Nahe Ziele entdecken – unbekannte Ecken vor der Haustür",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-058",
+      "optionA": "Roadtrip mit dem Auto – spontane Stopps, volle Freiheit",
+      "optionB": "Schiffsreise – entspannt, panoramisch, alles an Bord",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-059",
+      "optionA": "Reiseziel mit Liste abarbeiten: Sehenswürdigkeiten, Fotos, done",
+      "optionB": "Ohne Plan ankommen – schauen, was passiert",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-060",
+      "optionA": "Lokales Essen ausprobieren – alles, auch Unbekanntes",
+      "optionB": "Lieber auf Nummer sicher gehen mit vertrauter Küche",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-061",
+      "optionA": "Abenteuerurlaub – Klettern, Tauchen, Dschungeltrekking",
+      "optionB": "Erholungsurlaub – Nichtstun, Lesen, Schlafen ist auch Reisen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-062",
+      "optionA": "Reiseführer kaufen und alles nachlesen",
+      "optionB": "Spontan erkunden und Locals fragen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-063",
+      "optionA": "Immer wieder ans gleiche Lieblingsreiseziel zurück",
+      "optionB": "Jedes Jahr ein neues Land entdecken",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-064",
+      "optionA": "Camping – Zelt, Sternenhimmel, Lagerfeuer",
+      "optionB": "Ferienwohnung – Küche, Bad, eigene vier Wände",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-065",
+      "optionA": "Reisen mit kleinem Handgepäck – minimalistisch, flexibel",
+      "optionB": "Großem Koffer – alles dabei, kein Stress auf der Suche nach was",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-066",
+      "optionA": "Im Urlaub täglich posten, die Welt soll es wissen",
+      "optionB": "Kein Handy, keine Posts – der Urlaub gehört nur dir",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-067",
+      "optionA": "Frühaufsteher auf Reisen – Sonnenaufgang, leere Sehenswürdigkeiten",
+      "optionB": "Ausschlafen im Urlaub – der Urlaub ist für die Erholung",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-068",
+      "optionA": "Kulturell intensiv – Museen, Theater, Führungen",
+      "optionB": "Einfach rumschlendern – Märkte, Parks, Cafés",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-069",
+      "optionA": "Mit Kindern reisen – familienfreundlich, anders aber schön",
+      "optionB": "Kinderfreie Reise – eigenes Tempo, eigene Entscheidungen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-070",
+      "optionA": "Rucksackreisen durch Südostasien – abenteuerlich, günstig",
+      "optionB": "Kreuzfahrt durch die Karibik – komfortabel, alles inklusive",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-071",
+      "optionA": "Lieber tagelang zu Fuß durch eine Stadt",
+      "optionB": "Fahrrad mieten und alles entspannt erradeln",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-072",
+      "optionA": "Souvenir kaufen – greifbare Erinnerung aus jedem Ort",
+      "optionB": "Keine Souvenirs – Fotos reichen, weniger Kram",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-073",
+      "optionA": "Kurztrip – Wochenende raus, intensiv und effizient",
+      "optionB": "Langer Urlaub – zwei Wochen oder mehr, richtig ankommen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-074",
+      "optionA": "Reisen nach Plan mit gebuchten Tickets und Hotels",
+      "optionB": "Alles offen lassen und täglich neu entscheiden",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-075",
+      "optionA": "Urlaub in Europa – vertraut, günstig, kulturell reich",
+      "optionB": "Fernreise nach Asien oder Amerika – Abenteuer, Zeitverschiebung",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-076",
+      "optionA": "Als Kind mehr draußen spielen – Straße, Natur, Fantasie",
+      "optionB": "Lieber drinnen – Lego, Bücher, Brettspiele, eigene Welt",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-077",
+      "optionA": "Geschwister haben – nie allein, manchmal nervig, immer Familie",
+      "optionB": "Einzelkind sein – volle Aufmerksamkeit, eigener Rhythmus",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-078",
+      "optionA": "Eltern fragen bevor man etwas tut",
+      "optionB": "Einfach handeln und danach erklären",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-079",
+      "optionA": "Familienessen am Tisch – alle zusammen, kein Handy",
+      "optionB": "Jeder isst wann und wo er will – modern, entspannt",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-080",
+      "optionA": "Urlaub mit der Herkunftsfamilie – Tradition, Zusammenhalt",
+      "optionB": "Urlaub nur mit dem eigenen Freundeskreis oder Partner",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-081",
+      "optionA": "Kinder bekommen – Familie gründen, Verantwortung, Liebe",
+      "optionB": "Kinderlos bleiben – Freiheit, eigenes Leben, bewusste Entscheidung",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-082",
+      "optionA": "Nah bei den Eltern wohnen – kurze Wege, Unterstützung, Nähe",
+      "optionB": "Weit weg – eigenes Leben führen, Distanz schafft Respekt",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-083",
+      "optionA": "Strenge Erziehung mit klaren Regeln und Konsequenzen",
+      "optionB": "Freie Erziehung mit viel Raum für Eigenverantwortung",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-084",
+      "optionA": "Haustier in der Kindheit – Verantwortung, Begleiter, Liebe",
+      "optionB": "Ohne Haustier aufwachsen – kein Abschied, mehr Freiheit",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-085",
+      "optionA": "Taschengeld bekommen und selbst einteilen",
+      "optionB": "Alles bekommen was man braucht – ohne festes Budget",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-086",
+      "optionA": "Weihnachten groß feiern – Familie, Geschenke, Traditionen",
+      "optionB": "Weihnachten klein und ruhig – nur die Engsten, kein Stress",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-087",
+      "optionA": "Eltern siezen – Respekt, Distanz, andere Zeit",
+      "optionB": "Eltern duzen – normal, vertraut, zeitgemäß",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-088",
+      "optionA": "Als Kind Musikunterricht oder Sport – strukturiert, diszipliniert",
+      "optionB": "Lieber frei spielen – keine Kurse, eigene Interessen finden",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-089",
+      "optionA": "Mit den Großeltern aufwachsen – andere Generation, viel Wissen",
+      "optionB": "Eher selten Kontakt – Eltern als erste Ansprechpartner",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-090",
+      "optionA": "Familienfotos überall – Erinnerungen sichtbar machen",
+      "optionB": "Wenig oder gar keine Fotos – Momente leben, nicht dokumentieren",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-091",
+      "optionA": "Familientradition weiterleben – Rezepte, Rituale, Orte",
+      "optionB": "Eigene Traditionen erfinden – frischer Start, neue Wege",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-092",
+      "optionA": "Den Eltern sagen was man verdient – offen und ehrlich",
+      "optionB": "Das eigene Gehalt für sich behalten – Privatsphäre in der Familie",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-093",
+      "optionA": "Eltern auf Social Media – folgen, kommentieren, geteilt",
+      "optionB": "Eltern in der digitalen Welt klar außen vor lassen",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-094",
+      "optionA": "Kindheitsfotos öffentlich teilen – süße Erinnerungen",
+      "optionB": "Keine Kinderfotos online – Persönlichkeitsrecht der Kinder",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-095",
+      "optionA": "Konflikte in der Familie direkt ansprechen",
+      "optionB": "Lieber schweigen und warten bis es sich löst",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-096",
+      "optionA": "Erwachsene Kinder zuhause wohnen lassen – Unterstützung",
+      "optionB": "Raus aus dem Nest ab 18 – Eigenverantwortung fördern",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-097",
+      "optionA": "Familienrat bei großen Entscheidungen – alle mitreden",
+      "optionB": "Eigene Entscheidungen selbst treffen – Familie informieren, nicht fragen",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-098",
+      "optionA": "Geburtstage groß feiern – Überraschungen, Kuchen, alle dabei",
+      "optionB": "Geburtstag lieber klein oder gar nicht feiern",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-099",
+      "optionA": "Kinder früh an Haushalt gewöhnen – Aufgaben, Beteiligung",
+      "optionB": "Kinder sollen Kindheit genießen – ohne Pflichten",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-100",
+      "optionA": "Familiengruppe bei WhatsApp – alle vernetzt, viele Nachrichten",
+      "optionB": "Lieber Einzelgespräche – persönlicher, weniger Chaos",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-101",
+      "optionA": "Früh aufstehen und Sport machen – Energie für den ganzen Tag",
+      "optionB": "Abends trainieren – Abschalten nach der Arbeit, eigener Rhythmus",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-102",
+      "optionA": "Laufen gehen – draußen, frische Luft, kein Abo nötig",
+      "optionB": "Fitnessstudio – Geräte, Kursangebot, wetterunabhängig",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-103",
+      "optionA": "Vegetarisch essen – leichter, bewusster, weniger Reue",
+      "optionB": "Fleisch essen – Genuss, Tradition, hochwertig und bewusst",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-104",
+      "optionA": "8 Stunden Schlaf – strikt, Erholung als Priorität",
+      "optionB": "6 Stunden reichen – mehr Zeit wach, mehr vom Tag haben",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-105",
+      "optionA": "Arzt bei ersten Symptomen aufsuchen – lieber früh klären",
+      "optionB": "Erst abwarten – das meiste geht von selbst weg",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-106",
+      "optionA": "Meditation und Atemübungen – innere Ruhe, mentale Stärke",
+      "optionB": "Sport als Stressabbau – Endorphine, Erschöpfung macht klar",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-107",
+      "optionA": "Kalt duschen – wach, durchgeblutet, abhärtet",
+      "optionB": "Warm duschen – entspannt, wärmt, das kleine tägliche Vergnügen",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-108",
+      "optionA": "Nahrungsergänzungsmittel – Vitamine, Mineralien, auf Nummer sicher",
+      "optionB": "Lieber nur über die Ernährung alles aufnehmen – natürlich reicht",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-109",
+      "optionA": "Täglich wiegen – Überblick, Kontrolle, früh reagieren",
+      "optionB": "Nie wiegen – Gefühl entscheidet, Zahlen machen nur Druck",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-110",
+      "optionA": "Alkohol komplett weglassen – klarer Kopf, besserer Schlaf",
+      "optionB": "Ab und zu ein Glas – Genuss, Geselligkeit, Leben ist kurz",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-111",
+      "optionA": "Yoga – Flexibilität, Achtsamkeit, Körpergefühl verbessern",
+      "optionB": "Krafttraining – Muskeln, Stärke, messbare Fortschritte",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-112",
+      "optionA": "Sonnencreme täglich – Schutz, Anti-Aging, macht Sinn",
+      "optionB": "Nur im Urlaub – im Alltag übertrieben, Sonne brauchen wir",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-113",
+      "optionA": "Beim Zahnarzt alles machen lassen – Prophylaxe, Bleaching, perfekt",
+      "optionB": "Nur das Nötigste – gesund ist gut genug, kein Luxus nötig",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-114",
+      "optionA": "Intervallfasten – strukturiert, effektiv, viel berichtet",
+      "optionB": "Drei Mahlzeiten am Tag – Routine, satt, klassisch funktioniert",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-115",
+      "optionA": "Wenig sitzen, immer in Bewegung bleiben",
+      "optionB": "Auch mal chillen – Ruhe ist auch Erholung und gesund",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-116",
+      "optionA": "Schmerzmittel nehmen wenn es wehtut – warum leiden?",
+      "optionB": "Durchhalten ohne Tabletten – der Körper soll selbst heilen",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-117",
+      "optionA": "Täglich spazieren gehen – 30 Minuten, Wunder für Kopf und Körper",
+      "optionB": "Lieber eine Sporteinheit pro Woche – intensiv statt täglich",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-118",
+      "optionA": "Kosmetik und Pflege – Routine, Selbstliebe, sichtbarer Effekt",
+      "optionB": "Minimalpflege – Wasser und Seife, mehr braucht man nicht",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-119",
+      "optionA": "Gesundheits-Apps nutzen – Schritte, Schlaf, Herzfrequenz tracken",
+      "optionB": "Keine Apps – das Gefühl sagt mir genug über meinen Körper",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-120",
+      "optionA": "Zähne zweimal täglich putzen – mindestens",
+      "optionB": "Dreimal täglich – nach jeder Mahlzeit, wirklich konsequent",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-121",
+      "optionA": "Regelmäßige Vorsorgeuntersuchungen wahrnehmen",
+      "optionB": "Nur zum Arzt wenn wirklich was ist – gesund fühlen reicht",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-122",
+      "optionA": "Wenig Zucker – konsequent, Etiketten lesen, Disziplin",
+      "optionB": "Gelegentlich bewusst naschen – Verzicht macht nicht glücklicher",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-123",
+      "optionA": "Therapie oder Coaching bei seelischen Themen – professionelle Hilfe",
+      "optionB": "Mit Freunden reden – vertrauter, persönlicher, oft ausreichend",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-124",
+      "optionA": "Immer genug Wasser trinken – Flasche dabei, Ziel erfüllen",
+      "optionB": "Trinken wenn man Durst hat – der Körper weiß es selbst",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-125",
+      "optionA": "Früh ins Bett – Schlafqualität, Morgenmensch werden",
+      "optionB": "Spät schlafen gehen – Nacht als produktive oder kreative Zeit",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-126",
+      "optionA": "Smartphone immer dabei – erreichbar, praktisch, alles in einem",
+      "optionB": "Handy zu Hause lassen – Freiheit, Präsenz, echter Abstand",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-127",
+      "optionA": "Android – offen, anpassbar, Auswahl",
+      "optionB": "iPhone – geschlossenes System, Design, Apple-Ökosystem",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-128",
+      "optionA": "Spotify oder Apple Music – Streaming, alles verfügbar",
+      "optionB": "Eigene Musiksammlung – gekauft, gerippt, gehört gehört",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-129",
+      "optionA": "Social Media täglich nutzen – vernetzt, informiert, unterhalten",
+      "optionB": "Social Media selten oder gar nicht – weniger Vergleich, mehr Leben",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-130",
+      "optionA": "Laptop – Tastatur, Bildschirmgröße, produktiv",
+      "optionB": "Tablet – leichter, überall dabei, Touch ist intuitiv",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-131",
+      "optionA": "Dark Mode – schonend für die Augen, modern, schick",
+      "optionB": "Light Mode – klarer, klassisch, gewohnt und einfacher zu lesen",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-132",
+      "optionA": "E-Mail – professionell, dokumentiert, für alles Wichtige",
+      "optionB": "WhatsApp oder Messenger – schnell, direkt, informell",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-133",
+      "optionA": "Neue Technologie sofort ausprobieren – Early Adopter, neugierig",
+      "optionB": "Abwarten bis es sich bewährt hat – Geduld zahlt sich aus",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-134",
+      "optionA": "Kabel-Kopfhörer – besserer Klang, kein Akku, zuverlässig",
+      "optionB": "Kabellos – bequem, frei, modern",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-135",
+      "optionA": "Passwort-Manager nutzen – sicher, praktisch, einmal merken",
+      "optionB": "Passwörter selbst im Kopf – kein Drittanbieter, eigene Kontrolle",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-136",
+      "optionA": "Smartwatch tragen – Gesundheitsdaten, Benachrichtigungen, praktisch",
+      "optionB": "Klassische Uhr – Stil, Batterie, kein Tracking",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-137",
+      "optionA": "Netflix – Serien, Filme, Eigenproduktionen, eine Plattform",
+      "optionB": "YouTube – kostenlos, Vielfalt, Creator-Content, immer was Neues",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-138",
+      "optionA": "Im Homeoffice arbeiten – kein Pendeln, eigener Rhythmus",
+      "optionB": "Im Büro arbeiten – Kolleginnen, Struktur, klare Trennung",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-139",
+      "optionA": "KI-Tools nutzen – effizienter, schneller, unterstützt kreativ",
+      "optionB": "Ohne KI arbeiten – eigene Leistung, Originalität, kein Verlass auf Maschinen",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-140",
+      "optionA": "Papierbuch – anfassen, Geruch, keine Ablenkung",
+      "optionB": "E-Reader – leicht, viele Bücher dabei, einstellbare Schrift",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-141",
+      "optionA": "Alles in der Cloud sichern – automatisch, überall verfügbar",
+      "optionB": "Lokale Festplatte – kein Abo, kein Drittanbieter, volle Kontrolle",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-142",
+      "optionA": "Handy-Benachrichtigungen an – immer informiert, nichts verpassen",
+      "optionB": "Alle Benachrichtigungen aus – selbst entscheiden, wann man schaut",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-143",
+      "optionA": "Online einkaufen – bequem, Preisvergleich, lieferbar bis zur Tür",
+      "optionB": "Im Laden kaufen – anfassen, sofort haben, lokale Wirtschaft stützen",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-144",
+      "optionA": "Videokonferenz – zeit- und ortsunabhängig, effizient",
+      "optionB": "Persönliches Meeting – Nähe, Körpersprache, echter Kontakt",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-145",
+      "optionA": "Social-Media-Pause einlegen – mal bewusst raus",
+      "optionB": "Immer dabei bleiben – nichts verpassen, vernetzt bleiben",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-146",
+      "optionA": "Alexa oder Google Home – Sprachsteuerung, smart home, praktisch",
+      "optionB": "Lieber alles manuell steuern – keine Abhörgeräte im Wohnzimmer",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-147",
+      "optionA": "Fotos digital verwalten und in der Cloud – immer griffbereit",
+      "optionB": "Fotos ausdrucken und ins Album – haptisch, unvergänglich",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-148",
+      "optionA": "Podcast hören – Wissen, Unterhaltung, multitasking-fähig",
+      "optionB": "Radio hören – live, zufällig, vertrautes Format",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-149",
+      "optionA": "GPS-Navigation immer nutzen – kein Verlaufen, schnellste Route",
+      "optionB": "Lieber ohne Navi – Orientierungssinn trainieren, Umwege sind Entdeckungen",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-150",
+      "optionA": "Online-Banking und alles digital regeln – schnell, papierlos",
+      "optionB": "Lieber persönlich zur Bank – Beratung, Vertrauen, kein Hackerangriff",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-151",
+      "optionA": "Beziehungsstatus auf Social Media zeigen – stolz, offiziell",
+      "optionB": "Privat halten – das gehört nur uns beiden",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-152",
+      "optionA": "Gemeinsam Serien schauen – Ritual, Nähe, Gesprächsstoff",
+      "optionB": "Eigene Serien schauen – kein Warten, kein Spoilern",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-153",
+      "optionA": "Dem Partner alle Passwörter geben – Vertrauen, Transparenz",
+      "optionB": "Passwörter für sich behalten – Privatsphäre auch in der Beziehung",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-154",
+      "optionA": "Liebeserklärung öffentlich – romantisch, mutig, unvergesslich",
+      "optionB": "Liebeserklärung nur zu zweit – intim, echt, kein Publikum",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-155",
+      "optionA": "Ex-Partner als Freunde behalten – erwachsen, möglich",
+      "optionB": "Klarer Schlussstrich – kein Kontakt, einfacher für alle",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-156",
+      "optionA": "Partner soll die beste Freundin / der beste Freund sein",
+      "optionB": "Partner und Freunde strikt trennen – verschiedene Rollen im Leben",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-157",
+      "optionA": "Zusammen alt werden an einem Ort – Wurzeln, Heimat, Beständigkeit",
+      "optionB": "Mit dem Partner die Welt bereisen und nie stillhalten",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-158",
+      "optionA": "Streit sofort klären – nicht schlafen gehen mit Konflikt",
+      "optionB": "Abkühlen und am nächsten Tag reden – Abstand hilft",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-159",
+      "optionA": "Kleines Geschenk ohne Anlass – spontane Geste, unerwartet schön",
+      "optionB": "Nur zu besonderen Anlässen schenken – dann aber wirklich bedeutsam",
+      "category": "Liebe & Beziehungen",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-160",
+      "optionA": "Frühstück auslassen – Intermittent Fasting, Kaffee reicht",
+      "optionB": "Frühstück als wichtigste Mahlzeit – Energie, Ritual, Einstimmung",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-161",
+      "optionA": "Selbst kochen – kreativ, günstiger, weiß was drin ist",
+      "optionB": "Essen bestellen – bequem, vielfältig, keine Abwaschpflicht",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-162",
+      "optionA": "Kaffee schwarz trinken – pur, intensiv, die wahre Form",
+      "optionB": "Kaffee mit Milch oder Zucker – milder, angenehmer, persönlicher Genuss",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-163",
+      "optionA": "Superfood und Trenddiäten ausprobieren – neugierig, bewusst",
+      "optionB": "Klassische Ernährung – bewährt, unkompliziert, kein Hype nötig",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-164",
+      "optionA": "Essen als Erlebnis – Atmosphäre, Anrichten, Zeit nehmen",
+      "optionB": "Essen als Mittel zum Zweck – satt werden, weiter machen",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-165",
+      "optionA": "Tiefkühlpizza – schnell, ehrlich, manchmal genau richtig",
+      "optionB": "Selbst gemachte Pizza – aufwendiger, aber unvergleichlich besser",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-166",
+      "optionA": "Tee trinken – beruhigend, Ritual, unendliche Sorten",
+      "optionB": "Kaffee trinken – Energie, Wachmacher, der Klassiker",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-167",
+      "optionA": "Am Tisch essen – bewusst, kein Bildschirm, echter Genuss",
+      "optionB": "Vor dem Fernseher essen – entspannt, Feierabendgefühl, passt manchmal",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-168",
+      "optionA": "Reste vom Vortag aufwärmen – nachhaltig, praktisch, oft sogar besser",
+      "optionB": "Täglich frisch kochen – kein Aufgewärmtes, immer bestes Ergebnis",
+      "category": "Essen & Trinken",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-169",
+      "optionA": "Reisekrankenversicherung abschließen – für alle Fälle abgesichert",
+      "optionB": "Ohne – bisher gut gegangen, kostet immer nur extra",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-170",
+      "optionA": "Im Urlaub lokale Kunst kaufen – echte Erinnerung, Künstler unterstützen",
+      "optionB": "Keine Kunst kaufen – zu schwer, zu teuer, Fotos reichen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-171",
+      "optionA": "Berge und Wandern – Stille, Aussicht, körperliche Herausforderung",
+      "optionB": "Strand und Meer – Entspannung, Sonne, Wellen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-172",
+      "optionA": "Sprache des Reiselandes lernen – Respekt, tiefere Verbindung",
+      "optionB": "Englisch reicht überall – pragmatisch, effizient",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-173",
+      "optionA": "Früh am Flughafen sein – kein Stress, Lounge, Ruhe",
+      "optionB": "Auf den letzten Drücker – kein langes Warten, lieber später los",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-174",
+      "optionA": "Reiseblog oder Reisetagebuch führen – Erinnerungen festhalten",
+      "optionB": "Reisen ohne Dokumentation – einfach da sein, kein Aufschreiben",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-175",
+      "optionA": "Spontantrip buchen wenn günstige Flüge da sind",
+      "optionB": "Reisen langfristig planen – beste Preise, keine Überraschungen",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-176",
+      "optionA": "Alleine in ein fremdes Land reisen – mutig, lehrreich, unvergesslich",
+      "optionB": "Niemals alleine reisen – zu unsicher, zu einsam, lieber zu zweit",
+      "category": "Reisen & Abenteuer",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-177",
+      "optionA": "Eltern regelmäßig anrufen – Verbindung halten, zeigt Fürsorge",
+      "optionB": "Eltern melden sich wenn sie wollen – kein Zwang, auf Augenhöhe",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-178",
+      "optionA": "Familienrezepte weitergeben – Tradition, Identität, Erinnerungen",
+      "optionB": "Eigene Kochideen entwickeln – modern, kreativ, kein Festhalten",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-179",
+      "optionA": "Kinder früh mit Medien vertraut machen – Medienkompetenz lernen",
+      "optionB": "Kinder lange ohne Bildschirm aufwachsen lassen – schützt, fördert Fantasie",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-180",
+      "optionA": "Familientreffen einmal im Jahr verpflichtend – Zusammenhalt",
+      "optionB": "Nur treffen wenn man wirklich will – echte Freude statt Pflicht",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-181",
+      "optionA": "Geschwister als beste Freunde – fürs Leben, alle Phasen gemeinsam",
+      "optionB": "Geschwister und Freundschaft streng trennen – Familie ist Familie",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-182",
+      "optionA": "Kindern früh Eigenverantwortung beibringen – Fehler erlauben",
+      "optionB": "Kinder schützen und für sie entscheiden – Eltern wissen es besser",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-183",
+      "optionA": "Haushalt und Kindererziehung gleichmäßig aufteilen",
+      "optionB": "Eine Person übernimmt mehr – je nach Stärken und Situation",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-184",
+      "optionA": "Über den Tod in der Familie offen sprechen – ehrlich, wichtig",
+      "optionB": "Trauer und Tod eher privat halten – jeder verarbeitet anders",
+      "category": "Familie & Kindheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-185",
+      "optionA": "Krankschreiben lassen wenn man krank ist – Erholung, andere schützen",
+      "optionB": "Durcharbeiten trotz Erkältung – nicht dramatisieren, geht schon",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-186",
+      "optionA": "Sauna regelmäßig – Entgiftung, Entspannung, gesellig",
+      "optionB": "Sauna nie – zu heiß, zu eng, kein Vergnügen",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-187",
+      "optionA": "Barfuß laufen wann immer möglich – erdet, stärkt die Füße",
+      "optionB": "Immer Schuhe – Schutz, Hygiene, gehört dazu",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-188",
+      "optionA": "Mittagsschlaf halten – Powernap resets den Tag",
+      "optionB": "Nie schlafen tagsüber – schlechter Schlaf nachts, lieber durchhalten",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-189",
+      "optionA": "Strikt auf Koffein verzichten ab 14 Uhr",
+      "optionB": "Kaffee auch abends – ich schlafe trotzdem gut, egal",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-190",
+      "optionA": "Outdoor-Sport bei jedem Wetter – Regen macht nichts aus",
+      "optionB": "Sport lieber in der warmen Halle – Komfort ist kein Fehler",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-191",
+      "optionA": "Auf Biolebensmittel achten – weniger Pestizide, mehr Bewusstsein",
+      "optionB": "Konventionelle Lebensmittel reichen – kein messbarer Unterschied",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-192",
+      "optionA": "Körperbewusstsein durch Tanzen oder Kampfsport schulen",
+      "optionB": "Lieber klassische Sportarten – Schwimmen, Radfahren, Laufen",
+      "category": "Körper & Gesundheit",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-193",
+      "optionA": "Digitales Notizbuch – immer dabei, durchsuchbar, nie verloren",
+      "optionB": "Papier-Notizbuch – haptisch, kein Akku, eigene Handschrift",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-194",
+      "optionA": "Software immer sofort updaten – Sicherheit, neue Features",
+      "optionB": "Updates aufschieben – läuft doch, warum Risiko eingehen",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-195",
+      "optionA": "Auf dem neuesten Stand bleiben bei Tech-News",
+      "optionB": "Tech-News ignorieren – kommt sowieso ans nächste Gerät wenn nötig",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-196",
+      "optionA": "Kreditkarte oder Apple Pay – digital, schnell, kontaktlos",
+      "optionB": "Lieber Bargeld – anonym, budgetbewusst, überall akzeptiert",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-197",
+      "optionA": "Wecker-App am Handy – individuell, snooze-fähig",
+      "optionB": "Klassischer Wecker – kein Handy im Schlafzimmer",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-198",
+      "optionA": "Mehrere Browser-Tabs offen – alles griffbereit, produktiv",
+      "optionB": "Immer nur ein Tab – Fokus, kein Chaos, ruhiger Kopf",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-199",
+      "optionA": "Retro-Technologie genießen – Vinyl, Polaroid, Kassette",
+      "optionB": "Immer das Neueste – alte Technologie ist ineffizient",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    },
+    {
+      "id": "QP3-200",
+      "optionA": "Digitales Detox-Wochenende einlegen – bewusster Pause",
+      "optionB": "Immer online – nichts verpassen, Erreichbarkeit ist modern",
+      "category": "Technik & Digitales",
+      "difficulty": "Einfach"
+    }
+  ]
+}

@@ -10,7 +10,8 @@ const TIMER_OPTIONS = [15, 30, 45, 60];
 
 const QUESTION_PACKS = [
   require("./question-packs/Question Pack 1.json"),
-  require("./question-packs/Question Pack 2.json")
+  require("./question-packs/Question Pack 2.json"),
+  require("./question-packs/Question Pack 3.json")
 ];
 
 const QUESTIONS = QUESTION_PACKS.flatMap((pack) =>

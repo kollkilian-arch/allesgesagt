@@ -792,7 +792,7 @@ function phaseLabel(phase) {
 
 function questionMeta(question) {
   if (!question) return "A oder B";
-  return [question.category, question.difficulty].filter(Boolean).join(" · ") || "A oder B";
+  return [question.packName, question.category, question.difficulty].filter(Boolean).join(" · ") || "A oder B";
 }
 
 function renderRoundTimer() {
